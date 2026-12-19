@@ -11,7 +11,7 @@ const GAP_MIN = 8;   // gewusste Wörter kommen frühestens nach 8 Sessions wied
 const GAP_MAX = 20;  // ... und spätestens nach 20 Sessions
 
 // Gelöschte Dubletten -> behaltener Eintrag (Lernstand wird übertragen)
-const MERGED = { 3122: 138, 3117: 236, 3147: 376, 3150: 379, 510: 472, 3149: 381, 624: 202, 467: 250 };
+const MERGED = { 3122: 138, 3117: 236, 3147: 376, 3150: 379, 510: 472, 3149: 381, 624: 202, 467: 250, 3131: 386, 3132: 390 };
 
 let vocab = [];
 let vocabMap = new Map();
@@ -969,7 +969,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v26';
+const BUILD = 'v27';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden

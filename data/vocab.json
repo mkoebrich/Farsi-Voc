@@ -10462,6 +10462,20 @@
     "de": "Ich möchte ein rotes Auto.",
     "quelle": "neu",
     "tts": "ماشینِ قِرمِز می‌خوام."
+   },
+   {
+    "fa": "ماشین من قرمز است.",
+    "fin": "māshin-e man ghermez ast.",
+    "de": "Mein Auto ist rot.",
+    "quelle": "neu",
+    "tts": "ماشینِ مَن قِرمِز اَست."
+   },
+   {
+    "fa": "یک گل سرخ خریدم.",
+    "fin": "yek gol-e sorkh kharidam.",
+    "de": "Ich habe eine rote Rose gekauft.",
+    "quelle": "neu",
+    "tts": "یِک گُلِ سُرخ خَریدَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 387",
@@ -10562,6 +10576,20 @@
     "de": "Ich habe eine schwarze Jacke.",
     "quelle": "neu",
     "tts": "کُتِ مِشکی دارَم."
+   },
+   {
+    "fa": "کیف من مشکی است.",
+    "fin": "kif-e man meshki ast.",
+    "de": "Meine Tasche ist schwarz.",
+    "quelle": "neu",
+    "tts": "کیفِ مَن مِشکی اَست."
+   },
+   {
+    "fa": "چای سیاه می‌خورم.",
+    "fin": "chāy-e siyāh mikhoram.",
+    "de": "Ich trinke schwarzen Tee.",
+    "quelle": "neu",
+    "tts": "چای سِیاه می‌خورَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 391",
@@ -18493,17 +18521,17 @@
   "bsp": [
    {
     "fa": "خودت بگو.",
-    "fin": "khodet begu.",
+    "fin": "khodat begu.",
     "de": "Sag du es selbst.",
     "quelle": "neu",
-    "tts": "خودِت بِگو."
+    "tts": "خودَت بِگو."
    },
    {
     "fa": "از خودت مراقبت کن.",
-    "fin": "az khodet morāghebat kon.",
+    "fin": "az khodat morāghebat kon.",
     "de": "Pass auf dich auf.",
     "quelle": "neu",
-    "tts": "اَز خودِت مُراقِبَت کُن."
+    "tts": "اَز خودَت مُراقِبَت کُن."
    }
   ],
   "quelle": "Kursnotizen",
@@ -18513,32 +18541,32 @@
  {
   "id": 3002,
   "fa": "خودش",
-  "fin": "khodesh",
+  "fin": "khodash",
   "de": "er/sie selbst; sich (Reflexiv)",
   "bsp": [
    {
     "fa": "او خودش آمد.",
-    "fin": "u khodesh āmad.",
+    "fin": "u khodash āmad.",
     "de": "Er/Sie ist selbst gekommen.",
     "quelle": "neu",
-    "tts": "او خودِش آمَد."
+    "tts": "او خودَش آمَد."
    },
    {
     "fa": "خودش را معرفی کرد.",
-    "fin": "khodesh rā mo'arrefi kard.",
+    "fin": "khodash rā mo'arrefi kard.",
     "de": "Er/Sie hat sich vorgestellt.",
     "quelle": "neu",
-    "tts": "خودِش را مُعَرِفی کَرد."
+    "tts": "خودَش را مُعَرِفی کَرد."
    }
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "خودِش"
+  "tts": "خودَش"
  },
  {
   "id": 3003,
   "fa": "خودمان / خودمون",
-  "fin": "khodemun",
+  "fin": "khodemān / khodemun",
   "de": "wir selbst; uns (Reflexiv)",
   "bsp": [
    {
@@ -18558,12 +18586,12 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "خودمان / خودمون"
+  "tts": "خودِمان / خودِمون"
  },
  {
   "id": 3004,
   "fa": "خودتان / خودتون",
-  "fin": "khodetun",
+  "fin": "khodetān / khodetun",
   "de": "ihr selbst; euch (Reflexiv)",
   "bsp": [
    {
@@ -18583,12 +18611,12 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "خودتان / خودتون"
+  "tts": "خودِتان / خودِتون"
  },
  {
   "id": 3005,
   "fa": "خودشان / خودشون",
-  "fin": "khodeshun",
+  "fin": "khodeshān / khodeshun",
   "de": "sie selbst; sich (Reflexiv)",
   "bsp": [
    {
@@ -18608,7 +18636,7 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "خودشان / خودشون"
+  "tts": "خودِشان / خودِشون"
  },
  {
   "id": 3006,
@@ -18638,7 +18666,7 @@
  {
   "id": 3007,
   "fa": "را / رو",
-  "fin": "rā / ru",
+  "fin": "rā / ro",
   "de": "Markierung des bestimmten direkten Objekts",
   "bsp": [
    {
@@ -18650,7 +18678,7 @@
    },
    {
     "fa": "کتاب رو خوندم.",
-    "fin": "ketāb ru khundam.",
+    "fin": "ketāb ro khundam.",
     "de": "Ich habe das Buch gelesen (umgangssprachlich).",
     "quelle": "neu",
     "tts": "کِتاب رو خوندَم."
@@ -20051,20 +20079,20 @@
  },
  {
   "id": 3063,
-  "fa": "پدر و مادر",
-  "fin": "pedar-o mādar",
+  "fa": "پدر‌ومادر",
+  "fin": "pedar-o-mādar",
   "de": "Eltern",
   "bsp": [
    {
     "fa": "پدر و مادرم در برلین زندگی می‌کنند.",
-    "fin": "pedar-o mādaram dar berlin zendegi mikonand.",
+    "fin": "pedar-o-mādaram dar berlin zendegi mikonand.",
     "de": "Meine Eltern leben in Berlin.",
     "quelle": "neu",
     "tts": "پِدَر و مادَرَم دَر بِرلین زِندِگی می‌کُنَند."
    },
    {
     "fa": "با پدر و مادرم تلفنی حرف زدم.",
-    "fin": "bā pedar-o mādaram telefoni harf zadam.",
+    "fin": "bā pedar-o-mādaram telefoni harf zadam.",
     "de": "Ich habe mit meinen Eltern telefoniert.",
     "quelle": "neu",
     "tts": "با پِدَر و مادَرَم تِلِفُنی حَرف زَدَم."
@@ -20072,32 +20100,32 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "پِدَر و مادَر"
+  "tts": "پِدَر‌ومادَر"
  },
  {
   "id": 3064,
-  "fa": "پخت و پز",
-  "fin": "pokht-o paz",
+  "fa": "پخت‌وپز",
+  "fin": "pokht-o-paz",
   "de": "Kochen",
   "bsp": [
    {
-    "fa": "پخت و پز را دوست دارم.",
-    "fin": "pokht-o paz rā dust dāram.",
+    "fa": "پخت‌وپز را دوست دارم.",
+    "fin": "pokht-o-paz rā dust dāram.",
     "de": "Ich koche gern.",
     "quelle": "neu",
-    "tts": "پُخت و پَز را دوست دارَم."
+    "tts": "پُخت‌وپَز را دوست دارَم."
    },
    {
-    "fa": "پخت و پز وقت می‌برد.",
-    "fin": "pokht-o paz vaght mibarad.",
+    "fa": "پخت‌وپز وقت می‌برد.",
+    "fin": "pokht-o-paz vaght mibarad.",
     "de": "Kochen braucht Zeit.",
     "quelle": "neu",
-    "tts": "پُخت و پَز وَقت می‌بَرَد."
+    "tts": "پُخت‌وپَز وَقت می‌بَرَد."
    }
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "پُخت و پَز"
+  "tts": "پُخت‌وپَز"
  },
  {
   "id": 3065,
@@ -20376,28 +20404,28 @@
  },
  {
   "id": 3076,
-  "fa": "جست و جو",
-  "fin": "jost-o ju",
+  "fa": "جست‌وجو",
+  "fin": "jost-o-ju",
   "de": "Suche, suchen",
   "bsp": [
    {
-    "fa": "در اینترنت جست‌و‌جو کردم.",
+    "fa": "در اینترنت جست‌وجو کردم.",
     "fin": "dar internet jost-o-ju kardam.",
     "de": "Ich habe im Internet gesucht.",
     "quelle": "neu",
-    "tts": "دَر اینتِرنِت جُست‌و‌جو کَردَم."
+    "tts": "دَر اینتِرنِت جُست‌وجو کَردَم."
    },
    {
-    "fa": "او در جست‌و‌جوی کار است.",
+    "fa": "او در جست‌وجوی کار است.",
     "fin": "u dar jost-o-ju-ye kār ast.",
     "de": "Er/Sie ist auf Arbeitssuche.",
     "quelle": "neu",
-    "tts": "او دَر جُست‌و‌جوی کار اَست."
+    "tts": "او دَر جُست‌وجوی کار اَست."
    }
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "جُست و جو"
+  "tts": "جُست‌وجو"
  },
  {
   "id": 3077,
@@ -21712,56 +21740,6 @@
   "quelle": "Kursnotizen",
   "manuell": false,
   "tts": "راضی (اَز)"
- },
- {
-  "id": 3131,
-  "fa": "قرمز = سرخ",
-  "fin": "ghermez = sorkh",
-  "de": "rot",
-  "bsp": [
-   {
-    "fa": "ماشین من قرمز است.",
-    "fin": "māshin-e man ghermez ast.",
-    "de": "Mein Auto ist rot.",
-    "quelle": "neu",
-    "tts": "ماشینِ مَن قِرمِز اَست."
-   },
-   {
-    "fa": "یک گل سرخ خریدم.",
-    "fin": "yek gol-e sorkh kharidam.",
-    "de": "Ich habe eine rote Rose gekauft.",
-    "quelle": "neu",
-    "tts": "یِک گُلِ سُرخ خَریدَم."
-   }
-  ],
-  "quelle": "Kursnotizen",
-  "manuell": false,
-  "tts": "قِرمِز = سُرخ"
- },
- {
-  "id": 3132,
-  "fa": "مشکی = سیاه",
-  "fin": "meshki = siyāh",
-  "de": "schwarz",
-  "bsp": [
-   {
-    "fa": "کیف من مشکی است.",
-    "fin": "kif-e man meshki ast.",
-    "de": "Meine Tasche ist schwarz.",
-    "quelle": "neu",
-    "tts": "کیفِ مَن مِشکی اَست."
-   },
-   {
-    "fa": "چای سیاه می‌خورم.",
-    "fin": "chāy-e siyāh mikhoram.",
-    "de": "Ich trinke schwarzen Tee.",
-    "quelle": "neu",
-    "tts": "چای سِیاه می‌خورَم."
-   }
-  ],
-  "quelle": "Kursnotizen",
-  "manuell": false,
-  "tts": "مِشکی = سِیاه"
  },
  {
   "id": 3133,

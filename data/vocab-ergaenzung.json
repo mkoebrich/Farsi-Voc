@@ -902,19 +902,19 @@
  {
   "id": 4037,
   "fa": "فروشگاه زنجیره‌ای",
-  "fin": "forushgāh-e zanjire-yi",
+  "fin": "forushgāh-e zanjire'i",
   "de": "Filialgeschäft, Ladenkette",
   "bsp": [
    {
     "fa": "این فروشگاه زنجیره‌ای در همه‌ی شهرها شعبه دارد.",
-    "fin": "in forushgāh-e zanjire-yi dar hame-ye shahr-hā sho'be dārad.",
+    "fin": "in forushgāh-e zanjire'i dar hame-ye shahr-hā sho'be dārad.",
     "de": "Diese Ladenkette hat Filialen in allen Städten.",
     "quelle": "neu",
     "tts": "این فُروشگاهِ زَنجیره‌ای دَر هَمه‌ی شَهرها شُعبه دارَد."
    },
    {
     "fa": "از فروشگاه زنجیره‌ای نان و شیر خریدم.",
-    "fin": "az forushgāh-e zanjire-yi nān va shir kharidam.",
+    "fin": "az forushgāh-e zanjire'i nān va shir kharidam.",
     "de": "Ich habe in der Ladenkette Brot und Milch gekauft.",
     "quelle": "neu",
     "tts": "اَز فُروشگاهِ زَنجیره‌ای نان وَ شیر خَریدَم."

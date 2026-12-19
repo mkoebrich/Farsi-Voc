@@ -281,6 +281,7 @@
     if (tk.slice(0, 3) === 'pa_') {
       h.push('Das Passiv mit shodan ist vor allem schriftlich (Nachrichten, Texte). Gesprochen nimmt man oft das Aktiv oder «می‌گن» (man sagt). Verneint wird shodan, das Partizip bleibt bejaht.');
       h.push('Nicht bei allen Verben möglich: nur bei Verben mit Objekt.');
+      h.push('Komplexverben mit kardan bilden kein Passiv mit karde shodan. Stattdessen ersetzt shodan das kardan: [[tamiz kardan]] → [[tamiz shodan]]. Für „etwas wurde gemacht“ sagt man [[anjām shod]] (انجام شد).');
     }
     if (tk === 'perf') {
       const part = participle(v, false);
@@ -304,7 +305,9 @@
     }
     if (v.k === 'raftan' && tk === 'subj' && !neg) h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
     if (v.k === 'raftan' && tk === 'impv' && !neg) h.push('Umgangssprachlich (ihr): [[berin]].');
-    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen (unten, „kurz“): Das Hilfsverb wird an den Nominalteil angehängt. Gesprochen: [[' + nom.fin + 'in]] (ihr), [[' + nom.fin + 'an]] (sie).');
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen (unten): Das Hilfsverb wird an den Nominalteil angehängt. „kurz“ ist die geschriebene Kurzform, „ugs.“ die gesprochene.');
+    if (v.k === 'nushidan' && tk === 'prs') h.push('Im Gespräch sagt man khordan: آب می‌خورم [[āb mi-khoram]].');
+    if (v.k === 'āmukhtan' && tk === 'prs') h.push('Im Gespräch sagt man yād gereftan: یاد می‌گیرم [[yād mi-giram]].');
     if (tk === 'prs') h.push('Gesprochen wird das Präsens meist verkürzt (Zeilen „ugs.“): Endungen -am -i -e -im -in -an, der Stamm wird oft kürzer.');
     if (v.k === 'āvardan' && nom && nom.fin === 'dar' && !neg && (tk === 'subj' || tk === 'impv')) h.push('Umgangssprachlich: [[dar biyāram]] · [[dar biyār]].');
     if (nom && (tk === 'subj' || tk === 'impv')) {
@@ -325,7 +328,7 @@
   const E_COL = [['م', 'am'], ['ی', 'i'], ['ه', 'e'], ['یم', 'im'], ['ین', 'in'], ['ن', 'an']];
   // Umgangssprachliches Präsens: Endungen -am -i -e -im -in -an, Stamm kontrahiert (rav→r, gu→g, shav→sh, deh→d)
   function colloquialPrs(v, neg, nom) {
-    if (v.cop || v.k === 'istādan' || v.k === 'shostan') return null;
+    if (v.cop || v.k === 'istādan' || v.k === 'nushidan' || v.k === 'āmukhtan') return null;
     let out;
     if (v.colf) {
       out = v.colf.map(a => neg ? P('ن' + a[0], 'ne' + a[1], 'نِ' + a[0]) : P(a[0], a[1], a[0]));
@@ -339,13 +342,24 @@
     }
     if (nom) out = out.map(f => joinNom(nom, f));
     const formal = presForms(v, neg, true).map(f => nom ? joinNom(nom, f) : f);
-    return out.some((f, i) => f.fa !== formal[i].fa) ? out : null;   // nur zeigen, wenn die gesprochene Form abweicht
+    return out.some((f, i) => f.fa !== formal[i].fa || f.fin !== formal[i].fin) ? out : null;   // nur zeigen, wenn die gesprochene Form abweicht
   }
-  // Kopula-Kurzformen: montazer + -am, -i, -e, -im, -id, -and
-  function copShort(nom) {
-    if (/[اوی]$/.test(nom.fa)) return null;
-    const E = [['م', 'am'], ['ی', 'i'], ['ه', 'e'], ['یم', 'im'], ['ید', 'id'], ['ند', 'and']];
-    return E.map(e => P(nom.fa + e[0], nom.fin + e[1], nom.tts + (e[1] === 'am' || e[1] === 'and' ? FATHA : '') + e[0]));
+  // Kopula-Kurzformen: Nominalteil + Kopula. Regeln nach dem Auslaut des Nominalteils.
+  // ugs = gesprochen (3. Sg. -e, 2. Pl. -in, 3. Pl. -an)
+  function copShort(nom, ugs) {
+    const last = nom.fa.slice(-1), Z = '\u200c', F = FATHA;
+    let S;   // [fa, fin, tts] je Person
+    if (last === 'ا' || last === 'و') {
+      S = [['یم', '-yam', 'ی' + F + 'م'], ['یی', '-yi', 'یی'], ['ست', 'st', 'ست'], ['ییم', '-yim', 'ییم'], ['یید', '-yid', 'یید'], ['یند', '-yand', 'ی' + F + 'ند']];
+      if (ugs) { S[4] = ['یین', '-yin', 'یین']; S[5] = ['یان', '-yan', 'یان']; }
+    } else if (last === 'ه' || last === 'ی') {
+      S = [[Z + 'ام', '-am', Z + 'ا' + F + 'م'], [Z + 'ای', '-i', Z + 'ای'], [' است', ' ast', ' ا' + F + 'ست'], [Z + 'ایم', '-im', Z + 'ایم'], [Z + 'اید', '-id', Z + 'اید'], [Z + 'اند', '-and', Z + 'ا' + F + 'ند']];
+      if (ugs) { S[4] = [Z + 'این', '-in', Z + 'این']; S[5] = [Z + 'ان', '-an', Z + 'ا' + F + 'ن']; }
+    } else {
+      S = [['م', 'am', F + 'م'], ['ی', 'i', 'ی'], [' است', ' ast', ' ا' + F + 'ست'], ['یم', 'im', 'یم'], ['ید', 'id', 'ید'], ['ند', 'and', F + 'ند']];
+      if (ugs) { S[2] = ['ه', 'e', KASRA + 'ه']; S[4] = ['ین', 'in', 'ین']; S[5] = ['ن', 'an', F + 'ن']; }
+    }
+    return S.map(e => P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
   }
   function extras(v, tk, neg, nom) {
     const res = [];
@@ -357,8 +371,8 @@
       if (c) c.forEach((f, i) => res.push({ label: UGS[i], ...f }));
     }
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
-      const c = copShort(nom);
-      if (c) c.forEach((f, i) => res.push({ label: 'kurz ' + UGS[i].slice(5), ...f }));
+      copShort(nom, false).forEach((f, i) => res.push({ label: 'kurz ' + UGS[i].slice(5), ...f }));
+      if (!/[اوهی]$/.test(nom.fa)) copShort(nom, true).forEach((f, i) => res.push({ label: UGS[i], ...f }));
     }
     return res;
   }

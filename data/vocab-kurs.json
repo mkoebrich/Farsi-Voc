@@ -938,11 +938,11 @@
     "tts": "نَیامَد، زیرا مَریض بود."
    },
    {
-    "fa": "زیرا هوا سرد است، کت می‌پوشم.",
-    "fin": "zirā havā sard ast, kot mipusham.",
+    "fa": "چون هوا سرد است، کت می‌پوشم.",
+    "fin": "chon havā sard ast, kot mipusham.",
     "de": "Weil es kalt ist, ziehe ich ein Jackett an.",
     "quelle": "Kurs",
-    "tts": "زیرا هَوا سَرد اَست، کُت می‌پوشَم."
+    "tts": "چون هَوا سَرد اَست، کُت می‌پوشَم."
    }
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
@@ -2306,11 +2306,11 @@
   "de": "wo",
   "bsp": [
    {
-    "fa": "معلم کجا است؟",
-    "fin": "mo'allem kojā ast?",
+    "fa": "معلم کجاست؟",
+    "fin": "mo'allem kojāst?",
     "de": "Wo ist der Lehrer?",
     "quelle": "Kurs",
-    "tts": "مُعَلِم کُجا اَست؟"
+    "tts": "مُعَلِم کُجاست؟"
    },
    {
     "fa": "شما کجا زندگی می‌کنید؟",
@@ -3227,19 +3227,19 @@
  {
   "id": 4230,
   "fa": "شکلات پسته‌ای",
-  "fin": "shokolāt-e pesteyi",
+  "fin": "shokolāt-e peste'i",
   "de": "Pistazienschokolade",
   "bsp": [
    {
     "fa": "شکلات پسته‌ای خیلی خوشمزه است.",
-    "fin": "shokolāt-e pesteyi kheili khoshmaze ast.",
+    "fin": "shokolāt-e peste'i kheili khoshmaze ast.",
     "de": "Pistazienschokolade ist sehr lecker.",
     "quelle": "Kurs",
     "tts": "شُکُلاتِ پِسته‌ای خَیلی خوشمَزه اَست."
    },
    {
     "fa": "یک شکلات پسته‌ای می‌خواهم.",
-    "fin": "yek shokolāt-e pesteyi mikhāham.",
+    "fin": "yek shokolāt-e peste'i mikhāham.",
     "de": "Ich möchte eine Pistazienschokolade.",
     "quelle": "Kurs",
     "tts": "یِک شُکُلاتِ پِسته‌ای می‌خواهَم."
@@ -3352,7 +3352,7 @@
  {
   "id": 4235,
   "fa": "بکن / کن / بکنید",
-  "fin": "bekon / kon / bekonid",
+  "fin": "bokon / kon / bokonid",
   "de": "mach! / macht! (Imperativ von کردن)",
   "bsp": [
    {
@@ -3372,7 +3372,7 @@
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
   "manuell": true,
-  "tts": "بِکُن / کُن / بِکُنید"
+  "tts": "بُکُن / کُن / بُکُنید"
  },
  {
   "id": 4236,
@@ -3502,15 +3502,15 @@
  {
   "id": 4241,
   "fa": "بخور / بخورید",
-  "fin": "bekhor / bekhorid",
+  "fin": "bokhor / bokhorid",
   "de": "iss!, trink! / esst!, trinkt! (Imperativ von خوردن)",
   "bsp": [
    {
     "fa": "بنشین و بخور!",
-    "fin": "beneshin va bekhor!",
+    "fin": "beneshin va bokhor!",
     "de": "Setz dich und iss!",
     "quelle": "Kurs",
-    "tts": "بِنِشین وَ بِخور!"
+    "tts": "بِنِشین وَ بُخور!"
    },
    {
     "fa": "زیاد نخور!",
@@ -3522,17 +3522,17 @@
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
   "manuell": true,
-  "tts": "بِخور / بِخورید"
+  "tts": "بُخور / بُخورید"
  },
  {
   "id": 4242,
   "fa": "بخواه / بخواهید",
-  "fin": "bekhāh / bekhāhid",
+  "fin": "bekhā / bekhāhid",
   "de": "verlange!, wünsche! / verlangt!, wünscht! (Imperativ von خواستن)",
   "bsp": [
    {
     "fa": "از او کمک بخواه!",
-    "fin": "az u komak bekhāh!",
+    "fin": "az u komak bekhā!",
     "de": "Bitte ihn/sie um Hilfe!",
     "quelle": "Kurs",
     "tts": "اَز او کُمَک بِخواه!"
@@ -3777,27 +3777,27 @@
  {
   "id": 4252,
   "fa": "بکنم",
-  "fin": "bekonam",
-  "de": "ich tue / ich würde tun (Konjunktiv 1 von کردن)",
+  "fin": "bokonam",
+  "de": "(dass) ich tue (Konjunktiv von کردن)",
   "bsp": [
    {
     "fa": "شاید ۳ کیلو اضافه بکنم.",
-    "fin": "shāyad se kilo ezāfe bekonam.",
+    "fin": "shāyad se kilo ezāfe bokonam.",
     "de": "Vielleicht nehme ich 3 Kilo zu.",
     "quelle": "Kurs",
-    "tts": "شایَد ۳ کیلو اِضافه بِکُنَم."
+    "tts": "شایَد ۳ کیلو اِضافه بُکُنَم."
    },
    {
     "fa": "می‌خواهم کار بکنم.",
-    "fin": "mikhāham kār bekonam.",
+    "fin": "mikhāham kār bokonam.",
     "de": "Ich möchte arbeiten.",
     "quelle": "Kurs",
-    "tts": "می‌خواهَم کار بِکُنَم."
+    "tts": "می‌خواهَم کار بُکُنَم."
    }
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
   "manuell": true,
-  "tts": "بِکُنَم"
+  "tts": "بُکُنَم"
  },
  {
   "id": 4253,
@@ -3828,7 +3828,7 @@
   "id": 4254,
   "fa": "بخوانیم",
   "fin": "bekhānim",
-  "de": "lasst uns singen/lesen (Konjunktiv 1 von خواندن)",
+  "de": "lasst uns singen/lesen (Konjunktiv von خواندن)",
   "bsp": [
    {
     "fa": "بیا آهنگ کریسمس بخوانیم.",
@@ -4002,52 +4002,52 @@
  {
   "id": 4261,
   "fa": "ساعت یک و ربع",
-  "fin": "sā'at-e yek va rob'",
+  "fin": "sā'at yek-o rob'",
   "de": "Viertel nach eins (1:15 Uhr)",
   "bsp": [
    {
     "fa": "ساعت یک و ربع است.",
-    "fin": "sā'at yek va rob' ast.",
+    "fin": "sā'at yek-o rob' ast.",
     "de": "Es ist Viertel nach eins.",
     "quelle": "Kurs",
-    "tts": "ساعَت یِک وَ رُبع اَست."
+    "tts": "ساعَت یِک و رُبع اَست."
    },
    {
     "fa": "کلاس ساعت سه و ربع شروع می‌شود.",
-    "fin": "kelās sā'at-e se va rob' shoru' mishavad.",
+    "fin": "kelās sā'at-e se-o rob' shoru' mishavad.",
     "de": "Der Kurs beginnt um Viertel nach drei.",
     "quelle": "Kurs",
-    "tts": "کِلاس ساعَتِ سه وَ رُبع شُروع می‌شَوَد."
+    "tts": "کِلاس ساعَتِ سه و رُبع شُروع می‌شَوَد."
    }
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
   "manuell": true,
-  "tts": "ساعَتِ یِک وَ رُبع"
+  "tts": "ساعَت یِک و رُبع"
  },
  {
   "id": 4262,
   "fa": "ساعت دو و نیم",
-  "fin": "sā'at-e do va nim",
+  "fin": "sā'at do-o nim",
   "de": "halb drei (2:30 Uhr)",
   "bsp": [
    {
     "fa": "ساعت دو و نیم است.",
-    "fin": "sā'at do va nim ast.",
+    "fin": "sā'at do-o nim ast.",
     "de": "Es ist halb drei.",
     "quelle": "Kurs",
-    "tts": "ساعَت دو وَ نیم اَست."
+    "tts": "ساعَت دو و نیم اَست."
    },
    {
     "fa": "ساعت دو و نیم ناهار می‌خورم.",
-    "fin": "sā'at-e do va nim nāhār mikhoram.",
+    "fin": "sā'at-e do-o nim nāhār mikhoram.",
     "de": "Um halb drei esse ich zu Mittag.",
     "quelle": "Kurs",
-    "tts": "ساعَتِ دو وَ نیم ناهار می‌خورَم."
+    "tts": "ساعَتِ دو و نیم ناهار می‌خورَم."
    }
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
   "manuell": true,
-  "tts": "ساعَتِ دو وَ نیم"
+  "tts": "ساعَت دو و نیم"
  },
  {
   "id": 4263,
@@ -4203,10 +4203,10 @@
   "bsp": [
    {
     "fa": "کتابم روی میز است.",
-    "fin": "ketābam ru-ye miz ast.",
+    "fin": "ketābam ruye miz ast.",
     "de": "Mein Buch liegt auf dem Tisch.",
     "quelle": "neu",
-    "tts": "کِتابَم روی میز اَست."
+    "tts": "کِتابَم رویِ میز اَست."
    },
    {
     "fa": "مادرش در تهران زندگی می‌کند.",
@@ -4240,11 +4240,11 @@
     "tts": "دیروز فیلمی دیدَم."
    },
    {
-    "fa": "یک روز خوب",
-    "fin": "yek ruz-e khub",
-    "de": "ein guter Tag",
+    "fa": "روز خوبی بود",
+    "fin": "ruz-e khubi bud",
+    "de": "Es war ein schöner Tag.",
     "quelle": "neu",
-    "tts": "یِک روزِ خوب"
+    "tts": "روزِ خوبی بود"
    }
   ],
   "quelle": "neu",
