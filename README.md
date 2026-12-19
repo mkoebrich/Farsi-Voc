@@ -25,7 +25,9 @@ Auf der Startseite (Knopf „Verben konjugieren“) und auf der aufgedeckten Kar
 - Zeitformen: Präsens, Verlaufsform Präsens, Präteritum, Imperfekt, Verlaufsform Vergangenheit, Perfekt, Plusquamperfekt, Futur, Konjunktiv Präsens, Konjunktiv Perfekt, Imperativ (du / ihr). Jeweils bejahend und verneint.
 - Die Formen werden per Regel erzeugt (`konj.js`). `data/verben.json` enthält pro Grundverb nur zwei Stämme (Präteritalstamm, Präsensstamm) mit Umschrift und `tts` sowie Sonderkennzeichen (z. B. `dāshtan` ohne mi-, `budan` mit Kopula hastam/nistam).
 - Ein neues Verb, dessen Grundverb schon in `verben.json` steht, ist automatisch dabei, sobald es in der Vokabelliste steht (Farsi und Umschrift enden auf dem Grundverb). Ein neues Grundverb braucht einen Eintrag in `verben.json`.
-- Alle Formen sind regelbasiert erzeugt und noch nicht von einer Person mit Farsi-Kenntnissen durchgesehen. Besonders prüfen: Konjunktiv/Imperativ von Komplexverben (be- ja oder nein) und unregelmäßige Stämme.
+- Unter der Tabelle stehen Hinweise zur Zeitform (z. B. ugs. Formen, Etiketten wie „literarisch“ oder „selten“) und eingeklappt alle gleich geschriebenen Formen anderer Verben oder Zeitformen. Diese Liste entsteht automatisch aus den Regeln.
+- Die Verlaufsformen haben keine Verneinung (verneint wird das einfache Präsens bzw. Imperfekt). Die Umschrift des Imperativs Singular folgt der gesprochenen Form (besho, bede, bekhā).
+- Alle Formen sind regelbasiert erzeugt und wurden durch eine KI-Prüfung (Korrekturen vom 19.12.2026) überarbeitet, aber noch nicht von einer Lehrkraft durchgesehen. Besonders prüfen: Konjunktiv/Imperativ von Komplexverben (be- ja oder nein) und unregelmäßige Stämme.
 
 ## Lernlogik
 - „Gewusst“: Wort kommt erst nach 8 bis 20 Sessions wieder. Sind keine Wörter mehr fällig, geht es trotzdem weiter: Dann kommen die gewussten Wörter dran, deren Pause als Nächstes endet. Ein Tageslimit gibt es nicht.

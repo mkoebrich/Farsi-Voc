@@ -175,3 +175,13 @@ body{padding:env(safe-area-inset-top,0) 12px env(safe-area-inset-bottom,0)}
 .cfa{font-family:Vazirmatn,sans-serif;font-size:22px;direction:rtl;line-height:1.5}
 .cfin{font-style:italic;color:var(--mut);font-size:13px}
 .cf .spk{margin:0 6px 0 0}
+.conj-hints{margin-top:8px}
+.chint{font-size:13px;background:var(--w2);border-radius:10px;padding:8px 10px;margin-top:6px}
+.chint i{color:var(--mut)}
+.pill{display:inline-block;font-size:11px;background:var(--nobg);color:var(--no);border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.cf .xl{font-size:11px;color:var(--mut);display:block}
+.conj-homo{margin-top:10px;font-size:13px}
+.conj-homo summary{cursor:pointer;color:var(--mut)}
+.conj-homo .hl{margin-top:6px;padding-top:6px;border-top:1px solid var(--line)}
+.conj-homo i{color:var(--mut)}
+.conj-none{font-size:14px;color:var(--mut);padding:8px 0}

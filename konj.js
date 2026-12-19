@@ -36,7 +36,11 @@
     const a = st.fa.charAt(0) === 'آ';
     if (kind === 'mi') return cat(P('می', 'mi', 'می'), st, 'z');
     if (kind === 'nemi') return cat(P('نمی', 'nemi', 'نِمی'), st, 'z');
-    if (kind === 'na') return a ? P('نیا' + st.fa.slice(1), 'nay' + st.fin, 'نیا' + st.tts.slice(1)) : P('ن' + st.fa, 'na' + st.fin, 'نَ' + st.tts);
+    if (kind === 'na') {
+      if (a) return P('نیا' + st.fa.slice(1), 'nay' + st.fin, 'نیا' + st.tts.slice(1));
+      if (st.fa.slice(0, 2) === 'ای') return P('ن' + st.fa, 'nay' + st.fin, 'نَ' + st.tts);   // istādan: nayistādam
+      return P('ن' + st.fa, 'na' + st.fin, 'نَ' + st.tts);
+    }
     if (kind === 'be') {
       if (a) return P('بیا' + st.fa.slice(1), 'biy' + st.fin, 'بیا' + st.tts.slice(1));
       return bo ? P('ب' + st.fa, 'bo' + st.fin, 'بُ' + st.tts) : P('ب' + st.fa, 'be' + st.fin, 'بِ' + st.tts);
@@ -54,10 +58,15 @@
   const BASH = P('باش', 'bāsh', 'باش');
   const BUD = P('بود', 'bud', 'بود');
 
-  // Hilfsverben (kardan, shodan ...) bilden Komplexverben: dort entfällt be- im Konjunktiv/Imperativ
-  const LIGHT = new Set(['kardan', 'shodan', 'dādan', 'zadan', 'dāshtan', 'gereftan', 'budan']);
 
-  // Zeitformen: Schlüssel, Name, Bauformel
+  // Komplexverben: Bei diesen Hilfsverben steht im Konjunktiv und Imperativ kein be-.
+  // Bei dādan, zadan, gereftan und allen anderen Verben steht be- (javāb bede, harf bezan, tasmim begir).
+  const NO_BE = new Set(['kardan', 'shodan', 'dāshtan', 'budan']);
+  // Präverben (bar-, dar-, bāz-, vā-, var-, pas-) bekommen nie be-
+  const PREVERB = new Set(['bar', 'dar', 'bāz', 'vā', 'var', 'pas']);
+  const noBe = (v, nom) => !!nom && (NO_BE.has(v.k) || PREVERB.has(nom.fin));
+
+  // Zeitformen: Schlüssel, Name, Bauformel, Verwendung
   const TENSES = [
     { k: 'prs', name: 'Präsens', how: 'mi- + Präsensstamm + Endung', use: 'Gegenwart und Gewohnheiten (ich gehe), auch für die nahe Zukunft (morgen gehe ich). Im Alltag ersetzt es oft das Futur.' },
     { k: 'prog', name: 'Verlaufsform Präsens', how: 'dār- + Präsens', use: 'Eine Handlung, die gerade jetzt abläuft (ich bin gerade dabei zu gehen).' },
@@ -83,6 +92,7 @@
   }
   function tensesFor(v) { return TENSES.filter(t => available(v, t.k)); }
 
+  // Partizip (Stamm + e); verneint mit na- (nayāmade, narafte). Das Hilfsverb bleibt immer bejaht.
   function participle(v, neg) {
     const s = v.pst;
     const p = P(s.fa + 'ه', s.fin + 'e', s.tts + KASRA + 'ه');
@@ -102,12 +112,25 @@
     return withEnds(pre(neg ? 'nemi' : 'mi', v.pst), E_PST, false);
   }
 
-  // Liefert 6 Formen (oder bei Imperativ: [du, ihr] in Plätzen 1 und 4, sonst null)
-  function forms(v, tk, neg, nom, light) {
+  // Umschrift des Imperativs Singular (nur Umschrift und Vorlesetext, die Schrift bleibt):
+  // -av am Ende wird -o (besho, bedo), wortfinales h nach Vokal fällt weg (bede, bekhā).
+  function fixImpSg(f) {
+    if (!f) return f;
+    let fin = f.fin, tts = f.tts;
+    if (/(?:r|sh|d)av$/.test(fin)) { fin = fin.slice(0, -2) + 'o'; tts = tts.replace(/\u064Eو$/, 'و'); }
+    else if (/deh$/.test(fin)) fin = fin.slice(0, -1);
+    else if (/khāh$/.test(fin)) fin = fin.slice(0, -1);
+    return P(f.fa, fin, tts);
+  }
+
+  // Liefert 6 Formen (bei Imperativ nur Platz 1 = du und 4 = ihr), oder null, wenn es die Form nicht gibt
+  function forms(v, tk, neg, nom) {
+    if (!available(v, tk)) return null;
     let out;
     switch (tk) {
       case 'prs': out = presForms(v, neg, true); break;
       case 'prog': {
+        if (neg) return null;   // Die Verlaufsform hat keine Verneinung: verneint wird das einfache Präsens
         const pf = presForms(v, neg, true);
         out = withEnds(DAR, E_PRS, false).map((a, i) => cat(a, nom ? cat(nom, pf[i], ' ') : pf[i], ' '));
         nom = null;   // Nominalteil steht schon hinter dār-
@@ -116,6 +139,7 @@
       case 'pst': out = withEnds(bare(v, neg), E_PST, false); break;
       case 'imperf': out = pastImperf(v, neg); break;
       case 'pprog': {
+        if (neg) return null;   // verneint wird das Imperfekt
         const pf = pastImperf(v, neg);
         out = withEnds(DASHT, E_PST, false).map((a, i) => cat(a, nom ? cat(nom, pf[i], ' ') : pf[i], ' '));
         nom = null;
@@ -127,9 +151,8 @@
         break;
       }
       case 'plus': {
-        const part = P(v.pst.fa + 'ه', v.pst.fin + 'e', v.pst.tts + KASRA + 'ه');
-        const b = neg ? pre('na', BUD) : BUD;
-        out = withEnds(b, E_PST, false).map(a => cat(part, a, ' '));
+        const part = participle(v, neg);    // na- am Partizip, budam bleibt bejaht
+        out = withEnds(BUD, E_PST, false).map(a => cat(part, a, ' '));
         break;
       }
       case 'fut': {
@@ -138,36 +161,36 @@
         break;
       }
       case 'subj': {
-        if (v.subjAsPerf) {
-          const part = P(v.pst.fa + 'ه', v.pst.fin + 'e', v.pst.tts + KASRA + 'ه');
-          const b = neg ? pre('na', BASH) : BASH;
-          out = withEnds(b, E_PRS, false).map(a => cat(part, a, ' '));
+        if (v.subjAsPerf) {   // dāshtan: dāshte bāsham, verneint nadāshte bāsham
+          const part = participle(v, neg);
+          out = withEnds(BASH, E_PRS, false).map(a => cat(part, a, ' '));
           break;
         }
         if (v.cop) { out = withEnds(neg ? pre('na', BASH) : BASH, E_PRS, false); break; }
         let st;
         if (neg) st = pre('na', v.prs);
-        else st = (nom && LIGHT.has(v.k)) ? v.prs : pre('be', v.prs, v.bo);
+        else st = noBe(v, nom) ? v.prs : pre('be', v.prs, v.bo);
         out = withEnds(st, E_PRS, v.vow);
         break;
       }
       case 'subjperf': {
-        const part = P(v.pst.fa + 'ه', v.pst.fin + 'e', v.pst.tts + KASRA + 'ه');
-        const b = neg ? pre('na', BASH) : BASH;
-        out = withEnds(b, E_PRS, false).map(a => cat(part, a, ' '));
+        const part = participle(v, neg);
+        out = withEnds(BASH, E_PRS, false).map(a => cat(part, a, ' '));
         break;
       }
       case 'impv': {
         const I = v.imp;
-        if (I) {
-          const a = neg ? I.nsg : I.sg, b = neg ? I.npl : I.pl;
-          out = [null, P(a[0], a[1], a[2]), null, null, P(b[0], b[1], b[2]), null];
-          out[1] = P(a[0], a[1], a[2]);
-          break;
+        let sg, pl;
+        if (I && I.sg) {
+          const a = neg ? I.nsg : I.sg;
+          sg = P(a[0], a[1], a[2]);
         }
-        const plain = neg ? pre('na', v.prs) : ((nom && LIGHT.has(v.k)) || v.noBeImp) ? v.prs : pre('be', v.prs, v.bo);
-        const sg = plain;
-        const pl = withEnds(plain, [E_PRS[4]], v.vow)[0];
+        const plain = neg ? pre('na', v.prs) : (noBe(v, nom) || v.noBeImp) ? v.prs : pre('be', v.prs, v.bo);
+        if (!sg) sg = fixImpSg(plain);
+        if (I && I.pl) {
+          const b = neg ? I.npl : I.pl;
+          pl = P(b[0], b[1], b[2]);
+        } else pl = withEnds(plain, [E_PRS[4]], v.vow)[0];
         out = [null, sg, null, null, pl, null];
         break;
       }
@@ -177,5 +200,99 @@
     return out;
   }
 
-  global.Konj = { TENSES, tensesFor, forms, available };
+  // ---------- Hinweise zu einer Zeitform ----------
+  // In den Texten steht [[...]] für Umschrift. Die App wandelt sie je nach Schalter um.
+  const SHORT_P = ['1. Sg.', '2. Sg.', '3. Sg.', '1. Pl.', '2. Pl.', '3. Pl.'];
+  const FORMAL_IMP = { raftan: 'borow', shodan: 'beshow', davidan: 'bedow', dādan: 'bedeh', khāstan: 'bekhāh' };
+
+  function label(v, tk) {
+    if (v.k === 'budan' && tk === 'imperf') return 'literarisch';
+    if (v.k === 'khāstan' && tk === 'impv') return 'selten';
+    return null;
+  }
+
+  let VERBS = [], IDX = null;
+  function setVerbs(list) { VERBS = list || []; IDX = null; }
+  function buildIdx() {
+    IDX = new Map();
+    VERBS.forEach(v => tensesFor(v).forEach(t => [false, true].forEach(neg => {
+      const f = forms(v, t.k, neg, null);
+      if (!f) return;
+      f.forEach((x, i) => {
+        if (!x) return;
+        const a = IDX.get(x.fa) || [];
+        a.push({ k: v.k, de: v.de, tk: t.k, tn: t.name, neg, i, fin: x.fin });
+        IDX.set(x.fa, a);
+      });
+    })));
+  }
+  const descr = e => '[[' + e.fin + ']] (' + e.k + (e.de ? ' – ' + e.de : '') + ', ' + SHORT_P[e.i] + ' ' + e.tn + (e.neg ? ' verneint' : '') + ')';
+
+  // Gleich geschriebene Formen (anderes Verb, andere Zeitform oder andere Person)
+  function homographs(v, tk, neg) {
+    if (!IDX) buildIdx();
+    const f = forms(v, tk, neg, null);
+    const res = [];
+    if (!f) return res;
+    f.forEach((x, i) => {
+      if (!x) return;
+      const others = (IDX.get(x.fa) || []).filter(e => !(e.k === v.k && e.tk === tk && e.neg === neg && e.i === i));
+      if (!others.length) return;
+      const self = { k: v.k, de: v.de, tk, tn: TENSES.find(t => t.k === tk).name, neg, i, fin: x.fin };
+      res.push('«' + x.fa + '»: ' + [self].concat(others).map(descr).join(' · '));
+    });
+    return res;
+  }
+
+  // Liste von Hinweisen (Texte) für eine Zeitform
+  function hints(v, tk, neg, nom) {
+    const h = [];
+    const first = (t, n) => { const f = forms(v, t, n, nom); return f && f[0]; };
+    if (tk === 'perf') {
+      const part = participle(v, false);
+      h.push('3. Person Singular: «' + part.fa + ' است» wird getrennt geschrieben. Umgangssprachlich fällt است weg: «' + part.fa + '» [[' + part.fin + ']].');
+    }
+    if (tk === 'prog') {
+      const x = first('prs', true);
+      h.push('Vor allem gesprochene Sprache. Die Verlaufsform hat keine Verneinung: Verneint wird das einfache Präsens' + (x ? ' («' + x.fa + '»)' : '') + '.');
+    }
+    if (tk === 'pprog') {
+      const x = first('imperf', true);
+      h.push('Vor allem gesprochene Sprache. Keine Verneinung: Verneint wird das Imperfekt' + (x ? ' («' + x.fa + '»)' : '') + '.');
+    }
+    if (v.k === 'budan' && tk === 'imperf') h.push('Literarisch, veraltet. Für „war (gewöhnlich)“ steht im Alltag das Präteritum «بودم».');
+    if (v.k === 'bāridan') h.push('1. und 2. Person sind grammatisch möglich, im Alltag kommt praktisch nur die 3. Person vor («می‌بارد» – es regnet / schneit).');
+    if (v.k === 'khāstan' && tk === 'impv') h.push('Selten, im Alltag kaum gebraucht.');
+    if (v.k === 'istādan' && tk === 'impv' && !neg) h.push('Umgangssprachlich: «وایسا» [[vāysā]] (du) · «وایسین» [[vāysin]] (ihr).');
+    if (tk === 'impv' && FORMAL_IMP[v.k]) {
+      const f = FORMAL_IMP[v.k];
+      h.push('Förmlich gesprochen: [[' + (neg ? 'na' + f.replace(/^b[eo]/, '') : f) + ']].');
+    }
+    if (v.k === 'raftan' && tk === 'subj' && !neg) h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
+    if (v.k === 'raftan' && tk === 'impv' && !neg) h.push('Umgangssprachlich (ihr): [[berin]].');
+    if (nom && (tk === 'subj' || tk === 'impv')) {
+      const n = nom.fin;
+      if (PREVERB.has(n)) h.push('Verben mit Präverb (bar-, dar-, bāz-, vā-, var-, pas-) bekommen nie be-.');
+      else if (v.k === 'kardan') h.push('Üblich ohne be-. Umgangssprachlich betont auch mit bo-: [[' + n + ' bokon]].');
+      else if (v.k === 'shodan') h.push('Schriftlich ohne be-. Umgangssprachlich oft mit be-: [[' + n + ' beshe]].');
+      else if (v.k === 'dādan') h.push('Gesprochen meist mit be- ([[' + n + ' bede]]). Formell und schriftlich oft ohne be-.');
+      else if (v.k === 'zadan') h.push('Meist mit be- ([[' + n + ' bezan]]). Ohne be- nur literarisch.');
+      else if (v.k === 'gereftan') h.push('Meist mit be- ([[' + n + ' begir]]). Ohne be- nur literarisch.');
+      else if (v.k === 'dāshtan') h.push('Nie mit be-. Der Konjunktiv wird mit dem Partizip gebildet (dust dāshte bāsham).');
+    }
+    return h;
+  }
+
+  // Zusatzzeilen (umgangssprachliche Formen)
+  function extras(v, tk, neg) {
+    if (v.k === 'istādan' && tk === 'impv' && !neg) {
+      return [
+        { label: 'ugs. du', ...P('وایسا', 'vāysā', 'وایسا') },
+        { label: 'ugs. ihr', ...P('وایسین', 'vāysin', 'وایسین') }
+      ];
+    }
+    return [];
+  }
+
+  global.Konj = { TENSES, tensesFor, forms, available, hints, homographs, extras, label, setVerbs };
 })(typeof window !== 'undefined' ? window : globalThis);

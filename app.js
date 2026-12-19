@@ -799,7 +799,7 @@ function renderConj() {
   const c = conjItems[conjSel.idx];
   const head = $('conj-head'), table = $('conj-table');
   head.textContent = ''; table.textContent = '';
-  if (!c) { $('conj-how').textContent = ''; $('conj-note').textContent = ''; return; }
+  if (!c) { $('conj-how').textContent = ''; $('conj-note').textContent = ''; $('conj-hints').textContent = ''; $('conj-homo').classList.add('hidden'); return; }
   const b = c.base;
   const fa = document.createElement('div');
   fa.className = 'fa'; fa.lang = 'fa'; fa.textContent = c.fa;
@@ -812,32 +812,74 @@ function renderConj() {
   head.append(fa, de, st);
 
   const tn = Konj.TENSES.find(t => t.k === conjSel.tense);
-  $('conj-how').textContent = tn ? 'Bildung: ' + tn.how + '\nVerwendung: ' + tn.use : '';
+  const lab = Konj.label(b, conjSel.tense);
+  const how = $('conj-how');
+  how.textContent = tn ? 'Bildung: ' + tn.how + '\nVerwendung: ' + tn.use : '';
+  if (lab) { const pl = document.createElement('span'); pl.className = 'pill'; pl.textContent = lab; how.appendChild(pl); }
   const rows = Konj.forms(b, conjSel.tense, conjSel.neg, c.nom);
   if (rows) rows.forEach((f, i) => {
     if (!f) return;
-    const row = document.createElement('div');
-    row.className = 'crow';
-    const p = document.createElement('div');
-    p.className = 'cp';
-    p.textContent = PERSONS[i][0];
-    const pf = document.createElement('span');
-    pf.className = 'cpf'; pf.textContent = T(PERSONS[i][2]);
-    p.appendChild(pf);
-    const cell = document.createElement('div');
-    cell.className = 'cf';
-    const ffa = document.createElement('div');
-    ffa.className = 'cfa'; ffa.lang = 'fa'; ffa.textContent = f.fa;
-    ffa.appendChild(spk(f.fa, f.tts));
-    const ffin = document.createElement('div');
-    ffin.className = 'cfin'; ffin.textContent = T(f.fin);
-    cell.append(ffa, ffin);
-    row.append(p, cell);
-    table.appendChild(row);
+    table.appendChild(conjRow(PERSONS[i][0], T(PERSONS[i][2]), f));
   });
+  else {
+    const n = document.createElement('div');
+    n.className = 'conj-none';
+    n.textContent = 'Diese Zeitform gibt es für dieses Verb' + (conjSel.neg ? ' verneint' : '') + ' nicht.';
+    table.appendChild(n);
+  }
+  Konj.extras(b, conjSel.tense, conjSel.neg).forEach(x => table.appendChild(conjRow(x.label, '', x)));
+
+  // Hinweise zur Zeitform und zum Verb
+  const hs = $('conj-hints');
+  hs.textContent = '';
+  Konj.hints(b, conjSel.tense, conjSel.neg, c.nom).forEach(t => {
+    const d = document.createElement('div');
+    d.className = 'chint';
+    fillMarked(d, t);
+    hs.appendChild(d);
+  });
+
+  // Gleich geschriebene Formen
+  const homo = Konj.homographs(b, conjSel.tense, conjSel.neg);
+  const det = $('conj-homo'), list = $('conj-homo-list');
+  list.textContent = '';
+  det.classList.toggle('hidden', !homo.length);
+  det.open = false;
+  if (homo.length) {
+    $('conj-homo-sum').textContent = 'Gleich geschriebene Formen (' + homo.length + ')';
+    homo.forEach(t => { const d = document.createElement('div'); d.className = 'hl'; fillMarked(d, t); list.appendChild(d); });
+  }
+
   $('conj-note').textContent = c.nom
-    ? 'Komplexverb: Der Nominalteil (' + T(c.nom.fin) + ') bleibt unverändert, nur das Verb wird konjugiert. Im Konjunktiv und Imperativ entfällt dabei meist das be-.'
-    : (b.k === 'dāshtan' ? 'dāshtan hat im Präsens kein mi- (dāram). Der Konjunktiv wird mit dem Partizip gebildet.' : '');
+    ? 'Komplexverb: Der Nominalteil (' + T(c.nom.fin) + ') bleibt unverändert, nur das Verb wird konjugiert. mi- und na- stehen immer am Verbteil.'
+    : '';
+}
+
+// Eine Zeile der Tabelle: Person links, Form rechts
+function conjRow(pers, persFin, f) {
+  const row = document.createElement('div');
+  row.className = 'crow';
+  const p = document.createElement('div');
+  p.className = 'cp';
+  p.textContent = pers;
+  if (persFin) { const pf = document.createElement('span'); pf.className = 'cpf'; pf.textContent = persFin; p.appendChild(pf); }
+  const cell = document.createElement('div');
+  cell.className = 'cf';
+  const ffa = document.createElement('div');
+  ffa.className = 'cfa'; ffa.lang = 'fa'; ffa.textContent = f.fa;
+  ffa.appendChild(spk(f.fa, f.tts));
+  const ffin = document.createElement('div');
+  ffin.className = 'cfin'; ffin.textContent = T(f.fin);
+  cell.append(ffa, ffin);
+  row.append(p, cell);
+  return row;
+}
+// Text mit [[Umschrift]]: die Umschrift kursiv und passend zum Schalter (nur textContent, kein HTML)
+function fillMarked(el, text) {
+  text.split(/\[\[(.*?)\]\]/).forEach((part, i) => {
+    if (i % 2) { const it = document.createElement('i'); it.textContent = T(part); el.appendChild(it); }
+    else el.appendChild(document.createTextNode(part));
+  });
 }
 
 function openConj(idx) {
@@ -854,7 +896,7 @@ function setupConj() {
   $('conj-open').onclick = () => openConj(-1);
   $('conj-link').onclick = e => { e.stopPropagation(); openConj(conjFor(cur.id)); };
   $('conj-back').onclick = () => show(conjFrom);
-  $('conj-q').oninput = () => { conjOptions(); conjTenseOptions(); renderConj(); };
+  $('conj-q').oninput = () => { conjSel.idx = -1; conjOptions(); conjTenseOptions(); renderConj(); };
   $('conj-verb').onchange = e => { conjSel.idx = +e.target.value; conjTenseOptions(); renderConj(); };
   $('conj-tense').onchange = e => { conjSel.tense = e.target.value; renderConj(); };
   $('conj-neg').onclick = e => {
@@ -904,6 +946,7 @@ fetch('data/vocab.json')
   .then(([ex, verbs]) => {
     extra = (ex && ex.w) || {};
     if (window.Konj && Array.isArray(verbs) && verbs.length) { try { buildConjItems(verbs); } catch (e) { conjItems = []; } }
+    if (window.Konj && Array.isArray(verbs)) Konj.setVerbs(verbs);
     setupConj();
     load();
     setupFilter();
@@ -926,7 +969,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v23';
+const BUILD = 'v24';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
