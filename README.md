@@ -9,6 +9,7 @@ Karteikarten-Trainer für Farsi-Vokabeln aus dem Kurs „Ba ham“. Läuft als W
 
 ## Dateien
 - `index.html`, `style.css`, `app.js`: die App
+- `konj.js` und `data/verben.json`: die Konjugation (siehe Abschnitt „Verben konjugieren“)
 - `data/vocab.json`: Vokabelliste, 916 Einträge (`id`, `fa`, `fin`, `de`, `bsp`, `quelle`, `manuell`). `bsp` ist eine Liste von Beispielsätzen mit `fa`, `fin`, `de`, `quelle`.
 - In `vocab.json`, `vocab-kurs.json`, `vocab-ergaenzung.json` und `extra.json` hat jedes Wort und jeder Satz ein Feld `tts` (Vorlesetext mit Vokalzeichen), erzeugt mit dem Skript `tts_vokalisieren.py` aus der Umschrift (`fin`). Das Skript liegt nicht im Repo. Neue Wörter bekommen ihr `tts` damit, siehe Skript-Kopf.
 - `data/vocab-kurs.json`: Vokabeln aus den Tafelbildern des Kurses (IDs ab 4101, derzeit 164 Wörter), die in der Liste noch fehlten. Weitere Kursdokumente kommen hier oder in eine weitere Ergänzungsdatei.
@@ -17,6 +18,14 @@ Karteikarten-Trainer für Farsi-Vokabeln aus dem Kurs „Ba ham“. Läuft als W
 - `data/extra.json`: Zusatzdaten pro Wort-ID: Niveau (`n`), Themen (`t`) und Synonyme (`s`) mit Hinweis und Beispielsatz. Ein Entwurf, nicht aus dem Kurs: Niveau, Themen und besonders die Farsi-Sätze der Synonyme sollte jemand mit Farsi-Kenntnissen gegenlesen. Nicht jedes Wort hat Synonyme. Ohne diese Datei läuft die App weiter, nur Filter und Synonyme fehlen.
 - `sw.js`: Offline-Nutzung (Cache `farsi-voc-v3`; bei jeder Änderung an Dateien die Versionsnummer erhöhen)
 - `widget/wort-des-tages.js`: Scriptable-Widget für den Home-Bildschirm (zufälliges Wort mit zufälligem Beispielsatz)
+
+## Verben konjugieren
+Auf der Startseite (Knopf „Verben konjugieren“) und auf der aufgedeckten Karte eines Verbs (Knopf „Konjugieren“). Alle Verben der App sind dabei, auch Komplexverben wie `kār kardan`.
+
+- Zeitformen: Präsens, Verlaufsform Präsens, Präteritum, Imperfekt, Verlaufsform Vergangenheit, Perfekt, Plusquamperfekt, Futur, Konjunktiv Präsens, Konjunktiv Perfekt, Imperativ (du / ihr). Jeweils bejahend und verneint.
+- Die Formen werden per Regel erzeugt (`konj.js`). `data/verben.json` enthält pro Grundverb nur zwei Stämme (Präteritalstamm, Präsensstamm) mit Umschrift und `tts` sowie Sonderkennzeichen (z. B. `dāshtan` ohne mi-, `budan` mit Kopula hastam/nistam).
+- Ein neues Verb, dessen Grundverb schon in `verben.json` steht, ist automatisch dabei, sobald es in der Vokabelliste steht (Farsi und Umschrift enden auf dem Grundverb). Ein neues Grundverb braucht einen Eintrag in `verben.json`.
+- Alle Formen sind regelbasiert erzeugt und noch nicht von einer Person mit Farsi-Kenntnissen durchgesehen. Besonders prüfen: Konjunktiv/Imperativ von Komplexverben (be- ja oder nein) und unregelmäßige Stämme.
 
 ## Lernlogik
 - „Gewusst“: Wort kommt erst nach 8 bis 20 Sessions wieder. Sind keine Wörter mehr fällig, geht es trotzdem weiter: Dann kommen die gewussten Wörter dran, deren Pause als Nächstes endet. Ein Tageslimit gibt es nicht.

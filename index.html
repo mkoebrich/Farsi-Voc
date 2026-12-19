@@ -87,6 +87,7 @@ document.documentElement.dataset.theme=t;})();
     </div>
 
     <button class="btn main" id="start">Session starten (20 Wörter)</button>
+    <button class="btn ghost" id="conj-open" type="button">Verben konjugieren</button>
 
     <div class="row2 small-gap">
       <button class="btn ghost" id="export">Sichern</button>
@@ -112,6 +113,7 @@ document.documentElement.dataset.theme=t;})();
       <div id="examples" class="examples hidden"></div>
       <div id="synonyms" class="synonyms hidden"></div>
       <div id="antonyms" class="synonyms hidden"></div>
+      <button class="btn small hidden" id="conj-link" type="button">Konjugieren</button>
       <div id="hint" class="hint">Antippen für die Lösung</div>
     </div>
     <div id="actions" class="row2 hidden">
@@ -123,6 +125,26 @@ document.documentElement.dataset.theme=t;})();
       <button class="btn ghost" id="next">Vor →</button>
     </div>
     <button class="btn ghost" id="abort">Session abbrechen</button>
+  </section>
+
+  <!-- Konjugieren -->
+  <section class="screen" id="s-conj">
+    <div class="row2 conj-top">
+      <button class="btn ghost" id="conj-back" type="button">← Zurück</button>
+      <div class="label conj-title">Verben konjugieren</div>
+    </div>
+    <label class="label" for="conj-q">Verb suchen</label>
+    <input type="search" id="conj-q" class="field" placeholder="z. B. raftan, gehen, رفتن" autocomplete="off">
+    <select id="conj-verb" class="field" aria-label="Verb"></select>
+    <div class="conj-head" id="conj-head"></div>
+    <label class="label" for="conj-tense">Zeitform</label>
+    <select id="conj-tense" class="field"></select>
+    <div class="segm" id="conj-neg" role="group" aria-label="Bejahung oder Verneinung">
+      <button type="button" data-neg="0" class="on">bejahend</button><button type="button" data-neg="1">verneint</button>
+    </div>
+    <div class="conj-how" id="conj-how"></div>
+    <div class="conj-table" id="conj-table"></div>
+    <p class="note" id="conj-note"></p>
   </section>
 
   <!-- Ende -->
@@ -139,6 +161,7 @@ document.documentElement.dataset.theme=t;})();
 
   <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
 </div>
+<script src="konj.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

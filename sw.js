@@ -1,7 +1,7 @@
 // Offline-Cache: App-Dateien und Vokabeln merken.
 // Netz zuerst: ist man online, kommt immer der neueste Stand; offline dient der Cache.
-const CACHE = 'farsi-voc-v21';
-const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json', 'flag-iran.svg', 'flag-de.svg', 'data/vocab.json', 'data/extra.json', 'data/vocab-ergaenzung.json', 'data/vocab-kurs.json', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
+const CACHE = 'farsi-voc-v22';
+const FILES = ['./', 'index.html', 'style.css', 'app.js', 'manifest.json', 'flag-iran.svg', 'flag-de.svg', 'data/vocab.json', 'data/extra.json', 'data/vocab-ergaenzung.json', 'data/vocab-kurs.json', 'data/verben.json', 'konj.js', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {
   // Jede Datei einzeln laden (am HTTP-Cache vorbei). Fehlt eine, bricht die Installation nicht ab.

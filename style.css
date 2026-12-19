@@ -153,3 +153,25 @@ body{padding:env(safe-area-inset-top,0) 12px env(safe-area-inset-bottom,0)}
 .spk:active{background:var(--bg)}
 .front .spk{font-size:22px}
 .toast{cursor:pointer;position:fixed;left:12px;right:12px;bottom:calc(14px + env(safe-area-inset-bottom,0));max-width:396px;margin:0 auto;background:var(--fg);color:var(--card);padding:12px 14px;border-radius:12px;font-size:13px;box-shadow:0 4px 14px var(--shadow);z-index:20}
+
+/* Konjugieren */
+.conj-top{align-items:center;margin-bottom:6px}
+.conj-top .btn{margin-top:0}
+.conj-title{margin:0;text-align:right}
+.field{width:100%;font:inherit;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--fg);margin-bottom:8px}
+.conj-head{background:var(--bg);border-radius:14px;padding:10px 12px;margin:4px 0 10px;text-align:center}
+.conj-head .fa{font-size:32px;text-align:center}
+.conj-head .cde{font-weight:600}
+.conj-head .cstem{font-size:12px;color:var(--mut);margin-top:4px}
+.segm{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:2px 0 8px}
+.segm button{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:12px;padding:9px;font:inherit;cursor:pointer}
+.segm button.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
+.conj-how{font-size:12px;color:var(--mut);margin-bottom:6px}
+.crow{display:grid;grid-template-columns:84px 1fr;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.crow:first-child{border-top:0}
+.cp{font-size:13px}
+.cp .cpf{display:block;color:var(--mut);font-size:12px;font-style:italic}
+.cf{text-align:right}
+.cfa{font-family:Vazirmatn,sans-serif;font-size:22px;direction:rtl;line-height:1.5}
+.cfin{font-style:italic;color:var(--mut);font-size:13px}
+.cf .spk{margin:0 6px 0 0}

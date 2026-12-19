@@ -342,6 +342,7 @@ function render() {
   $('examples').classList.add('hidden');
   $('synonyms').classList.add('hidden');
   $('antonyms').classList.add('hidden');
+  $('conj-link').classList.add('hidden');
   $('hint').classList.remove('hidden');
   $('actions').classList.add('hidden');
 
@@ -406,6 +407,7 @@ function flip() {
   $('synonyms').classList.toggle('hidden', !hasSyn);
   const hasAnt = fillAntonyms($('antonyms'), cur.id);
   $('antonyms').classList.toggle('hidden', !hasAnt);
+  $('conj-link').classList.toggle('hidden', conjFor(cur.id) < 0);
   $('hint').classList.add('hidden');
   $('actions').classList.remove('hidden');
 }
@@ -580,6 +582,7 @@ function syncToggles() {
 // Ansicht neu zeichnen, ohne den Stand der Karte (aufgedeckt oder nicht) zu verlieren
 function redraw() {
   renderWod();
+  if ($('s-conj').classList.contains('on')) { conjOptions(); renderConj(); }
   if ($('s-card').classList.contains('on')) {
     const flipped = !$('back').classList.contains('hidden');
     render();
@@ -706,6 +709,163 @@ $('theme').onclick = () => {
 };
 applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light');
 
+// ---------- Konjugieren ----------
+let verbBase = new Map();   // Infinitiv (Farsi) -> Grundverb aus data/verben.json
+let conjItems = [];         // alle konjugierbaren Wörter der App
+let conjFrom = 's-home';
+const conjSel = { idx: -1, tense: 'prs', neg: false };
+const PERSONS = [['ich', 'من', 'man'], ['du', 'تو', 'to'], ['er / sie / es', 'او', 'u'], ['wir', 'ما', 'mā'], ['ihr', 'شما', 'shomā'], ['sie', 'آنها', 'ānhā']];
+const normFa = s => (s || '').replace(/ي/g, 'ی').replace(/ك/g, 'ک').replace(/\s+/g, ' ').trim();
+
+// Aus den Vokabeln alle Verben heraussuchen: Grundverb oder Nominalteil + Grundverb (z. B. kār kardan)
+function buildConjItems(list) {
+  const bases = list.slice().sort((a, b) => b.fin.length - a.fin.length);
+  bases.forEach(b => verbBase.set(b.k, b));
+  const seen = new Set();
+  conjItems = [];
+  vocab.forEach(w => {
+    if (!w.fa || !w.fin) return;
+    const fas = w.fa.split(' / '), fins = w.fin.split(' / '), ttss = (w.tts || '').split(' / ');
+    if (fas.length !== fins.length) return;
+    fas.forEach((fa0, i) => {
+      const fa = normFa(fa0), fin = fins[i].trim();
+      for (const b of bases) {
+        if (!fin.endsWith(b.fin) || !fa.endsWith(b.fa)) continue;
+        const before = fin.slice(0, fin.length - b.fin.length);
+        if (before && !/[ -]$/.test(before)) continue;
+        const nomFin = before.replace(/[ -]+$/, '');
+        const nomFa = fa.slice(0, fa.length - b.fa.length).trim();
+        if (!!nomFin !== !!nomFa) continue;
+        const key = fa + '|' + fin;
+        if (seen.has(key)) break;
+        seen.add(key);
+        let nom = null;
+        if (nomFa) {
+          let tts = nomFa;
+          const tt = normFa(ttss[i] || '');
+          const tb = tt.split(' ');
+          if (tb.length === fa.split(' ').length && fa.split(' ').length > 1) tts = tb.slice(0, -1).join(' ');
+          nom = { fa: nomFa, fin: nomFin, tts };
+        }
+        conjItems.push({ id: w.id, fa, fin, de: w.de, base: b, nom, tts: ttss[i] || '' });
+        break;
+      }
+    });
+  });
+  conjItems.sort((a, b) => a.fin.localeCompare(b.fin));
+}
+const conjFor = id => {
+  let i = conjItems.findIndex(c => c.id === id);
+  if (i >= 0) return i;
+  const w = byId(id);
+  if (!w || !w.fa) return -1;
+  const alts = w.fa.split(' / ').map(normFa);
+  return conjItems.findIndex(c => alts.includes(c.fa));
+};
+
+function conjOptions() {
+  const q = ($('conj-q').value || '').trim().toLowerCase();
+  const sel = $('conj-verb');
+  const keep = conjSel.idx;
+  sel.textContent = '';
+  conjItems.forEach((c, i) => {
+    const hay = (c.fin + ' ' + c.de + ' ' + c.fa).toLowerCase();
+    if (q && !hay.includes(q) && i !== keep) return;
+    const o = document.createElement('option');
+    o.value = i;
+    o.textContent = T(c.fin) + ' – ' + c.de;
+    sel.appendChild(o);
+  });
+  if (keep >= 0 && sel.querySelector('option[value="' + keep + '"]')) sel.value = String(keep);
+  else if (sel.options.length) { sel.selectedIndex = 0; conjSel.idx = +sel.value; }
+}
+
+function conjTenseOptions() {
+  const c = conjItems[conjSel.idx];
+  const sel = $('conj-tense');
+  sel.textContent = '';
+  if (!c) return;
+  const list = Konj.tensesFor(c.base);
+  list.forEach(t => {
+    const o = document.createElement('option');
+    o.value = t.k; o.textContent = t.name;
+    sel.appendChild(o);
+  });
+  if (!list.some(t => t.k === conjSel.tense)) conjSel.tense = list[0].k;
+  sel.value = conjSel.tense;
+}
+
+function renderConj() {
+  const c = conjItems[conjSel.idx];
+  const head = $('conj-head'), table = $('conj-table');
+  head.textContent = ''; table.textContent = '';
+  if (!c) { $('conj-how').textContent = ''; $('conj-note').textContent = ''; return; }
+  const b = c.base;
+  const fa = document.createElement('div');
+  fa.className = 'fa'; fa.lang = 'fa'; fa.textContent = c.fa;
+  fa.appendChild(spk(c.fa, c.tts));
+  const de = document.createElement('div');
+  de.className = 'cde'; de.textContent = T(c.fin) + ' – ' + c.de;
+  const st = document.createElement('div');
+  st.className = 'cstem';
+  st.textContent = 'Präteritalstamm: ' + T(b.pst.fin) + ' · Präsensstamm: ' + T(b.prs.fin) + ' · Partizip: ' + T(b.pst.fin + 'e');
+  head.append(fa, de, st);
+
+  const tn = Konj.TENSES.find(t => t.k === conjSel.tense);
+  $('conj-how').textContent = tn ? tn.name + ': ' + tn.how : '';
+  const rows = Konj.forms(b, conjSel.tense, conjSel.neg, c.nom);
+  if (rows) rows.forEach((f, i) => {
+    if (!f) return;
+    const row = document.createElement('div');
+    row.className = 'crow';
+    const p = document.createElement('div');
+    p.className = 'cp';
+    p.textContent = PERSONS[i][0];
+    const pf = document.createElement('span');
+    pf.className = 'cpf'; pf.textContent = T(PERSONS[i][2]);
+    p.appendChild(pf);
+    const cell = document.createElement('div');
+    cell.className = 'cf';
+    const ffa = document.createElement('div');
+    ffa.className = 'cfa'; ffa.lang = 'fa'; ffa.textContent = f.fa;
+    ffa.appendChild(spk(f.fa, f.tts));
+    const ffin = document.createElement('div');
+    ffin.className = 'cfin'; ffin.textContent = T(f.fin);
+    cell.append(ffa, ffin);
+    row.append(p, cell);
+    table.appendChild(row);
+  });
+  $('conj-note').textContent = c.nom
+    ? 'Komplexverb: Der Nominalteil (' + T(c.nom.fin) + ') bleibt unverändert, nur das Verb wird konjugiert. Im Konjunktiv und Imperativ entfällt dabei meist das be-.'
+    : (b.k === 'dāshtan' ? 'dāshtan hat im Präsens kein mi- (dāram). Der Konjunktiv wird mit dem Partizip gebildet.' : '');
+}
+
+function openConj(idx) {
+  conjFrom = $('s-card').classList.contains('on') ? 's-card' : 's-home';
+  $('conj-q').value = '';
+  conjSel.idx = idx >= 0 ? idx : (conjSel.idx >= 0 ? conjSel.idx : Math.max(0, conjItems.findIndex(c => c.base.k === 'raftan' && !c.nom)));
+  conjOptions();
+  conjTenseOptions();
+  renderConj();
+  show('s-conj');
+}
+function setupConj() {
+  $('conj-open').classList.toggle('hidden', !conjItems.length);
+  $('conj-open').onclick = () => openConj(-1);
+  $('conj-link').onclick = e => { e.stopPropagation(); openConj(conjFor(cur.id)); };
+  $('conj-back').onclick = () => show(conjFrom);
+  $('conj-q').oninput = () => { conjOptions(); conjTenseOptions(); renderConj(); };
+  $('conj-verb').onchange = e => { conjSel.idx = +e.target.value; conjTenseOptions(); renderConj(); };
+  $('conj-tense').onchange = e => { conjSel.tense = e.target.value; renderConj(); };
+  $('conj-neg').onclick = e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    conjSel.neg = b.dataset.neg === '1';
+    $('conj-neg').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    renderConj();
+  };
+}
+
 // ---------- Start ----------
 function applyUrlParams() {
   // ?wod=1 (vom Widget): Wort des Tages zeigen, nicht weiterschalten. Optional &id=<Wort-ID> vom Widget.
@@ -736,10 +896,15 @@ fetch('data/vocab.json')
     lists.forEach(more => (Array.isArray(more) ? more : []).forEach(v => { if (v && !have.has(v.id)) { vocab.push(v); have.add(v.id); } }));
     vocabMap = new Map(vocab.map(v => [v.id, v]));
     // Zusatzdaten sind optional: ohne sie fehlen nur Filter und Synonyme
-    return fetch('data/extra.json').then(r => r.ok ? r.json() : null).catch(() => null);
+    return Promise.all([
+      fetch('data/extra.json').then(r => r.ok ? r.json() : null).catch(() => null),
+      fetch('data/verben.json').then(r => r.ok ? r.json() : []).catch(() => [])
+    ]);
   })
-  .then(ex => {
+  .then(([ex, verbs]) => {
     extra = (ex && ex.w) || {};
+    if (window.Konj && Array.isArray(verbs) && verbs.length) { try { buildConjItems(verbs); } catch (e) { conjItems = []; } }
+    setupConj();
     load();
     setupFilter();
     syncToggles();
@@ -761,7 +926,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v21';
+const BUILD = 'v22';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
