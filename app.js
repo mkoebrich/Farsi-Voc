@@ -687,6 +687,14 @@ function speak(text, plain, retry) {
   }
   // Sicherheitsnetz: läuft die Ausgabe, ist alles in Ordnung, auch wenn kein Ereignis ankommt
   [200, 800, 2000].forEach(t => setTimeout(() => { try { if (speechSynthesis.speaking) markStarted(); } catch (e) {} }, t));
+  // Kommt nach ein paar Sekunden gar nichts, sagen, woran es liegen kann (auch wenn es früher einmal ging)
+  if (retry !== 'plain') setTimeout(() => {
+    let running = false;
+    try { running = speechSynthesis.speaking; } catch (e) {}
+    if (!started && !running) showToast(isIOS()
+      ? 'Keine Ausgabe. iPhone: Stumm-Schalter an der Seite aus, Lautstärke hoch und unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Persisch eine Stimme laden. Danach die App neu öffnen.'
+      : 'Keine Ausgabe. Lautstärke prüfen und eine persische Sprachausgabe installieren.');
+  }, 5000);
   if (!v && !noPersian && !voiceOk()) {
     setTimeout(() => { if (!started && !voiceOk()) showToast(voiceHint()); }, 3500);
   }
@@ -981,7 +989,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v29';
+const BUILD = 'v30';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
