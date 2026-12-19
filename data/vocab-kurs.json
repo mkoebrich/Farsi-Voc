@@ -4115,5 +4115,139 @@
   ],
   "quelle": "neu",
   "tts": "قابِلی نَدارَد"
+ },
+ {
+  "id": 4266,
+  "fa": "اضافه",
+  "fin": "ezāfe",
+  "de": "Ezafe (-e, nach Vokal -ye): verbindet ein Nomen mit Besitzer oder Adjektiv",
+  "bsp": [
+   {
+    "fa": "کتاب من",
+    "fin": "ketāb-e man",
+    "de": "mein Buch",
+    "quelle": "neu",
+    "tts": "کِتابِ مَن"
+   },
+   {
+    "fa": "خانه‌ی بزرگ",
+    "fin": "khāne-ye bozorg",
+    "de": "ein großes Haus",
+    "quelle": "neu",
+    "tts": "خانه‌ی بُزُرگ"
+   },
+   {
+    "fa": "اسم دوست من علی است.",
+    "fin": "esm-e dust-e man ali ast.",
+    "de": "Der Name meines Freundes ist Ali.",
+    "quelle": "neu",
+    "tts": "اِسمِ دوستِ مَن عَلی اَست."
+   }
+  ],
+  "quelle": "neu",
+  "tts": "اِضافه"
+ },
+ {
+  "id": 4267,
+  "fa": "ـها / ـان",
+  "fin": "-hā / -ān",
+  "de": "Pluralendungen: -hā (Dinge, heute auch Personen), -ān (vor allem Personen)",
+  "bsp": [
+   {
+    "fa": "این کتاب‌ها خوب هستند.",
+    "fin": "in ketāb-hā khub hastand.",
+    "de": "Diese Bücher sind gut.",
+    "quelle": "neu",
+    "tts": "این کِتاب‌ها خوب هَستَند."
+   },
+   {
+    "fa": "کودکان بازی می‌کنند.",
+    "fin": "kudakān bāzi mikonand.",
+    "de": "Die Kinder spielen.",
+    "quelle": "neu",
+    "tts": "کودَکان بازی می‌کُنَند."
+   }
+  ],
+  "quelle": "neu",
+  "tts": "کِتاب‌ها، کودَکان"
+ },
+ {
+  "id": 4268,
+  "fa": "ـترین",
+  "fin": "-tarin",
+  "de": "Superlativ: das Adjektiv + -tarin (-ste)",
+  "bsp": [
+   {
+    "fa": "بهترین دوست من علی است.",
+    "fin": "behtarin dust-e man ali ast.",
+    "de": "Mein bester Freund ist Ali.",
+    "quelle": "neu",
+    "tts": "بِهتَرین دوستِ مَن عَلی اَست."
+   },
+   {
+    "fa": "تهران بزرگ‌ترین شهر ایران است.",
+    "fin": "tehrān bozorg-tarin shahr-e irān ast.",
+    "de": "Teheran ist die größte Stadt des Iran.",
+    "quelle": "neu",
+    "tts": "تِهران بُزُرگ‌تَرین شَهرِ ایران اَست."
+   }
+  ],
+  "quelle": "neu",
+  "tts": "بُزُرگ‌تَرین"
+ },
+ {
+  "id": 4269,
+  "fa": "ـم / ـت / ـش",
+  "fin": "-am / -at / -ash",
+  "de": "Possessivsuffixe: mein / dein / sein, ihr (am Nomen); Plural -emān, -etān, -eshān",
+  "bsp": [
+   {
+    "fa": "کتابم روی میز است.",
+    "fin": "ketābam ru-ye miz ast.",
+    "de": "Mein Buch liegt auf dem Tisch.",
+    "quelle": "neu",
+    "tts": "کِتابَم روی میز اَست."
+   },
+   {
+    "fa": "مادرش در تهران زندگی می‌کند.",
+    "fin": "mādarash dar tehrān zendegi mikonad.",
+    "de": "Seine Mutter lebt in Teheran.",
+    "quelle": "neu",
+    "tts": "مادَرَش دَر تِهران زِندِگی می‌کُنَد."
+   },
+   {
+    "fa": "خانه‌مان بزرگ است.",
+    "fin": "khāne-mān bozorg ast.",
+    "de": "Unser Haus ist groß.",
+    "quelle": "neu",
+    "tts": "خانه‌مان بُزُرگ اَست."
+   }
+  ],
+  "quelle": "neu",
+  "tts": "کِتابَم، کِتابَت، کِتابَش"
+ },
+ {
+  "id": 4270,
+  "fa": "ـی",
+  "fin": "-i",
+  "de": "Unbestimmter Artikel: -i am Nomen (ein/eine), oft mit yek",
+  "bsp": [
+   {
+    "fa": "دیروز فیلمی دیدم.",
+    "fin": "diruz filmi didam.",
+    "de": "Gestern habe ich einen Film gesehen.",
+    "quelle": "neu",
+    "tts": "دیروز فیلمی دیدَم."
+   },
+   {
+    "fa": "یک روز خوب",
+    "fin": "yek ruz-e khub",
+    "de": "ein guter Tag",
+    "quelle": "neu",
+    "tts": "یِک روزِ خوب"
+   }
+  ],
+  "quelle": "neu",
+  "tts": "فیلمی"
  }
 ]

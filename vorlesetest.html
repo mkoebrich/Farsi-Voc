@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vorlesetest Farsi-Voc</title>
+<style>
+body{font:16px/1.4 system-ui,sans-serif;margin:0 auto;max-width:640px;padding:16px;background:#fafafa;color:#222}
+@media(prefers-color-scheme:dark){body{background:#151515;color:#eee}.w{background:#222!important}}
+h1{font-size:1.3rem}.g{margin:18px 0 4px;font-weight:600;color:#1f6b4f}
+.w{background:#fff;border-radius:10px;padding:10px 12px;margin:6px 0;box-shadow:0 1px 3px #0002}
+.fa{font-size:1.5rem;direction:rtl;text-align:right;font-family:Vazirmatn,system-ui}.s{font-size:.85rem;opacity:.75}
+button{font:inherit;padding:8px 12px;margin:6px 6px 0 0;border:1px solid #888;border-radius:8px;background:transparent;color:inherit}
+button.on{background:#1f6b4f;color:#fff;border-color:#1f6b4f}button.bad.on{background:#b3261e;border-color:#b3261e}
+#out{width:100%;height:140px;margin-top:10px}
+</style></head><body>
+<h1>Vorlesetest: Vokalzeichen</h1>
+<p>Zu jedem Wort zwei Knöpfe: „ohne Zeichen“ liest die normale Schreibweise, „mit Zeichen“ liest die Fassung mit Vokalzeichen. Hör beide an und markiere, was besser klingt. Am Ende „Ergebnis kopieren“ und im Chat einfügen.</p>
+<div id="list"></div>
+<button id="copy">Ergebnis kopieren</button><textarea id="out" readonly></textarea>
+<script>
+var ITEMS=[{"g": "Diphthong ey", "id": 347, "fa": "پیدا", "tts": "پَیدا", "fin": "peydā", "de": "sichtbar"}, {"g": "Diphthong ey", "id": 457, "fa": "کیک", "tts": "کَیک", "fin": "keyk", "de": "Kuchen"}, {"g": "Diphthong ow", "id": 4180, "fa": "فوت کردن", "tts": "فَوت کَردَن", "fin": "fowt kardan", "de": "versterben (formell)"}, {"g": "Ezafe nach Konsonant", "id": 499, "fa": "آب میوه", "tts": "آبِ میوه", "fin": "āb-e mive", "de": "Saft"}, {"g": "Ezafe nach Konsonant", "id": 266, "fa": "آخر هفته", "tts": "آخَرِ هَفته", "fin": "ākhar-e hafte", "de": "Wochenende"}, {"g": "Ezafe nach Vokal (-ye)", "id": 3035, "fa": "غذای دریایی", "tts": "غَذای دَریایی", "fin": "ghazā-ye daryāyi", "de": "Meeresfrüchte, Fisch- und Meeresgericht"}, {"g": "Ezafe nach Vokal (-ye)", "id": 3061, "fa": "جو دوسر", "tts": "جو دوسَر", "fin": "jo-ye dusar", "de": "Hafer"}, {"g": "Tashdid (Verdopplung)", "id": 665, "fa": "معلم", "tts": "مُعَلِم", "fin": "mo'allem", "de": "Lehrer/in"}, {"g": "Tanwin -an", "id": 17, "fa": "لطفاً", "tts": "لُطفاً", "fin": "lotfan", "de": "bitte"}, {"g": "Tanwin -an", "id": 622, "fa": "حتماً", "tts": "حَتماً", "fin": "hatman", "de": "bestimmt; auf jeden Fall"}, {"g": "Stummes و in خوا", "id": 132, "fa": "خواهر", "tts": "خواهَر", "fin": "khāhar", "de": "Schwester"}, {"g": "Stummes و in خوا", "id": 425, "fa": "خواهش می‌کنم!", "tts": "خواهِش می‌کُنَم!", "fin": "khāhesh mikonam!", "de": "Bitte schön!"}, {"g": "Stummes و in خوا", "id": 4242, "fa": "بخواه / بخواهید", "tts": "بِخواه / بِخواهید", "fin": "bekhāh / bekhāhid", "de": "verlange!, wünsche! / verlangt!, wünscht! (Imperativ von خواستن)"}, {"g": "Finales -e", "id": 255, "fa": "خانه", "tts": "خانه", "fin": "khāne", "de": "Haus"}, {"g": "Finales -e", "id": 515, "fa": "میوه", "tts": "میوه", "fin": "mive", "de": "Obst"}, {"g": "Lange und kurze Vokale", "id": 177, "fa": "خدا", "tts": "خُدا", "fin": "khodā", "de": "Gott"}, {"g": "Lange und kurze Vokale", "id": 229, "fa": "مهندس", "tts": "مُهَندِس", "fin": "mohandes", "de": "Ingenieur/in"}, {"g": "Lange und kurze Vokale", "id": 405, "fa": "کوچک", "tts": "کوچَک", "fin": "kuchak", "de": "klein"}, {"g": "Lange und kurze Vokale", "id": 53, "fa": "دوست", "tts": "دوست", "fin": "dust", "de": "Freund/in"}, {"g": "Lange und kurze Vokale", "id": 150, "fa": "خوب", "tts": "خوب", "fin": "khub", "de": "gut; OK"}, {"g": "Lange und kurze Vokale", "id": 3143, "fa": "خداحافظی کردن", "tts": "خُداحافِظی کَردَن", "fin": "khodāhāfezi kardan", "de": "sich verabschieden"}];
+var res={};
+function speak(t){try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(t);u.lang='fa-IR';u.rate=0.8;
+ var v=speechSynthesis.getVoices().filter(function(x){return /^fa/i.test(x.lang)})[0];if(v)u.voice=v;speechSynthesis.speak(u);}catch(e){alert('Vorlesen nicht möglich')}}
+var list=document.getElementById('list'),last='';
+ITEMS.forEach(function(it,i){
+ if(it.g!==last){last=it.g;var g=document.createElement('div');g.className='g';g.textContent=it.g;list.appendChild(g)}
+ var d=document.createElement('div');d.className='w';
+ d.innerHTML='<div class="fa" lang="fa"></div><div class="s"></div>';
+ d.children[0].textContent=it.fa;d.children[1].textContent=it.fin+' – '+it.de+' (#'+it.id+')';
+ function b(t,f,c){var x=document.createElement('button');x.textContent=t;if(c)x.className=c;x.onclick=f;d.appendChild(x);return x}
+ b('▶ ohne Zeichen',function(){speak(it.fa)});
+ b('▶ mit Zeichen',function(){speak(it.tts)});
+ var bs=[];
+ function mk(t,val,c){var x=b(t,function(){res[i]=val;bs.forEach(function(y){y.classList.remove('on')});x.classList.add('on')},c);bs.push(x)}
+ mk('mit Zeichen besser','mit besser');mk('gleich','gleich');mk('mit Zeichen schlechter','mit schlechter','bad');
+ list.appendChild(d);
+});
+document.getElementById('copy').onclick=function(){
+ var s='Vorlesetest:\n'+ITEMS.map(function(it,i){return it.id+' '+it.fin+': '+(res[i]||'nicht getestet')}).join('\n');
+ var o=document.getElementById('out');o.value=s;o.select();try{navigator.clipboard.writeText(s)}catch(e){}};
+</script></body></html>

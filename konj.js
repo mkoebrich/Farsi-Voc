@@ -81,18 +81,26 @@
     { k: 'prs', name: 'Präsens', how: 'mi- + Präsensstamm + Endung', use: 'Gegenwart und Gewohnheiten (ich gehe), auch für die nahe Zukunft (morgen gehe ich). Im Alltag ersetzt es oft das Futur.' },
     { k: 'prog', name: 'Verlaufsform Präsens', how: 'dār- + Präsens', use: 'Eine Handlung, die gerade jetzt abläuft (ich bin gerade dabei zu gehen).' },
     { k: 'pst', name: 'Präteritum', how: 'Präteritalstamm + Endung', use: 'Eine abgeschlossene Handlung in der Vergangenheit, zum Erzählen von Ereignissen (ich ging, ich bin gegangen).' },
-    { k: 'imperf', name: 'Imperfekt', how: 'mi- + Präteritalstamm + Endung', use: 'Gewohnheit oder Wiederholung in der Vergangenheit (ich ging immer), auch für Hintergrund und Beschreibung. Außerdem für irreale Bedingungen: agar mi-dānestam = wenn ich es wüsste.' },
-    { k: 'pprog', name: 'Verlaufsform Vergangenheit', how: 'dāsht- + Imperfekt', use: 'Eine Handlung, die in der Vergangenheit gerade ablief (ich war gerade dabei zu gehen), oft als Hintergrund für ein anderes Ereignis.' },
+    { k: 'imperf', name: 'Durative Vergangenheit', how: 'mi- + Präteritalstamm + Endung', use: 'Gewohnheit oder Wiederholung in der Vergangenheit (ich ging immer), auch für Hintergrund und Beschreibung. Außerdem für irreale Bedingungen: agar mi-dānestam = wenn ich es wüsste.' },
+    { k: 'pprog', name: 'Verlaufsform Vergangenheit', how: 'dāsht- + Durative Vergangenheit', use: 'Eine Handlung, die in der Vergangenheit gerade ablief (ich war gerade dabei zu gehen), oft als Hintergrund für ein anderes Ereignis.' },
     { k: 'perf', name: 'Perfekt', how: 'Partizip (Präteritalstamm + e) + Endung', use: 'Vergangenes mit Bezug zur Gegenwart (ich bin gegangen). Wird auch für Berichte aus zweiter Hand und für Vermutungen benutzt, wenn man etwas nicht selbst erlebt hat.' },
     { k: 'plus', name: 'Plusquamperfekt', how: 'Partizip + budam …', use: 'Vorvergangenheit: Etwas war schon geschehen, bevor etwas anderes geschah (ich war gegangen).' },
     { k: 'fut', name: 'Futur', how: 'khāh- + Endung + Präteritalstamm (khāham raft)', use: 'Zukunft, eher formell und geschrieben (ich werde gehen). Gesprochen nimmt man meist das Präsens.' },
     { k: 'subj', name: 'Konjunktiv Präsens', how: 'be- + Präsensstamm + Endung', use: 'Nach mikhāham (ich will), bāyad (müssen), shāyad (vielleicht), momken ast (möglich), nach tā/ke (damit) und bei Vorschlägen (berim? = gehen wir?). Ausdruck von Wunsch, Absicht, Notwendigkeit, Möglichkeit.' },
     { k: 'subjperf', name: 'Konjunktiv Perfekt', how: 'Partizip + bāsham …', use: 'Vermutung oder Möglichkeit über Vergangenes, oft nach shāyad (vielleicht ist er gegangen) oder bei Wünschen und Zweifeln über Abgeschlossenes.' },
+    { k: 'pa_prs', name: 'Passiv Präsens', how: 'Partizip + mi-shavad (shodan im Präsens)', use: 'Vorgangspassiv: Die Handlung geschieht, wer sie ausführt, bleibt offen (gofte mi-shavad = es wird gesagt). Meist schriftlich, nur 3. Person.' },
+    { k: 'pa_pst', name: 'Passiv Präteritum', how: 'Partizip + shod', use: 'Abgeschlossener Vorgang in der Vergangenheit (gofte shod = es wurde gesagt). Nur 3. Person.' },
+    { k: 'pa_imperf', name: 'Passiv Durative Vergangenheit', how: 'Partizip + mi-shod', use: 'Wiederholter oder andauernder Vorgang in der Vergangenheit (gofte mi-shod = es wurde (immer) gesagt). Nur 3. Person.' },
+    { k: 'pa_perf', name: 'Passiv Perfekt', how: 'Partizip + shode ast', use: 'Vorgang mit Bezug zur Gegenwart (gofte shode ast = es ist gesagt worden). Nur 3. Person.' },
+    { k: 'pa_fut', name: 'Passiv Futur', how: 'Partizip + khāhad shod', use: 'Künftiger Vorgang, formell (gofte khāhad shod = es wird gesagt werden). Nur 3. Person.' },
+    { k: 'pa_subj', name: 'Passiv Konjunktiv', how: 'Partizip + shavad', use: 'Nach bāyad, shāyad, momken ast usw. (gofte shavad = dass gesagt wird). Nur 3. Person.' },
     { k: 'impv', name: 'Imperativ', how: 'be- + Präsensstamm (du / ihr)', use: 'Befehl, Bitte, Aufforderung an eine Person (du), an mehrere (ihr) oder höflich (Sie). Verneint mit na-.' }
   ];
 
   // v: Grundverb aus data/verben.json; nom: Nominalteil eines Komplexverbs ({fa,fin,tts}) oder null
+  const SH = () => VERBS.find(x => x.k === 'shodan');
   function available(v, tk, nom) {
+    if (tk.slice(0, 3) === 'pa_') return !v.intr && !v.cop && !nom && !!SH();
     if (tk === 'impv') return !v.noImp || actionDasht(v, nom);
     if (tk === 'prog') return !v.noProg;
     if (tk === 'imperf') return !v.noImperf;
@@ -133,10 +141,22 @@
     return P(f.fa, fin, tts);
   }
 
+  // Passiv: Partizip (bejaht) + shodan in der 3. Person; die Verneinung steht am shodan
+  function passForms(v, tk, neg) {
+    const sh = SH();
+    const part = participle(v, false);
+    let f;
+    if (tk === 'pa_subj') f = withEnds(neg ? pre('na', sh.prs) : sh.prs, E_PRS, false);
+    else f = forms(sh, { pa_prs: 'prs', pa_pst: 'pst', pa_imperf: 'imperf', pa_perf: 'perf', pa_fut: 'fut' }[tk], neg, null);
+    if (!f) return null;
+    return f.map((x, i) => (i === 2 || i === 5) ? cat(part, x, ' ') : null);
+  }
+
   // Liefert 6 Formen (bei Imperativ nur Platz 1 = du und 4 = ihr), oder null, wenn es die Form nicht gibt
   function forms(v, tk, neg, nom) {
     if (!available(v, tk, nom)) return null;
     let out;
+    if (tk.slice(0, 3) === 'pa_') return passForms(v, tk, neg);
     switch (tk) {
       case 'prs': out = presForms(v, neg, true); break;
       case 'prog': {
@@ -149,7 +169,7 @@
       case 'pst': out = withEnds(bare(v, neg), E_PST, false); break;
       case 'imperf': out = pastImperf(v, neg); break;
       case 'pprog': {
-        if (neg) return null;   // verneint wird das Imperfekt
+        if (neg) return null;   // verneint wird die Durative Vergangenheit
         const pf = pastImperf(v, neg);
         out = withEnds(DASHT, E_PST, false).map((a, i) => cat(a, nom ? joinNom(nom, pf[i]) : pf[i], ' '));
         nom = null;
@@ -258,6 +278,10 @@
   function hints(v, tk, neg, nom) {
     const h = [];
     const first = (t, n) => { const f = forms(v, t, n, nom); return f && f[0]; };
+    if (tk.slice(0, 3) === 'pa_') {
+      h.push('Das Passiv mit shodan ist vor allem schriftlich (Nachrichten, Texte). Gesprochen nimmt man oft das Aktiv oder «می‌گن» (man sagt). Verneint wird shodan, das Partizip bleibt bejaht.');
+      h.push('Nicht bei allen Verben möglich: nur bei Verben mit Objekt.');
+    }
     if (tk === 'perf') {
       const part = participle(v, false);
       h.push('3. Person Singular: «' + part.fa + ' است» wird getrennt geschrieben. Umgangssprachlich fällt است weg: «' + part.fa + '» [[' + part.fin + ']].');
@@ -268,7 +292,7 @@
     }
     if (tk === 'pprog') {
       const x = first('imperf', true);
-      h.push('Vor allem gesprochene Sprache. Keine Verneinung: Verneint wird das Imperfekt' + (x ? ' («' + x.fa + '»)' : '') + '.');
+      h.push('Vor allem gesprochene Sprache. Keine Verneinung: Verneint wird die Durative Vergangenheit' + (x ? ' («' + x.fa + '»)' : '') + '.');
     }
     if (v.k === 'budan' && tk === 'imperf') h.push('Literarisch, veraltet. Für „war (gewöhnlich)“ steht im Alltag das Präteritum «بودم».');
     if (v.k === 'bāridan') h.push('1. und 2. Person sind grammatisch möglich, im Alltag kommt praktisch nur die 3. Person vor («می‌بارد» – es regnet / schneit).');
@@ -280,7 +304,8 @@
     }
     if (v.k === 'raftan' && tk === 'subj' && !neg) h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
     if (v.k === 'raftan' && tk === 'impv' && !neg) h.push('Umgangssprachlich (ihr): [[berin]].');
-    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Kurzform üblicher: «' + nom.fa + 'م» [[' + nom.fin + 'am]].');
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen (unten, „kurz“): Das Hilfsverb wird an den Nominalteil angehängt. Gesprochen: [[' + nom.fin + 'in]] (ihr), [[' + nom.fin + 'an]] (sie).');
+    if (tk === 'prs') h.push('Gesprochen wird das Präsens meist verkürzt (Zeilen „ugs.“): Endungen -am -i -e -im -in -an, der Stamm wird oft kürzer.');
     if (v.k === 'āvardan' && nom && nom.fin === 'dar' && !neg && (tk === 'subj' || tk === 'impv')) h.push('Umgangssprachlich: [[dar biyāram]] · [[dar biyār]].');
     if (nom && (tk === 'subj' || tk === 'impv')) {
       const n = nom.fin;
@@ -296,14 +321,46 @@
   }
 
   // Zusatzzeilen (umgangssprachliche Formen)
-  function extras(v, tk, neg) {
-    if (v.k === 'istādan' && tk === 'impv' && !neg) {
-      return [
-        { label: 'ugs. du', ...P('وایسا', 'vāysā', 'وایسا') },
-        { label: 'ugs. ihr', ...P('وایسین', 'vāysin', 'وایسین') }
-      ];
+  const UGS = ['ugs. ich', 'ugs. du', 'ugs. er/sie', 'ugs. wir', 'ugs. ihr', 'ugs. sie'];
+  const E_COL = [['م', 'am'], ['ی', 'i'], ['ه', 'e'], ['یم', 'im'], ['ین', 'in'], ['ن', 'an']];
+  // Umgangssprachliches Präsens: Endungen -am -i -e -im -in -an, Stamm kontrahiert (rav→r, gu→g, shav→sh, deh→d)
+  function colloquialPrs(v, neg, nom) {
+    if (v.cop || v.k === 'istādan' || v.k === 'shostan') return null;
+    let out;
+    if (v.colf) {
+      out = v.colf.map(a => neg ? P('ن' + a[0], 'ne' + a[1], 'نِ' + a[0]) : P(a[0], a[1], a[0]));
+    } else {
+      const base = v.col ? P(v.col.fa, v.col.fin, v.col.tts) : v.prs;
+      const mi = v.noMi ? null : (neg ? 'nemi' : 'mi');
+      out = E_COL.map(e => {
+        const st = mi ? pre(mi, base, v.bo) : (neg ? pre('na', base) : base);
+        return P(st.fa + e[0], st.fin + e[1], st.tts + (e[1] === 'am' || e[1] === 'an' ? FATHA : '') + e[0]);
+      });
     }
-    return [];
+    if (nom) out = out.map(f => joinNom(nom, f));
+    const formal = presForms(v, neg, true).map(f => nom ? joinNom(nom, f) : f);
+    return out.some((f, i) => f.fa !== formal[i].fa) ? out : null;   // nur zeigen, wenn die gesprochene Form abweicht
+  }
+  // Kopula-Kurzformen: montazer + -am, -i, -e, -im, -id, -and
+  function copShort(nom) {
+    if (/[اوی]$/.test(nom.fa)) return null;
+    const E = [['م', 'am'], ['ی', 'i'], ['ه', 'e'], ['یم', 'im'], ['ید', 'id'], ['ند', 'and']];
+    return E.map(e => P(nom.fa + e[0], nom.fin + e[1], nom.tts + (e[1] === 'am' || e[1] === 'and' ? FATHA : '') + e[0]));
+  }
+  function extras(v, tk, neg, nom) {
+    const res = [];
+    if (v.k === 'istādan' && tk === 'impv' && !neg) {
+      res.push({ label: 'ugs. du', ...P('وایسا', 'vāysā', 'وایسا') }, { label: 'ugs. ihr', ...P('وایسین', 'vāysin', 'وایسین') });
+    }
+    if (tk === 'prs') {
+      const c = colloquialPrs(v, neg, nom);
+      if (c) c.forEach((f, i) => res.push({ label: UGS[i], ...f }));
+    }
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
+      const c = copShort(nom);
+      if (c) c.forEach((f, i) => res.push({ label: 'kurz ' + UGS[i].slice(5), ...f }));
+    }
+    return res;
   }
 
   global.Konj = { TENSES, tensesFor, forms, available, hints, homographs, extras, label, setVerbs };
