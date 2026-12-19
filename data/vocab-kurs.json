@@ -4120,7 +4120,7 @@
   "id": 4266,
   "fa": "اضافه",
   "fin": "ezāfe",
-  "de": "Ezafe (-e, nach Vokal -ye): verbindet ein Nomen mit Besitzer oder Adjektiv",
+  "de": "Ezafe (-e, nach Vokal -ye): verbindet ein Nomen mit Besitzer oder Adjektiv Die Ezafe wird meist nicht geschrieben (کتاب من = ketāb-e man). Sichtbar ist sie nach -e (خانه‌ی) und nach ā/u (دانشجوی).",
   "bsp": [
    {
     "fa": "کتاب من",
@@ -4151,7 +4151,7 @@
   "id": 4267,
   "fa": "ـها / ـان",
   "fin": "-hā / -ān",
-  "de": "Pluralendungen: -hā (Dinge, heute auch Personen), -ān (vor allem Personen)",
+  "de": "Pluralendungen: -hā (Dinge, heute auch Personen), -ān (vor allem Personen) Nach -e wird -ān zu -gān (بچگان = bachegān), nach ā/u zu -yān (دانشجویان = dāneshjuyān). -ān gibt es auch bei Bäumen und Tieren (درختان = derakhtān).",
   "bsp": [
    {
     "fa": "این کتاب‌ها خوب هستند.",
@@ -4175,7 +4175,7 @@
   "id": 4268,
   "fa": "ـترین",
   "fin": "-tarin",
-  "de": "Superlativ: das Adjektiv + -tarin (-ste)",
+  "de": "Superlativ: das Adjektiv + -tarin (-ste) Der Superlativ steht vor dem Nomen, ohne Ezafe (بهترین دوست = behtarin dust); der Komparativ steht danach, mit Ezafe (دوست بهتر = dust-e behtar).",
   "bsp": [
    {
     "fa": "بهترین دوست من علی است.",
@@ -4199,7 +4199,7 @@
   "id": 4269,
   "fa": "ـم / ـت / ـش",
   "fin": "-am / -at / -ash",
-  "de": "Possessivsuffixe: mein / dein / sein, ihr (am Nomen); Plural -emān, -etān, -eshān",
+  "de": "Possessivsuffixe: mein / dein / sein, ihr (am Nomen); Plural -emān, -etān, -eshān Nach -e: خانه‌ام = khāne-am, خانه‌ات = khāne-at, خانه‌اش = khāne-ash. Im Gespräch: -et, -esh, -emun, -etun, -eshun.",
   "bsp": [
    {
     "fa": "کتابم روی میز است.",

@@ -20030,19 +20030,19 @@
  {
   "id": 3061,
   "fa": "جو دوسر",
-  "fin": "jo-ye dusar",
+  "fin": "jo-ye do-sar",
   "de": "Hafer",
   "bsp": [
    {
     "fa": "صبحانه جو دوسر می‌خورم.",
-    "fin": "sobhāne jo-ye dusar mikhoram.",
+    "fin": "sobhāne jo-ye do-sar mikhoram.",
     "de": "Zum Frühstück esse ich Hafer.",
     "quelle": "neu",
     "tts": "صُبحانه جو دوسَر می‌خورَم."
    },
    {
     "fa": "جو دوسر با شیر خوب است.",
-    "fin": "jo-ye dusar bā shir khub ast.",
+    "fin": "jo-ye do-sar bā shir khub ast.",
     "de": "Hafer mit Milch ist gut.",
     "quelle": "neu",
     "tts": "جو دوسَر با شیر خوب اَست."
@@ -22445,7 +22445,7 @@
   "id": 3164,
   "fa": "یک",
   "fin": "yek",
-  "de": "eins",
+  "de": "eins; ein (zusammen mit -i: yek … -i = ein(e) bestimmte(r), z. B. yek ketābi)",
   "bsp": [
    {
     "fa": "یک کتاب دارم.",

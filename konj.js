@@ -238,6 +238,7 @@
   function label(v, tk) {
     if (v.k === 'budan' && tk === 'imperf') return 'literarisch';
     if (v.k === 'khāstan' && tk === 'impv') return 'selten';
+    if ((v.k === 'pushidan' || v.k === 'busidan') && tk.slice(0, 3) === 'pa_') return 'selten';
     return null;
   }
 
@@ -281,6 +282,8 @@
     if (tk.slice(0, 3) === 'pa_') {
       h.push('Das Passiv mit shodan ist vor allem schriftlich (Nachrichten, Texte). Gesprochen nimmt man oft das Aktiv oder «می‌گن» (man sagt). Verneint wird shodan, das Partizip bleibt bejaht.');
       h.push('Nicht bei allen Verben möglich: nur bei Verben mit Objekt.');
+      h.push('Im Gespräch steht statt des Passivs meist die 3. Person Plural: خونه رو ساختن [[khune ro sākhtan]] = Das Haus wurde gebaut.');
+      if (v.k === 'shekastan') h.push('Im Alltag sagt man meist شکست [[shekast]] = ging kaputt, statt شکسته شد.');
       h.push('Komplexverben mit kardan bilden kein Passiv mit karde shodan. Stattdessen ersetzt shodan das kardan: [[tamiz kardan]] → [[tamiz shodan]]. Für „etwas wurde gemacht“ sagt man [[anjām shod]] (انجام شد).');
     }
     if (tk === 'perf') {
@@ -328,7 +331,7 @@
   const E_COL = [['م', 'am'], ['ی', 'i'], ['ه', 'e'], ['یم', 'im'], ['ین', 'in'], ['ن', 'an']];
   // Umgangssprachliches Präsens: Endungen -am -i -e -im -in -an, Stamm kontrahiert (rav→r, gu→g, shav→sh, deh→d)
   function colloquialPrs(v, neg, nom) {
-    if (v.cop || v.k === 'istādan' || v.k === 'nushidan' || v.k === 'āmukhtan') return null;
+    if (v.cop || v.k === 'nushidan' || v.k === 'āmukhtan' || (v.k === 'istādan' && neg)) return null;
     let out;
     if (v.colf) {
       out = v.colf.map(a => neg ? P('ن' + a[0], 'ne' + a[1], 'نِ' + a[0]) : P(a[0], a[1], a[0]));
