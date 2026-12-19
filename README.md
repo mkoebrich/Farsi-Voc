@@ -29,19 +29,28 @@ Auf der Startseite (Knopf „Verben konjugieren“) und auf der aufgedeckten Kar
 - Die Verlaufsformen haben keine Verneinung (verneint wird das einfache Präsens bzw. Imperfekt). Die Umschrift des Imperativs Singular folgt der gesprochenen Form (besho, bede, bekhā).
 - Alle Formen sind regelbasiert erzeugt und wurden durch eine KI-Prüfung (Korrekturen vom 19.12.2026) überarbeitet, aber noch nicht von einer Lehrkraft durchgesehen. Besonders prüfen: Konjunktiv/Imperativ von Komplexverben (be- ja oder nein) und unregelmäßige Stämme.
 
+## Umschrift-Regeln
+Damit neue Einträge zur vorhandenen Schreibweise passen:
+- Die Umschrift zeigt die gesprochene Teheraner Form. Jedes Wort hat genau eine Umschrift (z. B. überall `bache`).
+- Personalendung und Possessivsuffix -am sind immer kurz (`beforusham`, `sābegham`). -ām nur, wenn das Wort selbst darauf endet (salām, tamām).
+- Ezafe nach Vokal: `-ye` mit Bindestrich (`ghazā-ye`, `khāne-ye`, `gol-hā-ye`).
+- Gleitlaut y zwischen zwei Vokalen wird geschrieben (`miyām`, `biyāvar`).
+- ow am Wortende wird o (`no`, `ābjo`, `boro`). Ausnahme: Eigennamen.
+- Verbformen im Wortschatz folgen der Konjugationstabelle (`beneshin`, `beist`, `begu`, `mi-daham`).
+
 ## Lernlogik
 - „Gewusst“: Wort kommt erst nach 8 bis 20 Sessions wieder. Sind keine Wörter mehr fällig, geht es trotzdem weiter: Dann kommen die gewussten Wörter dran, deren Pause als Nächstes endet. Ein Tageslimit gibt es nicht.
-- „Nicht gewusst“: Wort wird in dieser Session nicht wiederholt und landet im Haufen „nicht gewusst“.
+- „Nicht gewusst“: Wort wird in dieser Session nicht wiederholt und landet im Stapel „nicht gewusst“.
 - Eine Session hat 20 zufällig gewählte Wörter, danach folgt das Ergebnis (z. B. 16 gewusst, 4 nicht gewusst).
 - Auf der Rückseite der Karte stehen die Beispielsätze (Farsi, Umschrift, Deutsch).
-- Die Zähler auf der Karte (offen, ✓, ✗) ändern sich bei jedem Klick. Auf der Startseite stehen zwei Kästen: „gewusst“ (wie viele Wörter du sicher kannst, von allen) und „nicht gewusst“ (Haufen, antippen zum Üben).
+- Die Zähler auf der Karte (offen, ✓, ✗) ändern sich bei jedem Klick. Auf der Startseite stehen zwei Kästen: „gewusst“ (wie viele Wörter du sicher kannst, von allen) und „nicht gewusst“ (Stapel, antippen zum Üben).
 - Auf jeder Karte ab Nummer 2 gibt es „Zurück“ und „Vor“. Die Kästchen über der Karte und der große Kartenrahmen zeigen den Stand: noch nicht bearbeitet = durchgehender Rand, bearbeitet = gestrichelt (grün gewusst, orange nicht gewusst).
 - Am Ende einer Session: „Nächste Session“ oder „Fertig“.
-- Der Kasten „nicht gewusst“ auf der Startseite ist anklickbar, sobald mindestens ein Wort im Haufen liegt. Er startet eine eigene Session mit allen Wörtern aus dem Haufen (beliebig viele).
+- Der Stapel „nicht gewusst“ auf der Startseite ist anklickbar, sobald mindestens ein Wort im Stapel liegt. Er startet eine eigene Session mit allen Wörtern aus dem Stapel (beliebig viele).
 - Hell/Dunkel: Schalter oben rechts, die Wahl wird gemerkt (am ersten Start gilt die iPhone-Einstellung).
 
 ## Session-Größe und Vorlesen
-- Auf der Startseite wählst du die Karten pro Session: 5, 10, 15 oder 20 (Standard 20). Die Wahl steht im Browser unter `farsi-voc-einstellungen`, getrennt vom Lernfortschritt, und wird beim Sichern nicht mitgespeichert. „Karte 1 von N“ richtet sich danach. Sind weniger Karten fällig, zeigt die App alle und nennt die Anzahl („Nur 7 Karten fällig“). Das Wort des Tages und der Haufen „nicht gewusst“ sind nicht auf N begrenzt.
+- Auf der Startseite wählst du die Karten pro Session: 5, 10, 15 oder 20 (Standard 20). Die Wahl steht im Browser unter `farsi-voc-einstellungen`, getrennt vom Lernfortschritt, und wird beim Sichern nicht mitgespeichert. „Karte 1 von N“ richtet sich danach. Sind weniger Karten fällig, zeigt die App alle und nennt die Anzahl („Nur 7 Karten fällig“). Das Wort des Tages und der Stapel „nicht gewusst“ sind nicht auf N begrenzt.
 - 🔊 liest die Farsi-Schrift vor (Web Speech API, `fa-IR`, Tempo 0,8), nie die Umschrift. Vorgelesen wird das Feld `tts`: derselbe Farsi-Text mit kurzen Vokalzeichen (Fatha, Kasra, Damma), damit die Stimme richtig ausspricht. Auf dem Bildschirm steht weiter der normale Text (`fa`). Fehlt `tts`, wird `fa` gelesen. Es steht neben dem Farsi-Wort auf der Karte und im Wort des Tages, neben jedem Farsi-Satz und neben Synonymen und Gegenteilen.
 - Auf dem iPhone muss eine persische Stimme installiert sein: Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Persisch. Auf Android: Einstellungen → System → Sprachen & Eingabe → Sprachausgabe → Google Text-in-Sprache → ⚙ → Sprachdaten installieren → Persisch (nicht auf jedem Gerät verfügbar). Der Hinweis „Keine persische Stimme gefunden“ erscheint nur, wenn das Vorlesen wirklich nicht startet, und enthält je nach Gerät die passende Anleitung (iPhone, Android oder anderes Gerät). Ein Tipp auf den Hinweis schließt ihn. Auf dem iPhone entscheidet nur, ob das Vorlesen wirklich läuft (die Stimmenliste des iPhones ist unvollständig). Zur Fehlersuche zeigt die Adresse `…/Farsi-Voc/?voices=1` alle vom Browser gemeldeten Stimmen. Hat es einmal geklappt, merkt sich die App das und zeigt den Hinweis nicht mehr.
 
@@ -53,12 +62,12 @@ Alle drei Schalter sind oval und wirken sofort, die Wahl wird gemerkt:
 
 ## Filter und Synonyme
 - Dropdown auf der Startseite (alphabetisch, mit Anzahl). Wortarten und Themen: Berufe, Familie, Kleidung, Kommunikation, Kultur, Läden, Lebensmittel und Speisen, Verben, Verkehr. Weitere Themen: Einkaufen und Geld, Farben, Freizeit und Hobbys, Gefühle und Befinden, Geografie und Himmelsrichtungen, Kalender (Wochentage, Monate, Jahreszeiten), Kochen und Küche, Körper und Gesundheit, Meinung äußern, Natur und Tiere, Reisen und Urlaub, Schule und Lernen, Wetter, Wohnung und Haus, Zahlen. Grammatik: Fragewörter, Imperativ, Komparativ, Komplexverben, Konjunktionen, Konjunktiv, Perfekt, Präpositionen, Präteritum, Reflexivpronomen, Temporaladverbien, Uhrzeit, Verlaufsform der Vergangenheit, Verneinung, Zwillingswörter. Dazu „Onlinekurs 2026“ (alle Wörter, die aus den Kursdokumenten neu dazukamen).
-- Der Filter gilt für „Session starten“. Die „nicht gewusst“-Session nimmt immer alle Wörter aus dem Haufen.
+- Der Filter gilt für „Session starten“. Die „nicht gewusst“-Session nimmt immer alle Wörter aus dem Stapel.
 - Unter den Beispielsätzen stehen die Synonyme, jeweils mit Hinweis (austauschbar, formeller, anderer Kontext) und Beispielsatz.
 - Darunter stehen, wo es sinnvoll ist, die Gegenteile (z. B. groß ↔ klein, kaufen ↔ verkaufen) mit Beispielsatz. Synonyme und Gegenteile erscheinen auf der aufgeklappten Karte und im Wort des Tages.
 
 ## Wort des Tages
-- Nach dem zweiten Klick erscheinen „Nicht gewusst“ und „Gewusst“. Die Antwort zählt wie in einer Session: „gewusst“ = Pause von 8 bis 20 Sessions, „nicht gewusst“ = Haufen. Danach wechselt das Wort beim nächsten Öffnen.
+- Nach dem zweiten Klick erscheinen „Nicht gewusst“ und „Gewusst“. Die Antwort zählt wie in einer Session: „gewusst“ = Pause von 8 bis 20 Sessions, „nicht gewusst“ = Stapel. Danach wechselt das Wort beim nächsten Öffnen.
 - Zwei getrennte Klicks. Farsi-Modus: Umschrift, dann Übersetzung mit Beispielsatz. Deutsch-Modus: Farsi, dann Umschrift mit Beispielsatz.
 - Nach dem zweiten Klick wechselt das Wort beim nächsten Öffnen.
 - `?wod=1` in der Adresse (vom Widget) zeigt das Wort des Tages, ohne es zu wechseln. Mit `&id=<Wort-ID>` zeigt die App genau das Wort aus dem Widget.

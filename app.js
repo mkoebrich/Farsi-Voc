@@ -11,7 +11,7 @@ const GAP_MIN = 8;   // gewusste Wörter kommen frühestens nach 8 Sessions wied
 const GAP_MAX = 20;  // ... und spätestens nach 20 Sessions
 
 // Gelöschte Dubletten -> behaltener Eintrag (Lernstand wird übertragen)
-const MERGED = { 3122: 138, 3117: 236, 3147: 376, 3150: 379, 510: 472, 3149: 381 };
+const MERGED = { 3122: 138, 3117: 236, 3147: 376, 3150: 379, 510: 472, 3149: 381, 624: 202, 467: 250 };
 
 let vocab = [];
 let vocabMap = new Map();
@@ -234,13 +234,13 @@ function renderWod() {
   $('wod-yes').classList.toggle('sel', ans === true);
   $('wod-no').classList.toggle('sel', ans === false);
   $('wod-status').textContent = step < 2 || ans == null ? '' :
-    (ans ? 'Gespeichert: gewusst ✓' : 'Gespeichert: im Haufen „nicht gewusst“');
+    (ans ? 'Gespeichert: gewusst ✓' : 'Gespeichert: im Stapel „nicht gewusst“');
   const btn = $('wod-btn');
   btn.classList.toggle('hidden', step >= 2);
   if (step === 0) btn.textContent = fa ? 'Umschrift anzeigen' : 'Farsi anzeigen';
-  else if (step === 1) btn.textContent = fa ? 'Übersetzung anzeigen' : 'Umschrift + Beispiel anzeigen';
+  else if (step === 1) btn.textContent = fa ? 'Übersetzung anzeigen' : 'Umschrift und Beispiel anzeigen';
 }
-// Wort des Tages beantworten: wie in der Session (gewusst = Pause, nicht gewusst = Haufen)
+// Wort des Tages beantworten: wie in der Session (gewusst = Pause, nicht gewusst = Stapel)
 function answerWod(known) {
   const id = state.wod;
   if (!byId(id)) return;
@@ -260,17 +260,17 @@ function stepWod() {
 }
 
 // ---------- Auswahl der Karten ----------
-// Regulär fällig: nie gesehen oder Pause vorbei. Wörter im Haufen „nicht gewusst“ gehören nicht dazu,
+// Regulär fällig: nie gesehen oder Pause vorbei. Wörter im Stapel „nicht gewusst“ gehören nicht dazu,
 // sie werden nur über den Kasten „nicht gewusst“ geübt.
 function isDue(id) {
   const it = state.items[id];
   if (!it) return true;                        // noch nie gesehen
-  if (it.pile) return false;                   // im Haufen: eigene Session
+  if (it.pile) return false;                   // im Stapel: eigene Session
   return it.next <= state.session;             // Pause vorbei
 }
 
 // Zufällige Auswahl bei jedem Start einer Session
-// Filter (Wortart, Niveau, Thema) gilt für normale Sessions; die „nicht gewusst“-Session nimmt immer alle Haufen-Wörter
+// Filter (Wortart, Niveau, Thema) gilt für normale Sessions; die „nicht gewusst“-Session nimmt immer alle Stapel-Wörter
 function inFilter(id) {
   if (!state.filter) return true;
   const set = filterSets[state.filter];
@@ -295,7 +295,7 @@ function buildSession() {
 let deck = [];       // Reihenfolge der Karten dieser Session
 let pos = 0;         // aktuelle Karte
 let ans = {};        // id -> true (gewusst) / false (nicht gewusst); fehlt = noch nicht bearbeitet
-let mode = 'main';   // 'main' = normale Session, 'pile' = Haufen „nicht gewusst“
+let mode = 'main';   // 'main' = normale Session, 'pile' = Stapel „nicht gewusst“
 
 function begin(ids, m) {
   deck = ids; ans = {}; pos = 0; mode = m;
@@ -310,11 +310,11 @@ function startSession() {
   begin(q, 'main');
   return true;
 }
-// Alle Wörter, die sich bis jetzt im Haufen „nicht gewusst“ angesammelt haben (beliebig viele)
+// Alle Wörter, die sich bis jetzt im Stapel „nicht gewusst“ angesammelt haben (beliebig viele)
 function startPileOnly() {
   const q = shuffle(pileIds());
   sessNote = '';
-  if (!q.length) { alert('Der Haufen „nicht gewusst“ ist leer.'); return false; }
+  if (!q.length) { alert('Der Stapel „nicht gewusst“ ist leer.'); return false; }
   begin(q, 'pile');
   return true;
 }
@@ -418,7 +418,7 @@ function go(delta) {
   pos = n; render();
 }
 
-// „Nicht gewusst“ wird in dieser Session nicht wiederholt, das Wort landet im Haufen.
+// „Nicht gewusst“ wird in dieser Session nicht wiederholt, das Wort landet im Stapel.
 function answer(known) {
   const id = deck[pos];
   ans[id] = known;
@@ -521,7 +521,7 @@ function importState(file) {
       const data = JSON.parse(r.result);
       if (!data || typeof data.items !== 'object') throw new Error('kein Lernstand');
       if (data.dataVersion !== DATA_VERSION) {
-        alert('Diese Datei stammt von der alten Vokabelliste. Die Wort-Nummern passen nicht mehr, sie kann nicht geladen werden.');
+        alert('Diese Datei stammt aus der alten Vokabelliste. Die Wortnummern passen nicht mehr, deshalb kann sie nicht geladen werden.');
         return;
       }
       state = Object.assign(state, data);
@@ -530,7 +530,7 @@ function importState(file) {
       save(false);
       updateCounts(); refreshWod(true); updateBackupUI();
       alert('Lernstand wiederhergestellt.');
-    } catch (e) { alert('Datei passt nicht zu Farsi-Voc.'); }
+    } catch (e) { alert('Diese Datei gehört nicht zu Farsi-Voc.'); }
   };
   r.readAsText(file);
 }
@@ -608,7 +608,7 @@ function updateSizeUI() {
     b.classList.toggle('on', on);
     b.setAttribute('aria-pressed', on ? 'true' : 'false');
   });
-  $('start').textContent = 'Session starten (' + sessionSize + ' Wörter)';
+  $('start').textContent = 'Session starten (' + sessionSize + ' Karten)';
 }
 document.querySelectorAll('#sizes button').forEach(b => b.onclick = () => {
   sessionSize = Number(b.dataset.n); saveSettings(); updateSizeUI();
@@ -785,7 +785,7 @@ function conjTenseOptions() {
   const sel = $('conj-tense');
   sel.textContent = '';
   if (!c) return;
-  const list = Konj.tensesFor(c.base);
+  const list = Konj.tensesFor(c.base, c.nom);
   list.forEach(t => {
     const o = document.createElement('option');
     o.value = t.k; o.textContent = t.name;
@@ -851,7 +851,7 @@ function renderConj() {
   }
 
   $('conj-note').textContent = c.nom
-    ? 'Komplexverb: Der Nominalteil (' + T(c.nom.fin) + ') bleibt unverändert, nur das Verb wird konjugiert. mi- und na- stehen immer am Verbteil.'
+    ? 'Komplexverb: Der Nominalteil (' + T(c.nom.fin) + ') bleibt unverändert, nur das Verb wird konjugiert. Die Vorsilben mi- und na- stehen immer am Verbteil.'
     : '';
 }
 
@@ -969,7 +969,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v24';
+const BUILD = 'v25';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden

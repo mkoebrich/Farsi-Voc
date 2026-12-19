@@ -654,10 +654,10 @@
    },
    {
     "fa": "می‌توانم یک سؤال بپرسم؟",
-    "fin": "mitavānam yek so'āl bepersam?",
+    "fin": "mitavānam yek so'āl beporsam?",
     "de": "Darf ich eine Frage stellen?",
     "quelle": "neu",
-    "tts": "می‌تَوانَم یِک سُؤال بِپِرسَم؟"
+    "tts": "می‌تَوانَم یِک سُؤال بِپُرسَم؟"
    }
   ],
   "quelle": "Ba ham, CSV Zeile 22",
@@ -1020,19 +1020,19 @@
   "id": 33,
   "fa": "عصر بخیر!",
   "fin": "asr bekheir!",
-  "de": "Guten Abend!",
+  "de": "Guten Nachmittag! / Guten frühen Abend!",
   "bsp": [
    {
     "fa": "عصر بخیر، آقای کریمی.",
     "fin": "asr bekheir, āghā-ye karimi.",
-    "de": "Guten Abend, Herr Karimi.",
+    "de": "Guten Nachmittag, Herr Karimi.",
     "quelle": "neu",
     "tts": "عَصر بِخَیر، آقای کَریمی."
    },
    {
     "fa": "عصر بخیر! امروز چطور بود؟",
     "fin": "asr bekheir! emruz chetor bud?",
-    "de": "Guten Abend! Wie war es heute?",
+    "de": "Guten Nachmittag! Wie war es heute?",
     "quelle": "neu",
     "tts": "عَصر بِخَیر! اِمروز چِطور بود؟"
    }
@@ -1233,11 +1233,11 @@
     "tts": "او دیروز خانه نَبود."
    },
    {
-    "fa": "من می‌خوام حال خوب داشته باشم.",
-    "fin": "man mikhām hāl-e khub dāshte bāsham.",
-    "de": "Ich will gut drauf sein.",
+    "fa": "می‌خوام خوشحال باشم.",
+    "fin": "mikhām khoshhāl bāsham.",
+    "de": "Ich will glücklich sein.",
     "quelle": "CSV",
-    "tts": "مَن می‌خوام حالِ خوب داشته باشَم."
+    "tts": "می‌خوام خوشحال باشَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 41",
@@ -1337,7 +1337,7 @@
   "id": 44,
   "fa": "معرفی کردن",
   "fin": "mo'arrefi kardan",
-  "de": "sich vorstellen",
+  "de": "jemanden vorstellen; khod rā mo'arrefi kardan = sich vorstellen",
   "bsp": [
    {
     "fa": "لطفاً خودت را معرفی کن.",
@@ -1610,11 +1610,11 @@
     "tts": "چای وَ قَهوه می‌خوری؟"
    },
    {
-    "fa": "چای‌ و قهوه.",
+    "fa": "چای و قهوه.",
     "fin": "chāy-o ghahve.",
     "de": "Tee und Kaffee. (gesprochen: -o statt va)",
     "quelle": "neu",
-    "tts": "چای‌ و قَهوه."
+    "tts": "چای و قَهوه."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 53",
@@ -1857,10 +1857,10 @@
   "bsp": [
    {
     "fa": "بله، من میام.",
-    "fin": "bale, man miām.",
+    "fin": "bale, man miyām.",
     "de": "Ja, ich komme.",
     "quelle": "CSV",
-    "tts": "بَله، مَن میام."
+    "tts": "بَله، مَن مِیام."
    },
    {
     "fa": "بله، درست است.",
@@ -2116,11 +2116,11 @@
   "de": "Frankreich; Französisch",
   "bsp": [
    {
-    "fa": "من از فرانسه می‌آیم.",
-    "fin": "man az farānse miāyam.",
+    "fa": "من اهل فرانسه هستم.",
+    "fin": "man ahl-e farānse hastam.",
     "de": "Ich komme aus Frankreich.",
     "quelle": "CSV",
-    "tts": "مَن اَز فَرانسه می‌آیَم."
+    "tts": "مَن اَهلِ فَرانسه هَستَم."
    },
    {
     "fa": "فرانسه کشور زیبایی است.",
@@ -2460,28 +2460,28 @@
  },
  {
   "id": 82,
-  "fa": "روسی",
-  "fin": "rusi",
-  "de": "Russe/-in",
+  "fa": "روس",
+  "fin": "rus",
+  "de": "Russe/Russin",
   "bsp": [
    {
-    "fa": "همسایه‌ی ما روسی است.",
-    "fin": "hamsāye-ye mā rusi ast.",
+    "fa": "همسایه‌ی ما روس است.",
+    "fin": "hamsāye-ye mā rus ast.",
     "de": "Unser Nachbar ist Russe.",
     "quelle": "neu",
-    "tts": "هَمسایه‌ی ما روسی اَست."
+    "tts": "هَمسایه‌ی ما روس اَست."
    },
    {
-    "fa": "او فیلم روسی تماشا می‌کند.",
-    "fin": "u film-e rusi tamāshā mikonad.",
-    "de": "Er/Sie schaut einen russischen Film.",
+    "fa": "او یک روس است.",
+    "fin": "u yek rus ast.",
+    "de": "Er/Sie ist Russe/Russin.",
     "quelle": "CSV",
-    "tts": "او فیلمِ روسی تَماشا می‌کُنَد."
+    "tts": "او یِک روس اَست."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 83",
   "manuell": false,
-  "tts": "روسی"
+  "tts": "روس"
  },
  {
   "id": 83,
@@ -2565,11 +2565,11 @@
   "de": "Schweiz",
   "bsp": [
    {
-    "fa": "من از سوئیس آمدم.",
-    "fin": "man az suis āmadam.",
+    "fa": "من از سوئیس هستم.",
+    "fin": "man az suis hastam.",
     "de": "Ich komme aus der Schweiz.",
     "quelle": "CSV",
-    "tts": "مَن اَز سوئیس آمَدَم."
+    "tts": "مَن اَز سوئیس هَستَم."
    },
    {
     "fa": "سوئیس کشور کوهستانی است.",
@@ -2672,11 +2672,11 @@
   "de": "Österreich",
   "bsp": [
    {
-    "fa": "من از اتریش میام.",
-    "fin": "man az otrish miām.",
+    "fa": "من از اتریش هستم.",
+    "fin": "man az otrish hastam.",
     "de": "Ich komme aus Österreich.",
     "quelle": "CSV",
-    "tts": "مَن اَز اُتریش میام."
+    "tts": "مَن اَز اُتریش هَستَم."
    },
    {
     "fa": "وین پایتخت اتریش است.",
@@ -3004,19 +3004,19 @@
   "id": 102,
   "fa": "آهو",
   "fin": "āhu",
-  "de": "Reh; Gazelle",
+  "de": "Gazelle",
   "bsp": [
    {
     "fa": "یک آهو توی دشت می‌دود.",
     "fin": "yek āhu tuye dasht midavad.",
-    "de": "Ein Reh/eine Gazelle rennt über die Ebene.",
+    "de": "Eine Gazelle rennt über die Ebene.",
     "quelle": "neu",
     "tts": "یِک آهو تویِ دَشت می‌دَوَد."
    },
    {
     "fa": "آهو حیوان زیبایی است.",
     "fin": "āhu heyvān-e zibāyi ast.",
-    "de": "Das Reh ist ein schönes Tier.",
+    "de": "Die Gazelle ist ein schönes Tier.",
     "quelle": "neu",
     "tts": "آهو حَیوانِ زیبایی اَست."
    }
@@ -3129,7 +3129,7 @@
    },
    {
     "fa": "بچه تب دارد.",
-    "fin": "bachche tab dārad.",
+    "fin": "bache tab dārad.",
     "de": "Das Kind hat Fieber.",
     "quelle": "neu",
     "tts": "بَچه تَب دارَد."
@@ -3179,14 +3179,14 @@
   "bsp": [
    {
     "fa": "بچه‌ها تاب دوست دارن.",
-    "fin": "bachche-hā tāb dust dāran.",
+    "fin": "bache-hā tāb dust dāran.",
     "de": "Kinder lieben die Schaukel.",
     "quelle": "CSV",
     "tts": "بَچه‌ها تاب دوست دارَن."
    },
    {
     "fa": "بچه روی تاب است.",
-    "fin": "bachche ruye tāb ast.",
+    "fin": "bache ruye tāb ast.",
     "de": "Das Kind sitzt auf der Schaukel.",
     "quelle": "neu",
     "tts": "بَچه رویِ تاب اَست."
@@ -3256,11 +3256,11 @@
     "tts": "پایَم شِکَسته اَست."
    },
    {
-    "fa": "با پا می‌روم.",
-    "fin": "bā pā miravam.",
+    "fa": "پیاده می‌روم.",
+    "fin": "piyāde miravam.",
     "de": "Ich gehe zu Fuß.",
     "quelle": "neu",
-    "tts": "با پا می‌رَوَم."
+    "tts": "پِیاده می‌رَوَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 111",
@@ -3271,7 +3271,7 @@
   "id": 111,
   "fa": "آیا",
   "fin": "āyā",
-  "de": "Fragewort für Ja-/Nein-Fragen",
+  "de": "Fragewort für Ja-/Nein-Fragen (schriftlich/formell; im Gespräch reicht die Frageintonation)",
   "bsp": [
    {
     "fa": "آیا تو فارسی بلدی؟",
@@ -3357,10 +3357,10 @@
   "bsp": [
    {
     "fa": "با تو میام.",
-    "fin": "bā to miām.",
+    "fin": "bā to miyām.",
     "de": "Ich komme mit dir.",
     "quelle": "CSV",
-    "tts": "با تو میام."
+    "tts": "با تو مِیام."
    },
    {
     "fa": "با دوستم به موزه رفتم.",
@@ -4045,7 +4045,7 @@
   "id": 140,
   "fa": "شوهر",
   "fin": "shohar",
-  "de": "Mann; Ehemann",
+  "de": "Ehemann",
   "bsp": [
    {
     "fa": "شوهر او را ندیدم.",
@@ -4555,7 +4555,7 @@
   "id": 159,
   "fa": "ببخشید!",
   "fin": "bebakhshid!",
-  "de": "Sorry! / Es tut mir leid!",
+  "de": "Entschuldigung!",
   "bsp": [
    {
     "fa": "ببخشید که دیر رسیدم.",
@@ -4744,7 +4744,7 @@
   "id": 166,
   "fa": "خودکار",
   "fin": "khodkār",
-  "de": "Stift",
+  "de": "Kugelschreiber",
   "bsp": [
    {
     "fa": "خودکار رو یادم رفت بیارم.",
@@ -4780,10 +4780,10 @@
    },
    {
     "fa": "روی صندلی بنشین.",
-    "fin": "ruye sandali benshin.",
+    "fin": "ruye sandali beneshin.",
     "de": "Setz dich auf den Stuhl.",
     "quelle": "neu",
-    "tts": "رویِ صَندَلی بِنشین."
+    "tts": "رویِ صَندَلی بِنِشین."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 168",
@@ -4897,11 +4897,11 @@
   "de": "Landkarte",
   "bsp": [
    {
-    "fa": "روی نقشه‌ی ایران رو نشون دادم.",
-    "fin": "ruye naghshe-ye irān ro neshun dādam.",
+    "fa": "ایران رو روی نقشه نشون دادم.",
+    "fin": "irān ro ruye naghshe neshun dādam.",
     "de": "Ich habe Iran auf der Landkarte gezeigt.",
     "quelle": "CSV",
-    "tts": "رویِ نَقشه‌ی ایران رو نِشون دادَم."
+    "tts": "ایران رو رویِ نَقشه نِشون دادَم."
    },
    {
     "fa": "نقشه‌ی شهر کجاست؟",
@@ -4955,7 +4955,7 @@
    },
    {
     "fa": "بچه حباب درست می‌کند.",
-    "fin": "bachche hobāb dorost mikonad.",
+    "fin": "bache hobāb dorost mikonad.",
     "de": "Das Kind macht Seifenblasen.",
     "quelle": "neu",
     "tts": "بَچه حُباب دُرُست می‌کُنَد."
@@ -5258,7 +5258,7 @@
   "id": 186,
   "fa": "جبر",
   "fin": "jabr",
-  "de": "Algebra",
+  "de": "Algebra; Zwang",
   "bsp": [
    {
     "fa": "در مدرسه جبر یاد می‌گیریم.",
@@ -5708,6 +5708,20 @@
     "de": "Gern! / Wird gemacht! (höfliche Zustimmung)",
     "quelle": "neu",
     "tts": "چَشم!"
+   },
+   {
+    "fa": "چشم! همین الان انجامش می‌دهم.",
+    "fin": "chashm! hamin alān anjāmash midaham.",
+    "de": "Gern! Ich mache das sofort.",
+    "quelle": "CSV",
+    "tts": "چَشم! هَمین اَلان اَنجامَش می‌دَهَم."
+   },
+   {
+    "fa": "چشم، هر چه شما بگویید.",
+    "fin": "chashm, har che shomā beguyid.",
+    "de": "Selbstverständlich, was Sie sagen.",
+    "quelle": "neu",
+    "tts": "چَشم، هَر چه شُما بِگویید."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 203",
@@ -6157,7 +6171,7 @@
   "id": 220,
   "fa": "چادر",
   "fin": "chādor",
-  "de": "Zelt",
+  "de": "Zelt; Tschador",
   "bsp": [
    {
     "fa": "چادر رو بر پا کن.",
@@ -6486,7 +6500,7 @@
   "bsp": [
    {
     "fa": "آموزگار به بچه‌ها فارسی یاد می‌دهد.",
-    "fin": "āmuzgār be bachche-hā fārsi yād midahad.",
+    "fin": "āmuzgār be bache-hā fārsi yād midahad.",
     "de": "Der Lehrer bringt den Kindern Persisch bei.",
     "quelle": "CSV",
     "tts": "آموزگار به بَچه‌ها فارسی یاد می‌دَهَد."
@@ -6586,10 +6600,10 @@
   "bsp": [
    {
     "fa": "وکیل از موکل دفاع می‌کند.",
-    "fin": "vakil az mo'akkel defā' mikonad.",
+    "fin": "vakil az movakkel defā' mikonad.",
     "de": "Der Anwalt verteidigt den Mandanten.",
     "quelle": "CSV",
-    "tts": "وکیل از موکل دفاع می‌کند."
+    "tts": "وَکیل اَز مُوَکِل دِفاع می‌کُنَد."
    },
    {
     "fa": "وکیل من خوب است.",
@@ -6921,7 +6935,7 @@
   "id": 250,
   "fa": "هر روز",
   "fin": "har ruz",
-  "de": "jeden Tag",
+  "de": "jeden Tag; täglich",
   "bsp": [
    {
     "fa": "من هر روز کتاب می‌خوانم.",
@@ -6936,6 +6950,13 @@
     "de": "Ich treibe jeden Tag Sport.",
     "quelle": "neu",
     "tts": "هَر روز وَرزِش می‌کُنَم."
+   },
+   {
+    "fa": "او هر روز می‌آید.",
+    "fin": "u har ruz miāyad.",
+    "de": "Er/Sie kommt jeden Tag.",
+    "quelle": "neu",
+    "tts": "او هَر روز می‌آیَد."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 251",
@@ -6988,11 +7009,11 @@
     "tts": "مادَر نان می‌پَزَد."
    },
    {
-    "fa": "چای را پختم.",
-    "fin": "chāy rā pokhtam.",
-    "de": "Ich habe den Tee gekocht.",
+    "fa": "چای را دم کردم.",
+    "fin": "chāy rā dam kardam.",
+    "de": "Ich habe den Tee aufgebrüht.",
     "quelle": "neu",
-    "tts": "چای را پُختَم."
+    "tts": "چای را دَم کَردَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 253",
@@ -7002,8 +7023,8 @@
  {
   "id": 253,
   "fa": "دیگر / دیگه",
-  "fin": "digar / dige + [nafi]",
-  "de": "nicht mehr (digar/dige + Verneinung [nafi])",
+  "fin": "digar / dige",
+  "de": "anderer; sonst; nicht mehr (mit Verneinung)",
   "bsp": [
    {
     "fa": "دیگه نمی‌خوام.",
@@ -7185,10 +7206,10 @@
    },
    {
     "fa": "می‌خواهم خانه را بفروشم.",
-    "fin": "mikhāham khāne rā beforushām.",
+    "fin": "mikhāham khāne rā beforusham.",
     "de": "Ich möchte das Haus verkaufen.",
     "quelle": "neu",
-    "tts": "می‌خواهم خانه را بفروشم."
+    "tts": "می‌خواهَم خانه را بِفُروشَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 260",
@@ -7742,10 +7763,10 @@
    },
    {
     "fa": "این دارو بی‌خطر است.",
-    "fin": "in dārou bi-khatar ast.",
+    "fin": "in dāru bi-khatar ast.",
     "de": "Dieses Medikament ist unbedenklich.",
     "quelle": "neu",
-    "tts": "این دارَو بی‌خَطَر اَست."
+    "tts": "این دارو بی‌خَطَر اَست."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 282",
@@ -8324,14 +8345,14 @@
   "bsp": [
    {
     "fa": "بچه‌ها بازی کردن را دوست دارند.",
-    "fin": "bachche-hā bāzi kardan rā dust dārand.",
+    "fin": "bache-hā bāzi kardan rā dust dārand.",
     "de": "Kinder lieben es zu spielen.",
     "quelle": "CSV",
     "tts": "بَچه‌ها بازی کَردَن را دوست دارَند."
    },
    {
     "fa": "بچه‌ها توی پارک بازی می‌کنند.",
-    "fin": "bachche-hā tuye pārk bāzi mikonand.",
+    "fin": "bache-hā tuye pārk bāzi mikonand.",
     "de": "Die Kinder spielen im Park.",
     "quelle": "neu",
     "tts": "بَچه‌ها تویِ پارک بازی می‌کُنَند."
@@ -8445,10 +8466,10 @@
   "bsp": [
    {
     "fa": "باشه! من هم میام.",
-    "fin": "bāshe! man ham miām.",
+    "fin": "bāshe! man ham miyām.",
     "de": "OK! Ich komme auch.",
     "quelle": "CSV",
-    "tts": "باشه! مَن هَم میام."
+    "tts": "باشه! مَن هَم مِیام."
    },
    {
     "fa": "باشه، فردا می‌بینمت.",
@@ -8502,7 +8523,7 @@
    },
    {
     "fa": "بچه‌ها شادند.",
-    "fin": "bachche-hā shādand.",
+    "fin": "bache-hā shādand.",
     "de": "Die Kinder sind fröhlich.",
     "quelle": "neu",
     "tts": "بَچه‌ها شادَند."
@@ -8797,19 +8818,19 @@
  {
   "id": 322,
   "fa": "بچه",
-  "fin": "bachche",
+  "fin": "bache",
   "de": "Kind",
   "bsp": [
    {
     "fa": "این بچه خوابیده.",
-    "fin": "in bachche khābide.",
+    "fin": "in bache khābide.",
     "de": "Das Kind schläft.",
     "quelle": "CSV",
     "tts": "این بَچه خوابیده."
    },
    {
     "fa": "بچه‌ها در مدرسه‌اند.",
-    "fin": "bachche-hā dar madrese-and.",
+    "fin": "bache-hā dar madrese-and.",
     "de": "Die Kinder sind in der Schule.",
     "quelle": "neu",
     "tts": "بَچه‌ها دَر مَدرِسه‌اَند."
@@ -8934,7 +8955,7 @@
    },
    {
     "fa": "بچه‌ها به مدرسه می‌روند.",
-    "fin": "bachche-hā be madrese miravand.",
+    "fin": "bache-hā be madrese miravand.",
     "de": "Die Kinder gehen zur Schule.",
     "quelle": "neu",
     "tts": "بَچه‌ها به مَدرِسه می‌رَوَند."
@@ -9216,7 +9237,7 @@
   "bsp": [
    {
     "fa": "بچه آزاد شد.",
-    "fin": "bachche āzād shod.",
+    "fin": "bache āzād shod.",
     "de": "Das Kind wurde freigelassen.",
     "quelle": "CSV",
     "tts": "بَچه آزاد شُد."
@@ -9755,7 +9776,7 @@
   "bsp": [
    {
     "fa": "بچه در اتاق خواب است.",
-    "fin": "bachche dar otāgh-e khāb ast.",
+    "fin": "bache dar otāgh-e khāb ast.",
     "de": "Das Kind ist im Schlafzimmer.",
     "quelle": "CSV",
     "tts": "بَچه دَر اُتاقِ خواب اَست."
@@ -10030,10 +10051,10 @@
   "bsp": [
    {
     "fa": "یک گلدان با گل‌های خوشبو داریم.",
-    "fin": "yek goldān bā gol-hāye khoshbu dārim.",
+    "fin": "yek goldān bā gol-hā-ye khoshbu dārim.",
     "de": "Wir haben eine Vase mit duftenden Blumen.",
     "quelle": "CSV",
-    "tts": "یِک گُلدان با گُل‌هایِ خوشبو داریم."
+    "tts": "یِک گُلدان با گُل‌های خوشبو داریم."
    },
    {
     "fa": "گلدان را آب بده.",
@@ -10162,10 +10183,10 @@
    },
    {
     "fa": "کنار من بنشین.",
-    "fin": "kenār-e man benshin.",
+    "fin": "kenār-e man beneshin.",
     "de": "Setz dich neben mich.",
     "quelle": "neu",
-    "tts": "کِنارِ مَن بِنشین."
+    "tts": "کِنارِ مَن بِنِشین."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 376",
@@ -10179,11 +10200,11 @@
   "de": "oben; oberhalb von",
   "bsp": [
    {
-    "fa": "من توی بالای ساختمان زندگی می‌کنم.",
-    "fin": "man tuye bālā-ye sākhtemān zendegi mikonam.",
-    "de": "Ich wohne oben im Gebäude.",
+    "fa": "من طبقه‌ی بالا زندگی می‌کنم.",
+    "fin": "man tabaghe-ye bālā zendegi mikonam.",
+    "de": "Ich wohne im oberen Stockwerk.",
     "quelle": "CSV",
-    "tts": "مَن تویِ بالای ساختِمان زِندِگی می‌کُنَم."
+    "tts": "مَن طَبَقه‌ی بالا زِندِگی می‌کُنَم."
    },
    {
     "fa": "بالای خانه ابر است.",
@@ -10287,10 +10308,10 @@
    },
    {
     "fa": "پشت من بایست.",
-    "fin": "posht-e man bāyest.",
+    "fin": "posht-e man beist.",
     "de": "Stell dich hinter mich.",
     "quelle": "neu",
-    "tts": "پُشتِ مَن بایِست."
+    "tts": "پُشتِ مَن بَایست."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 381",
@@ -10311,11 +10332,11 @@
     "tts": "اُتوبوس جِلوی مَدرِسه ایستاد."
    },
    {
-    "fa": "جلوی من نشین.",
-    "fin": "jelo-ye man neshin.",
+    "fa": "جلوی من بنشین.",
+    "fin": "jelo-ye man beneshin.",
     "de": "Setz dich vor mich.",
     "quelle": "neu",
-    "tts": "جِلوی مَن نِشین."
+    "tts": "جِلوی مَن بِنِشین."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 382",
@@ -11144,10 +11165,10 @@
   "bsp": [
    {
     "fa": "پنج دقیقه صبر کن، میام.",
-    "fin": "panj daghighe sabr kon, miām.",
+    "fin": "panj daghighe sabr kon, miyām.",
     "de": "Warte fünf Minuten, ich komme.",
     "quelle": "CSV",
-    "tts": "پَنج دَقیقه صَبر کُن، میام."
+    "tts": "پَنج دَقیقه صَبر کُن، مِیام."
    },
    {
     "fa": "ده دقیقه دیگر",
@@ -11401,10 +11422,10 @@
   "bsp": [
    {
     "fa": "لطفاً این شماره رو یادداشت کن.",
-    "fin": "lotfan in shomāro yāddāsht kon.",
+    "fin": "lotfan in shomāre ro yāddāsht kon.",
     "de": "Bitte notiere dir diese Nummer.",
     "quelle": "CSV",
-    "tts": "لطفاً این شماره رو یادداشت کن."
+    "tts": "لُطفاً این شُماره رو یادداشت کُن."
    },
    {
     "fa": "همه چیز را یادداشت می‌کنم.",
@@ -11433,10 +11454,10 @@
    },
    {
     "fa": "خواهش می‌کنم، بنشینید.",
-    "fin": "khāhesh mikonam, benshinid.",
+    "fin": "khāhesh mikonam, beneshinid.",
     "de": "Bitte, setzen Sie sich.",
     "quelle": "neu",
-    "tts": "خواهِش می‌کُنَم، بِنشینید."
+    "tts": "خواهِش می‌کُنَم، بِنِشینید."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 426",
@@ -11447,7 +11468,7 @@
   "id": 426,
   "fa": "سنجاق",
   "fin": "sanjāgh",
-  "de": "Haarklammer; Nadel",
+  "de": "Anstecknadel (سنجاق مو = Haarklammer); سنجاق قفلی [sanjāgh-e ghofli] = Sicherheitsnadel",
   "bsp": [
    {
     "fa": "سنجاقت روی زمین افتاده.",
@@ -11650,11 +11671,11 @@
   "de": "üben",
   "bsp": [
    {
-    "fa": "من باید هر روز تمرین بکنم.",
-    "fin": "man bāyad har ruz tamrin bokonam.",
+    "fa": "من باید هر روز تمرین کنم.",
+    "fin": "man bāyad har ruz tamrin konam.",
     "de": "Ich muss jeden Tag üben.",
     "quelle": "CSV",
-    "tts": "مَن بایَد هَر روز تَمرین بُکُنَم."
+    "tts": "مَن بایَد هَر روز تَمرین کُنَم."
    },
    {
     "fa": "باید بیشتر تمرین کنی.",
@@ -11701,7 +11722,7 @@
   "bsp": [
    {
     "fa": "بچه زود می‌خوابد.",
-    "fin": "bachche zud mikhābad.",
+    "fin": "bache zud mikhābad.",
     "de": "Das Kind schläft früh ein.",
     "quelle": "CSV",
     "tts": "بَچه زود می‌خوابَد."
@@ -11829,7 +11850,7 @@
   "id": 441,
   "fa": "گل",
   "fin": "gol",
-  "de": "Blume",
+  "de": "Blume; Tor (Fußball)",
   "bsp": [
    {
     "fa": "گل‌ها بوی خوب می‌دن.",
@@ -12265,10 +12286,10 @@
    },
    {
     "fa": "گردو می‌شکنم.",
-    "fin": "gerdu mishkanam.",
+    "fin": "gerdu mishekanam.",
     "de": "Ich knacke Walnüsse.",
     "quelle": "neu",
-    "tts": "گِردو می‌شکَنَم."
+    "tts": "گِردو می‌شِکَنَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 459",
@@ -12476,31 +12497,6 @@
   "tts": "اَدوِیه‌فُروشی"
  },
  {
-  "id": 467,
-  "fa": "هر روز",
-  "fin": "har ruz",
-  "de": "täglich",
-  "bsp": [
-   {
-    "fa": "من هر روز ورزش می‌کنم.",
-    "fin": "man har ruz varzesh mikonam.",
-    "de": "Ich mache täglich Sport.",
-    "quelle": "CSV",
-    "tts": "مَن هَر روز وَرزِش می‌کُنَم."
-   },
-   {
-    "fa": "او هر روز می‌آید.",
-    "fin": "u har ruz miāyad.",
-    "de": "Er/Sie kommt jeden Tag.",
-    "quelle": "neu",
-    "tts": "او هَر روز می‌آیَد."
-   }
-  ],
-  "quelle": "Ba ham, CSV Zeile 468",
-  "manuell": false,
-  "tts": "هَر روز"
- },
- {
   "id": 468,
   "fa": "چیز",
   "fin": "chiz",
@@ -12618,12 +12614,12 @@
   "id": 472,
   "fa": "هندوانه",
   "fin": "hendevāne",
-  "de": "Melone; Wassermelone",
+  "de": "Wassermelone",
   "bsp": [
    {
     "fa": "هندوانه رو قاچ کردم.",
     "fin": "hendevāne ro ghāch kardam.",
-    "de": "Ich habe die Melone in Spalten geschnitten.",
+    "de": "Ich habe die Wassermelone in Spalten geschnitten.",
     "quelle": "CSV",
     "tts": "هِندِوانه رو قاچ کَردَم."
    },
@@ -12672,10 +12668,10 @@
   "bsp": [
    {
     "fa": "بادنجان رو کبابی کردم.",
-    "fin": "bādenjān ro kababi kardam.",
+    "fin": "bādenjān ro kabābi kardam.",
     "de": "Ich habe die Aubergine gegrillt.",
     "quelle": "CSV",
-    "tts": "بادِنجان رو کَبَابی کَردَم."
+    "tts": "بادِنجان رو کَبابی کَردَم."
    },
    {
     "fa": "کشک بادنجان",
@@ -12904,10 +12900,10 @@
    },
    {
     "fa": "بفرمایید بنشینید.",
-    "fin": "befarmāyid benshinid.",
+    "fin": "befarmāyid beneshinid.",
     "de": "Bitte, setzen Sie sich.",
     "quelle": "neu",
-    "tts": "بِفَرمایید بِنشینید."
+    "tts": "بِفَرمایید بِنِشینید."
    },
    {
     "fa": "بفرمایید چای.",
@@ -13349,27 +13345,27 @@
  {
   "id": 501,
   "fa": "آبجو",
-  "fin": "āb-jow",
+  "fin": "ābjo",
   "de": "Bier",
   "bsp": [
    {
     "fa": "آبجو توی یخچال بود.",
-    "fin": "āb-jow tuye yakhchāl bud.",
+    "fin": "ābjo tuye yakhchāl bud.",
     "de": "Das Bier war im Kühlschrank.",
     "quelle": "CSV",
-    "tts": "آبجَو تویِ یَخچال بود."
+    "tts": "آبجو تویِ یَخچال بود."
    },
    {
     "fa": "یک آبجو، لطفاً.",
-    "fin": "yek āb-jow, lotfan.",
+    "fin": "yek ābjo, lotfan.",
     "de": "Ein Bier, bitte.",
     "quelle": "neu",
-    "tts": "یِک آبجَو، لُطفاً."
+    "tts": "یِک آبجو، لُطفاً."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 502",
   "manuell": false,
-  "tts": "آبجَو"
+  "tts": "آبجو"
  },
  {
   "id": 502,
@@ -13624,44 +13620,44 @@
  {
   "id": 513,
   "fa": "سبزیجات",
-  "fin": "sabziyāt",
+  "fin": "sabzijāt",
   "de": "Gemüse",
   "bsp": [
    {
     "fa": "سبزیجات برای آشپزی ضروری هستند.",
-    "fin": "sabziyāt barāye āshpazi zaruri hastand.",
+    "fin": "sabzijāt barāye āshpazi zaruri hastand.",
     "de": "Gemüse ist fürs Kochen notwendig.",
     "quelle": "CSV",
-    "tts": "سبزیجات برای آشپزی ضروری هستند."
+    "tts": "سَبزیجات بَرایِ آشپَزی ضَروری هَستَند."
    },
    {
     "fa": "سبزیجات تازه می‌خرم.",
-    "fin": "sabziyāt-e tāze mikharam.",
+    "fin": "sabzijāt-e tāze mikharam.",
     "de": "Ich kaufe frisches Gemüse.",
     "quelle": "neu",
-    "tts": "سبزیجات تازه می‌خرم."
+    "tts": "سَبزیجاتِ تازه می‌خَرَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 514",
   "manuell": false,
-  "tts": "سبزیجات"
+  "tts": "سَبزیجات"
  },
  {
   "id": 514,
   "fa": "نوشیدنی",
-  "fin": "noshidani",
+  "fin": "nushidani",
   "de": "Getränk",
   "bsp": [
    {
     "fa": "نوشیدنی را به میز آوردم.",
-    "fin": "noshidani rā be miz āvardam.",
+    "fin": "nushidani rā be miz āvardam.",
     "de": "Ich habe das Getränk zum Tisch gebracht.",
     "quelle": "CSV",
     "tts": "نوشیدَنی را به میز آوَردَم."
    },
    {
     "fa": "نوشیدنی سرد می‌خوام.",
-    "fin": "noshidani-ye sard mikhām.",
+    "fin": "nushidani-ye sard mikhām.",
     "de": "Ich möchte ein kaltes Getränk.",
     "quelle": "neu",
     "tts": "نوشیدَنی سَرد می‌خوام."
@@ -13725,19 +13721,19 @@
   "id": 517,
   "fa": "گوشت گوسفند",
   "fin": "gusht-e gusfand",
-  "de": "Lammfleisch",
+  "de": "Hammel-/Schaffleisch (Lamm = بره)",
   "bsp": [
    {
     "fa": "گوشت گوسفند را برای کباب استفاده می‌کنیم.",
     "fin": "gusht-e gusfand rā barāye kabāb estefāde mikonim.",
-    "de": "Wir verwenden Lammfleisch für den Kebab.",
+    "de": "Wir verwenden Hammelfleisch für den Kebab.",
     "quelle": "CSV",
     "tts": "گوشتِ گوسفَند را بَرایِ کَباب اِستِفاده می‌کُنیم."
    },
    {
     "fa": "گوشت گوسفند خوشمزه است.",
     "fin": "gusht-e gusfand khoshmaze ast.",
-    "de": "Lammfleisch ist lecker.",
+    "de": "Hammelfleisch ist lecker.",
     "quelle": "neu",
     "tts": "گوشتِ گوسفَند خوشمَزه اَست."
    }
@@ -13929,7 +13925,7 @@
   "bsp": [
    {
     "fa": "شکلات را به بچه دادم.",
-    "fin": "shokolāt rā be bachche dādam.",
+    "fin": "shokolāt rā be bache dādam.",
     "de": "Ich habe dem Kind Schokolade gegeben.",
     "quelle": "CSV",
     "tts": "شُکُلات را به بَچه دادَم."
@@ -14279,10 +14275,10 @@
   "bsp": [
    {
     "fa": "مترو بسیار سریع است.",
-    "fin": "metro besyār sari' ast.",
+    "fin": "metro besiyār sari' ast.",
     "de": "Die U-Bahn ist sehr schnell.",
     "quelle": "CSV",
-    "tts": "مِترو بِسیار سَریع اَست."
+    "tts": "مِترو بِسِیار سَریع اَست."
    },
    {
     "fa": "با مترو می‌روم.",
@@ -14628,11 +14624,11 @@
   "de": "können",
   "bsp": [
    {
-    "fa": "من نمی‌تونم به مجلس بیام.",
-    "fin": "man nemitunam be majles biyām.",
+    "fa": "من نمی‌تونم به مهمانی بیام.",
+    "fin": "man nemitunam be mehmāni biyām.",
     "de": "Ich kann nicht zur Feier kommen.",
     "quelle": "CSV",
-    "tts": "مَن نِمی‌تونَم به مَجلِس بِیام."
+    "tts": "مَن نِمی‌تونَم به مِهمانی بِیام."
    },
    {
     "fa": "می‌توانم کمک کنم؟",
@@ -14786,7 +14782,7 @@
   "bsp": [
    {
     "fa": "بچه از ترس جیغ زد.",
-    "fin": "bachche az tars jigh zad.",
+    "fin": "bache az tars jigh zad.",
     "de": "Das Kind schrie vor Angst.",
     "quelle": "CSV",
     "tts": "بَچه اَز تَرس جیغ زَد."
@@ -15150,7 +15146,7 @@
    },
    {
     "fa": "از وسایل نقلیه‌ی عمومی استفاده می‌کنم.",
-    "fin": "az vasāyel-e naghliye-ye 'omumi estefāde mikonam.",
+    "fin": "az vasāyel-e naghliye-ye omumi estefāde mikonam.",
     "de": "Ich benutze öffentliche Verkehrsmittel.",
     "quelle": "neu",
     "tts": "اَز وَسایِلِ نَقلِیه‌ی عُمومی اِستِفاده می‌کُنَم."
@@ -15163,19 +15159,19 @@
  {
   "id": 574,
   "fa": "مکان‌های عمومی",
-  "fin": "makān-hā-ye 'omumi",
+  "fin": "makān-hā-ye omumi",
   "de": "öffentliche Plätze",
   "bsp": [
    {
     "fa": "در مکان‌های عمومی باید نظافت را حفظ کرد.",
-    "fin": "dar makān-hā-ye 'omumi bāyad nezāfat rā hefz kard.",
+    "fin": "dar makān-hā-ye omumi bāyad nezāfat rā hefz kard.",
     "de": "An öffentlichen Plätzen sollte man auf Sauberkeit achten.",
     "quelle": "CSV",
     "tts": "دَر مَکان‌های عُمومی بایَد نِظافَت را حِفظ کَرد."
    },
    {
     "fa": "پارک مکان عمومی است.",
-    "fin": "pārk makān-e 'omumi ast.",
+    "fin": "pārk makān-e omumi ast.",
     "de": "Der Park ist ein öffentlicher Ort.",
     "quelle": "neu",
     "tts": "پارک مَکانِ عُمومی اَست."
@@ -15293,7 +15289,7 @@
   "bsp": [
    {
     "fa": "نظرت رو به من بگو.",
-    "fin": "nazarat ro be man bego.",
+    "fin": "nazarat ro be man begu.",
     "de": "Sag mir deine Meinung.",
     "quelle": "CSV",
     "tts": "نَظَرَت رو به مَن بِگو."
@@ -15707,10 +15703,10 @@
    },
    {
     "fa": "صاف بنشین.",
-    "fin": "sāf benshin.",
+    "fin": "sāf beneshin.",
     "de": "Setz dich gerade hin.",
     "quelle": "neu",
-    "tts": "صاف بِنشین."
+    "tts": "صاف بِنِشین."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 596",
@@ -16010,7 +16006,7 @@
   "bsp": [
    {
     "fa": "جوجه‌کباب را توی رستوران خوردم.",
-    "fin": "juje-kabāb rā tuye resturān khordam.",
+    "fin": "juje-kabāb rā tuye restorān khordam.",
     "de": "Ich habe den Hähnchenspieß im Restaurant gegessen.",
     "quelle": "CSV",
     "tts": "جوجه‌کَباب را تویِ رِستوران خوردَم."
@@ -16345,7 +16341,7 @@
    },
    {
     "fa": "بچه‌ها گرسنه‌اند.",
-    "fin": "bachche-hā gorosne-and.",
+    "fin": "bache-hā gorosne-and.",
     "de": "Die Kinder sind hungrig.",
     "quelle": "neu",
     "tts": "بَچه‌ها گُرُسنه‌اَند."
@@ -16369,11 +16365,11 @@
     "tts": "مَن خَیلی گُرُسنه‌اَم."
    },
    {
-    "fa": "گرسنه‌ام نیست.",
-    "fin": "gorosne-am nist.",
+    "fa": "گرسنه نیستم.",
+    "fin": "gorosne nistam.",
     "de": "Ich habe keinen Hunger.",
     "quelle": "neu",
-    "tts": "گُرُسنه‌اَم نیست."
+    "tts": "گُرُسنه نیستَم."
    },
    {
     "fa": "تو گرسنه‌ات هست؟",
@@ -16381,6 +16377,13 @@
     "de": "Hast du Hunger?",
     "quelle": "neu",
     "tts": "تو گُرُسنه‌اَت هَست؟"
+   },
+   {
+    "fa": "گشنم نیست.",
+    "fin": "goshnam nist.",
+    "de": "Ich habe keinen Hunger. (umgangssprachlich)",
+    "quelle": "neu",
+    "tts": "گُشنَم نیست."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 620",
@@ -16491,10 +16494,10 @@
    },
    {
     "fa": "لطفاً یک چای بیاورید.",
-    "fin": "lotfan yek chāy biāvarid.",
+    "fin": "lotfan yek chāy biyāvarid.",
     "de": "Bitte bringen Sie einen Tee.",
     "quelle": "neu",
-    "tts": "لُطفاً یِک چای بیاوَرید."
+    "tts": "لُطفاً یِک چای بِیاوَرید."
    },
    {
     "fa": "فردا چی با خودت می‌آوری؟",
@@ -16507,31 +16510,6 @@
   "quelle": "Ba ham, CSV Zeile 624",
   "manuell": false,
   "tts": "آوَردَن"
- },
- {
-  "id": 624,
-  "fa": "چشم!",
-  "fin": "cheshm!",
-  "de": "Gern! Wird gemacht!",
-  "bsp": [
-   {
-    "fa": "چشم! همین الان انجامش می‌دهم.",
-    "fin": "cheshm! hamin alān anjāmash midaham.",
-    "de": "Gern! Ich mache das sofort.",
-    "quelle": "CSV",
-    "tts": "چِشم! هَمین اَلان اَنجامَش می‌دَهَم."
-   },
-   {
-    "fa": "چشم، هر چه شما بگویید.",
-    "fin": "cheshm, har che shomā beguyid.",
-    "de": "Selbstverständlich, was Sie sagen.",
-    "quelle": "neu",
-    "tts": "چِشم، هَر چه شُما بِگویید."
-   }
-  ],
-  "quelle": "Ba ham, CSV Zeile 625",
-  "manuell": false,
-  "tts": "چِشم!"
  },
  {
   "id": 625,
@@ -16548,10 +16526,10 @@
    },
    {
     "fa": "من سیرم، متشکرم.",
-    "fin": "man siram, moteshakkeram.",
+    "fin": "man siram, motashakkeram.",
     "de": "Ich bin satt, danke.",
     "quelle": "neu",
-    "tts": "مَن سیرَم، مُتِشَکِرَم."
+    "tts": "مَن سیرَم، مُتَشَکِرَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 626",
@@ -16566,10 +16544,10 @@
   "bsp": [
    {
     "fa": "لطفاً صورت‌حساب را بیاورید.",
-    "fin": "lotfan surat-hesāb rā biāvarid.",
+    "fin": "lotfan surat-hesāb rā biyāvarid.",
     "de": "Bitte bringen Sie die Rechnung.",
     "quelle": "CSV",
-    "tts": "لُطفاً صورَت‌حِساب را بیاوَرید."
+    "tts": "لُطفاً صورَت‌حِساب را بِیاوَرید."
    },
    {
     "fa": "صورت‌حساب را می‌دهم.",
@@ -17551,7 +17529,7 @@
    },
    {
     "fa": "مادربزرگ برای بچه‌ها قصه می‌گوید.",
-    "fin": "mādarbozorg barāye bachche-hā ghesse miguyad.",
+    "fin": "mādarbozorg barāye bache-hā ghesse miguyad.",
     "de": "Die Großmutter erzählt den Kindern Geschichten.",
     "quelle": "neu",
     "tts": "مادَربُزُرگ بَرایِ بَچه‌ها قِصه می‌گویَد."
@@ -17626,10 +17604,10 @@
    },
    {
     "fa": "کاملاً موافقم.",
-    "fin": "kāmelan movāfeghām.",
+    "fin": "kāmelan movāfegham.",
     "de": "Ich stimme völlig zu.",
     "quelle": "neu",
-    "tts": "کاملاً موافقم."
+    "tts": "کامِلاً مُوافِقَم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 668",
@@ -18440,10 +18418,10 @@
    },
    {
     "fa": "عقب بنشین.",
-    "fin": "aghab benshin.",
+    "fin": "aghab beneshin.",
     "de": "Setz dich nach hinten.",
     "quelle": "neu",
-    "tts": "عَقَب بِنشین."
+    "tts": "عَقَب بِنِشین."
    },
    {
     "fa": "ساعت دو دقیقه عقب است.",
@@ -18622,7 +18600,7 @@
    },
    {
     "fa": "بچه‌ها خودشان لباس پوشیدند.",
-    "fin": "bachche-hā khodeshān lebās pushidand.",
+    "fin": "bache-hā khodeshān lebās pushidand.",
     "de": "Die Kinder haben sich selbst angezogen.",
     "quelle": "neu",
     "tts": "بَچه‌ها خودِشان لِباس پوشیدَند."
@@ -19022,10 +19000,10 @@
   "bsp": [
    {
     "fa": "رود از شهر می‌گذرد.",
-    "fin": "rud az shahr migzarad.",
+    "fin": "rud az shahr migozarad.",
     "de": "Der Fluss fließt durch die Stadt.",
     "quelle": "neu",
-    "tts": "رود اَز شَهر می‌گذَرَد."
+    "tts": "رود اَز شَهر می‌گُذَرَد."
    },
    {
     "fa": "کنار رودخانه نشستیم.",
@@ -19479,7 +19457,7 @@
    },
    {
     "fa": "بچه‌ها بی‌حوصله بودند.",
-    "fin": "bachche-hā bi-hosele budand.",
+    "fin": "bache-hā bi-hosele budand.",
     "de": "Die Kinder langweilten sich.",
     "quelle": "neu",
     "tts": "بَچه‌ها بی‌حوصِله بودَند."
@@ -19661,10 +19639,10 @@
    },
    {
     "fa": "چتر بیاور، هوا بارانی است.",
-    "fin": "chatr biāvar, havā bārāni ast.",
+    "fin": "chatr biyāvar, havā bārāni ast.",
     "de": "Bring einen Regenschirm mit, es ist regnerisch.",
     "quelle": "neu",
-    "tts": "چَتر بیاوَر، هَوا بارانی اَست."
+    "tts": "چَتر بِیاوَر، هَوا بارانی اَست."
    }
   ],
   "quelle": "Kursnotizen",
@@ -19811,10 +19789,10 @@
    },
    {
     "fa": "در خانه‌ی سابقم راحت‌تر بودم.",
-    "fin": "dar khāne-ye sābeghām rāhat-tar budam.",
+    "fin": "dar khāne-ye sābegham rāhat-tar budam.",
     "de": "In meinem früheren Haus war es bequemer.",
     "quelle": "neu",
-    "tts": "در خانه‌ی سابقم راحت‌تر بودم."
+    "tts": "دَر خانه‌ی سابِقَم راحَت‌تَر بودَم."
    }
   ],
   "quelle": "Kursnotizen",
@@ -21000,10 +20978,10 @@
    },
    {
     "fa": "آمریکا بسیار بزرگ است.",
-    "fin": "āmrikā besyār bozorg ast.",
+    "fin": "āmrikā besiyār bozorg ast.",
     "de": "Amerika (die USA) ist sehr groß.",
     "quelle": "neu",
-    "tts": "آمریکا بِسیار بُزُرگ اَست."
+    "tts": "آمریکا بِسِیار بُزُرگ اَست."
    }
   ],
   "quelle": "Kursnotizen",
@@ -22175,10 +22153,10 @@
    },
    {
     "fa": "اینجا بنشین.",
-    "fin": "injā benshin.",
+    "fin": "injā beneshin.",
     "de": "Setz dich hierher.",
     "quelle": "neu",
-    "tts": "اینجا بِنشین."
+    "tts": "اینجا بِنِشین."
    }
   ],
   "quelle": "Kursnotizen",
@@ -22979,10 +22957,10 @@
   "bsp": [
    {
     "fa": "دویست گرم پنیر می‌خواهم.",
-    "fin": "divist gerām panir mikhāham.",
+    "fin": "divist geram panir mikhāham.",
     "de": "Ich möchte zweihundert Gramm Käse.",
     "quelle": "neu",
-    "tts": "دویست گرم پنیر می‌خواهم."
+    "tts": "دِویست گِرَم پَنیر می‌خواهَم."
    }
   ],
   "quelle": "Kursnotizen",
@@ -23033,10 +23011,10 @@
   "bsp": [
    {
     "fa": "پانصد گرم گوشت خریدم.",
-    "fin": "pānsad gerām gusht kharidam.",
+    "fin": "pānsad geram gusht kharidam.",
     "de": "Ich habe fünfhundert Gramm Fleisch gekauft.",
     "quelle": "neu",
-    "tts": "پانصد گرم گوشت خریدم."
+    "tts": "پانصَد گِرَم گوشت خَریدَم."
    }
   ],
   "quelle": "Kursnotizen",
@@ -23380,7 +23358,7 @@
   "bsp": [
    {
     "fa": "مادر بچه را بوسید.",
-    "fin": "mādar bachche rā busid.",
+    "fin": "mādar bache rā busid.",
     "de": "Die Mutter küsste das Kind.",
     "quelle": "neu",
     "tts": "مادَر بَچه را بوسید."
@@ -23437,10 +23415,10 @@
    },
    {
     "fa": "بنشینید لطفاً.",
-    "fin": "benshinid lotfan.",
+    "fin": "beneshinid lotfan.",
     "de": "Setzen Sie sich bitte.",
     "quelle": "neu",
-    "tts": "بِنشینید لُطفاً."
+    "tts": "بِنِشینید لُطفاً."
    }
   ],
   "quelle": "Kursnotizen",
@@ -23462,10 +23440,10 @@
    },
    {
     "fa": "بایست!",
-    "fin": "bāyest!",
+    "fin": "beist!",
     "de": "Bleib stehen!",
     "quelle": "neu",
-    "tts": "بایِست!"
+    "tts": "بَایست!"
    }
   ],
   "quelle": "Kursnotizen",
@@ -23512,7 +23490,7 @@
    },
    {
     "fa": "بچه‌ها در پارک دویدند.",
-    "fin": "bachche-hā dar pārk davidand.",
+    "fin": "bache-hā dar pārk davidand.",
     "de": "Die Kinder rannten im Park.",
     "quelle": "neu",
     "tts": "بَچه‌ها دَر پارک دَویدَند."

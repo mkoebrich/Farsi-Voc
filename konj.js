@@ -20,6 +20,8 @@
 
   function attach(stem, e) {
     if (!e[0]) return stem;
+    // dādan: vor einer Endung wird der Stamm deh als dah gesprochen (mi-daham, bedahid); am Wortende bleibt deh
+    if (/deh$/.test(stem.fin)) stem = P(stem.fa, stem.fin.replace(/deh$/, 'dah'), stem.tts.replace(/دِه$/, 'دَه'));
     return P(stem.fa + e[0], stem.fin + e[1], stem.tts + (e[2] ? FATHA : '') + e[0]);
   }
   // Stamm mit Endungen (Präsensstämme auf Vokal, z. B. gu, bekommen vor der Endung ein y)
@@ -62,35 +64,43 @@
   // Komplexverben: Bei diesen Hilfsverben steht im Konjunktiv und Imperativ kein be-.
   // Bei dādan, zadan, gereftan und allen anderen Verben steht be- (javāb bede, harf bezan, tasmim begir).
   const NO_BE = new Set(['kardan', 'shodan', 'dāshtan', 'budan']);
-  // Präverben (bar-, dar-, bāz-, vā-, var-, pas-) bekommen nie be-
-  const PREVERB = new Set(['bar', 'dar', 'bāz', 'vā', 'var', 'pas']);
+  // Nur Verben mit bar- bekommen nie be- (bargard, bardār). Bei dar- steht im Alltag be- (dar biyāvar).
+  // pas dādan folgt dādan (pas bede), bāz- und vā- stehen fast nur mit kardan/shodan (dort gilt deren Regel).
+  const PREVERB = new Set(['bar']);
+  // Diese Präverben werden an das Verb angehängt geschrieben (درمی‌آورم, درآوردم), die Umschrift bleibt getrennt
+  const ATTACH = new Set(['dar', 'bar', 'bāz', 'vā', 'var']);
+  // dāshtan: Handlungsverben verhalten sich wie normale Verben (negah dāram, negah dār),
+  // Zustandsverben (dust dāshtan, ehtiyāj dāshtan) bilden den Konjunktiv mit dem Partizip und haben keinen Imperativ.
+  const DASHT_ACTION = new Set(['negah', 'bar']);
+  const actionDasht = (v, nom) => v.k === 'dāshtan' && !!nom && DASHT_ACTION.has(nom.fin);
   const noBe = (v, nom) => !!nom && (NO_BE.has(v.k) || PREVERB.has(nom.fin));
+  const joinNom = (nom, f) => ATTACH.has(nom.fin) ? P(nom.fa + f.fa, nom.fin + (nom.fin === 'bar' ? '' : ' ') + f.fin, nom.tts + f.tts) : cat(nom, f, ' ');   // bar- auch in der Umschrift angehängt (bardār), dar- getrennt (dar mi-āvaram)
 
   // Zeitformen: Schlüssel, Name, Bauformel, Verwendung
   const TENSES = [
     { k: 'prs', name: 'Präsens', how: 'mi- + Präsensstamm + Endung', use: 'Gegenwart und Gewohnheiten (ich gehe), auch für die nahe Zukunft (morgen gehe ich). Im Alltag ersetzt es oft das Futur.' },
     { k: 'prog', name: 'Verlaufsform Präsens', how: 'dār- + Präsens', use: 'Eine Handlung, die gerade jetzt abläuft (ich bin gerade dabei zu gehen).' },
     { k: 'pst', name: 'Präteritum', how: 'Präteritalstamm + Endung', use: 'Eine abgeschlossene Handlung in der Vergangenheit, zum Erzählen von Ereignissen (ich ging, ich bin gegangen).' },
-    { k: 'imperf', name: 'Imperfekt', how: 'mi- + Präteritalstamm + Endung', use: 'Gewohnheit oder Wiederholung in der Vergangenheit (ich ging immer), auch für Hintergrund und Beschreibung. Ohne mi- steht dafür das Präteritum.' },
+    { k: 'imperf', name: 'Imperfekt', how: 'mi- + Präteritalstamm + Endung', use: 'Gewohnheit oder Wiederholung in der Vergangenheit (ich ging immer), auch für Hintergrund und Beschreibung. Außerdem für irreale Bedingungen: agar mi-dānestam = wenn ich es wüsste.' },
     { k: 'pprog', name: 'Verlaufsform Vergangenheit', how: 'dāsht- + Imperfekt', use: 'Eine Handlung, die in der Vergangenheit gerade ablief (ich war gerade dabei zu gehen), oft als Hintergrund für ein anderes Ereignis.' },
-    { k: 'perf', name: 'Perfekt', how: 'Partizip (Stamm + e) + Endung', use: 'Vergangenes mit Bezug zur Gegenwart (ich bin gegangen). Wird auch für Berichte aus zweiter Hand und für Vermutungen benutzt, wenn man etwas nicht selbst erlebt hat.' },
+    { k: 'perf', name: 'Perfekt', how: 'Partizip (Präteritalstamm + e) + Endung', use: 'Vergangenes mit Bezug zur Gegenwart (ich bin gegangen). Wird auch für Berichte aus zweiter Hand und für Vermutungen benutzt, wenn man etwas nicht selbst erlebt hat.' },
     { k: 'plus', name: 'Plusquamperfekt', how: 'Partizip + budam …', use: 'Vorvergangenheit: Etwas war schon geschehen, bevor etwas anderes geschah (ich war gegangen).' },
-    { k: 'fut', name: 'Futur', how: 'khāh- + Präteritalstamm', use: 'Zukunft, eher formell und geschrieben (ich werde gehen). Gesprochen nimmt man meist das Präsens.' },
-    { k: 'subj', name: 'Konjunktiv Präsens', how: 'be- + Präsensstamm + Endung', use: 'Nach mikhāham (ich will), bāyad (müssen), shāyad (vielleicht), momken ast (möglich), damit und bei Vorschlägen (dass ich gehe). Ausdruck von Wunsch, Absicht, Notwendigkeit, Möglichkeit.' },
+    { k: 'fut', name: 'Futur', how: 'khāh- + Endung + Präteritalstamm (khāham raft)', use: 'Zukunft, eher formell und geschrieben (ich werde gehen). Gesprochen nimmt man meist das Präsens.' },
+    { k: 'subj', name: 'Konjunktiv Präsens', how: 'be- + Präsensstamm + Endung', use: 'Nach mikhāham (ich will), bāyad (müssen), shāyad (vielleicht), momken ast (möglich), nach tā/ke (damit) und bei Vorschlägen (berim? = gehen wir?). Ausdruck von Wunsch, Absicht, Notwendigkeit, Möglichkeit.' },
     { k: 'subjperf', name: 'Konjunktiv Perfekt', how: 'Partizip + bāsham …', use: 'Vermutung oder Möglichkeit über Vergangenes, oft nach shāyad (vielleicht ist er gegangen) oder bei Wünschen und Zweifeln über Abgeschlossenes.' },
-    { k: 'impv', name: 'Imperativ', how: 'be- + Präsensstamm (du / ihr)', use: 'Befehl, Bitte, Aufforderung an eine Person (du) oder mehrere / höflich (ihr). Verneint mit na-.' }
+    { k: 'impv', name: 'Imperativ', how: 'be- + Präsensstamm (du / ihr)', use: 'Befehl, Bitte, Aufforderung an eine Person (du), an mehrere (ihr) oder höflich (Sie). Verneint mit na-.' }
   ];
 
   // v: Grundverb aus data/verben.json; nom: Nominalteil eines Komplexverbs ({fa,fin,tts}) oder null
-  function available(v, tk) {
-    if (tk === 'impv') return !v.noImp;
+  function available(v, tk, nom) {
+    if (tk === 'impv') return !v.noImp || actionDasht(v, nom);
     if (tk === 'prog') return !v.noProg;
     if (tk === 'imperf') return !v.noImperf;
     if (tk === 'pprog') return !v.noProg && !v.noImperf;
-    if (tk === 'subjperf') return !v.subjAsPerf;
+    if (tk === 'subjperf') return !v.subjAsPerf || actionDasht(v, nom);
     return true;
   }
-  function tensesFor(v) { return TENSES.filter(t => available(v, t.k)); }
+  function tensesFor(v, nom) { return TENSES.filter(t => available(v, t.k, nom)); }
 
   // Partizip (Stamm + e); verneint mit na- (nayāmade, narafte). Das Hilfsverb bleibt immer bejaht.
   function participle(v, neg) {
@@ -125,14 +135,14 @@
 
   // Liefert 6 Formen (bei Imperativ nur Platz 1 = du und 4 = ihr), oder null, wenn es die Form nicht gibt
   function forms(v, tk, neg, nom) {
-    if (!available(v, tk)) return null;
+    if (!available(v, tk, nom)) return null;
     let out;
     switch (tk) {
       case 'prs': out = presForms(v, neg, true); break;
       case 'prog': {
         if (neg) return null;   // Die Verlaufsform hat keine Verneinung: verneint wird das einfache Präsens
         const pf = presForms(v, neg, true);
-        out = withEnds(DAR, E_PRS, false).map((a, i) => cat(a, nom ? cat(nom, pf[i], ' ') : pf[i], ' '));
+        out = withEnds(DAR, E_PRS, false).map((a, i) => cat(a, nom ? joinNom(nom, pf[i]) : pf[i], ' '));
         nom = null;   // Nominalteil steht schon hinter dār-
         break;
       }
@@ -141,7 +151,7 @@
       case 'pprog': {
         if (neg) return null;   // verneint wird das Imperfekt
         const pf = pastImperf(v, neg);
-        out = withEnds(DASHT, E_PST, false).map((a, i) => cat(a, nom ? cat(nom, pf[i], ' ') : pf[i], ' '));
+        out = withEnds(DASHT, E_PST, false).map((a, i) => cat(a, nom ? joinNom(nom, pf[i]) : pf[i], ' '));
         nom = null;
         break;
       }
@@ -161,7 +171,7 @@
         break;
       }
       case 'subj': {
-        if (v.subjAsPerf) {   // dāshtan: dāshte bāsham, verneint nadāshte bāsham
+        if (v.subjAsPerf && !actionDasht(v, nom)) {   // Zustand: dāshte bāsham, verneint nadāshte bāsham
           const part = participle(v, neg);
           out = withEnds(BASH, E_PRS, false).map(a => cat(part, a, ' '));
           break;
@@ -196,7 +206,7 @@
       }
       default: return null;
     }
-    if (nom) out = out.map(f => f && cat(nom, f, ' '));
+    if (nom) out = out.map(f => f && joinNom(nom, f));
     return out;
   }
 
@@ -270,15 +280,17 @@
     }
     if (v.k === 'raftan' && tk === 'subj' && !neg) h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
     if (v.k === 'raftan' && tk === 'impv' && !neg) h.push('Umgangssprachlich (ihr): [[berin]].');
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Kurzform üblicher: «' + nom.fa + 'م» [[' + nom.fin + 'am]].');
+    if (v.k === 'āvardan' && nom && nom.fin === 'dar' && !neg && (tk === 'subj' || tk === 'impv')) h.push('Umgangssprachlich: [[dar biyāram]] · [[dar biyār]].');
     if (nom && (tk === 'subj' || tk === 'impv')) {
       const n = nom.fin;
-      if (PREVERB.has(n)) h.push('Verben mit Präverb (bar-, dar-, bāz-, vā-, var-, pas-) bekommen nie be-.');
+      if (n === 'bar' || n === 'dar') h.push('Verben mit bar- bekommen kein be- (bargard, bardār). Bei dar- steht im Alltag be- (dar biyāvar, dar boro).');
       else if (v.k === 'kardan') h.push('Üblich ohne be-. Umgangssprachlich betont auch mit bo-: [[' + n + ' bokon]].');
       else if (v.k === 'shodan') h.push('Schriftlich ohne be-. Umgangssprachlich oft mit be-: [[' + n + ' beshe]].');
       else if (v.k === 'dādan') h.push('Gesprochen meist mit be- ([[' + n + ' bede]]). Formell und schriftlich oft ohne be-.');
       else if (v.k === 'zadan') h.push('Meist mit be- ([[' + n + ' bezan]]). Ohne be- nur literarisch.');
       else if (v.k === 'gereftan') h.push('Meist mit be- ([[' + n + ' begir]]). Ohne be- nur literarisch.');
-      else if (v.k === 'dāshtan') h.push('Nie mit be-. Der Konjunktiv wird mit dem Partizip gebildet (dust dāshte bāsham).');
+      else if (v.k === 'dāshtan') h.push('Nie mit be-. Zustandsverben bilden den Konjunktiv mit dem Partizip (dust dāshte bāsham). Handlungsverben nehmen den Präsensstamm (negah dāram, Imperativ negah dār).');
     }
     return h;
   }

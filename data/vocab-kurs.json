@@ -1057,10 +1057,10 @@
   "bsp": [
    {
     "fa": "بچه از روی میز پرید.",
-    "fin": "bache az ru-ye miz parid.",
+    "fin": "bache az ruye miz parid.",
     "de": "Das Kind sprang vom Tisch.",
     "quelle": "Kurs",
-    "tts": "بَچه اَز روی میز پَرید."
+    "tts": "بَچه اَز رویِ میز پَرید."
    },
    {
     "fa": "پرنده می‌پرد.",
@@ -3032,10 +3032,10 @@
   "bsp": [
    {
     "fa": "برنج و جو غلات هستند.",
-    "fin": "berenj va jow ghallāt hastand.",
+    "fin": "berenj va jo ghallāt hastand.",
     "de": "Reis und Gerste sind Getreide.",
     "quelle": "Kurs",
-    "tts": "بِرِنج وَ جَو غَلات هَستَند."
+    "tts": "بِرِنج وَ جو غَلات هَستَند."
    },
    {
     "fa": "صبحانه با غلات سالم است.",
@@ -3507,10 +3507,10 @@
   "bsp": [
    {
     "fa": "بنشین و بخور!",
-    "fin": "benshin va bekhor!",
+    "fin": "beneshin va bekhor!",
     "de": "Setz dich und iss!",
     "quelle": "Kurs",
-    "tts": "بِنشین وَ بِخور!"
+    "tts": "بِنِشین وَ بِخور!"
    },
    {
     "fa": "زیاد نخور!",
@@ -3627,7 +3627,7 @@
  {
   "id": 4246,
   "fa": "بنشین / بشین / بنشینید",
-  "fin": "benshin / beshin / benshinid",
+  "fin": "beneshin / beshin / beneshinid",
   "de": "setz dich! / setzt euch! (Imperativ von نشستن)",
   "bsp": [
    {
@@ -3647,7 +3647,7 @@
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
   "manuell": true,
-  "tts": "بِنشین / بِشین / بِنشینید"
+  "tts": "بِنِشین / بِشین / بِنِشینید"
  },
  {
   "id": 4247,
@@ -4098,5 +4098,22 @@
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
   "manuell": true,
   "tts": "دَه دَقیقه به پَنج"
+ },
+ {
+  "id": 4265,
+  "fa": "قابلی ندارد",
+  "fin": "ghābeli nadārad",
+  "de": "nicht der Rede wert (beim Schenken oder Verkaufen)",
+  "bsp": [
+   {
+    "fa": "قابلی ندارد، خواهش می‌کنم.",
+    "fin": "ghābeli nadārad, khāhesh mikonam.",
+    "de": "Nichts zu danken.",
+    "quelle": "neu",
+    "tts": "قابِلی نَدارَد، خواهِش می‌کُنَم."
+   }
+  ],
+  "quelle": "neu",
+  "tts": "قابِلی نَدارَد"
  }
 ]
