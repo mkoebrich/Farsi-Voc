@@ -66,7 +66,7 @@ function spk(text, tts) {
   const b = document.createElement('button');
   b.type = 'button'; b.className = 'spk'; b.textContent = '🔊';
   b.setAttribute('aria-label', 'Vorlesen');
-  b.onclick = e => { e.stopPropagation(); speak(spoken); };
+  b.onclick = e => { e.stopPropagation(); speak(spoken, text); };
   return b;
 }
 
@@ -642,14 +642,17 @@ function isIOS() {
   const ua = navigator.userAgent || '';
   return /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
 }
-function speak(text) {
+function speak(text, plain, retry) {
   if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') {
     showToast('Vorlesen wird auf diesem Gerät nicht unterstützt.');
     return;
   }
   const clean = String(text).replace(/\s*[\/=]\s*/g, '، ').replace(/[()]/g, '').trim();
   if (!clean) return;
-  try { speechSynthesis.cancel(); } catch (e) {}
+  // Läuft noch etwas, erst abbrechen und kurz warten (sonst verschluckt mancher Browser die neue Ausgabe)
+  let busy = false;
+  try { busy = speechSynthesis.speaking || speechSynthesis.pending; if (busy) speechSynthesis.cancel(); } catch (e) {}
+  if (busy && !retry) { setTimeout(() => speak(text, plain, 'wait'), 120); return; }
   const u = new SpeechSynthesisUtterance(clean);
   u.lang = 'fa-IR';
   u.rate = 0.8;
@@ -673,6 +676,15 @@ function speak(text) {
     if (!started) { setVoiceOk(false); showToast(voiceHint()); }
   };
   try { speechSynthesis.speak(u); } catch (e) { showToast('Vorlesen ist gerade nicht möglich.'); return; }
+  // Bleibt es stumm (manche Stimmen können Vokalzeichen nicht lesen), einmal mit dem Text ohne Vokalzeichen versuchen
+  const cleanPlain = plain ? String(plain).replace(/\s*[\/=]\s*/g, '، ').replace(/[()]/g, '').trim() : '';
+  if (cleanPlain && cleanPlain !== clean && retry !== 'plain') {
+    setTimeout(() => {
+      let running = false;
+      try { running = speechSynthesis.speaking; } catch (e) {}
+      if (!started && !running) speak(plain, null, 'plain');
+    }, 2500);
+  }
   // Sicherheitsnetz: läuft die Ausgabe, ist alles in Ordnung, auch wenn kein Ereignis ankommt
   [200, 800, 2000].forEach(t => setTimeout(() => { try { if (speechSynthesis.speaking) markStarted(); } catch (e) {} }, t));
   if (!v && !noPersian && !voiceOk()) {
@@ -969,7 +981,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v28';
+const BUILD = 'v29';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
