@@ -59,17 +59,17 @@
 
   // Zeitformen: Schlüssel, Name, Bauformel
   const TENSES = [
-    { k: 'prs', name: 'Präsens', how: 'mi- + Präsensstamm + Endung' },
-    { k: 'prog', name: 'Verlaufsform Präsens', how: 'dār- + Präsens' },
-    { k: 'pst', name: 'Präteritum', how: 'Präteritalstamm + Endung' },
-    { k: 'imperf', name: 'Imperfekt', how: 'mi- + Präteritalstamm + Endung' },
-    { k: 'pprog', name: 'Verlaufsform Vergangenheit', how: 'dāsht- + Imperfekt' },
-    { k: 'perf', name: 'Perfekt', how: 'Partizip (Stamm + e) + Endung' },
-    { k: 'plus', name: 'Plusquamperfekt', how: 'Partizip + budam …' },
-    { k: 'fut', name: 'Futur', how: 'khāh- + Präteritalstamm' },
-    { k: 'subj', name: 'Konjunktiv Präsens', how: 'be- + Präsensstamm + Endung' },
-    { k: 'subjperf', name: 'Konjunktiv Perfekt', how: 'Partizip + bāsham …' },
-    { k: 'impv', name: 'Imperativ', how: 'be- + Präsensstamm (du / ihr)' }
+    { k: 'prs', name: 'Präsens', how: 'mi- + Präsensstamm + Endung', use: 'Gegenwart und Gewohnheiten (ich gehe), auch für die nahe Zukunft (morgen gehe ich). Im Alltag ersetzt es oft das Futur.' },
+    { k: 'prog', name: 'Verlaufsform Präsens', how: 'dār- + Präsens', use: 'Eine Handlung, die gerade jetzt abläuft (ich bin gerade dabei zu gehen).' },
+    { k: 'pst', name: 'Präteritum', how: 'Präteritalstamm + Endung', use: 'Eine abgeschlossene Handlung in der Vergangenheit, zum Erzählen von Ereignissen (ich ging, ich bin gegangen).' },
+    { k: 'imperf', name: 'Imperfekt', how: 'mi- + Präteritalstamm + Endung', use: 'Gewohnheit oder Wiederholung in der Vergangenheit (ich ging immer), auch für Hintergrund und Beschreibung. Ohne mi- steht dafür das Präteritum.' },
+    { k: 'pprog', name: 'Verlaufsform Vergangenheit', how: 'dāsht- + Imperfekt', use: 'Eine Handlung, die in der Vergangenheit gerade ablief (ich war gerade dabei zu gehen), oft als Hintergrund für ein anderes Ereignis.' },
+    { k: 'perf', name: 'Perfekt', how: 'Partizip (Stamm + e) + Endung', use: 'Vergangenes mit Bezug zur Gegenwart (ich bin gegangen). Wird auch für Berichte aus zweiter Hand und für Vermutungen benutzt, wenn man etwas nicht selbst erlebt hat.' },
+    { k: 'plus', name: 'Plusquamperfekt', how: 'Partizip + budam …', use: 'Vorvergangenheit: Etwas war schon geschehen, bevor etwas anderes geschah (ich war gegangen).' },
+    { k: 'fut', name: 'Futur', how: 'khāh- + Präteritalstamm', use: 'Zukunft, eher formell und geschrieben (ich werde gehen). Gesprochen nimmt man meist das Präsens.' },
+    { k: 'subj', name: 'Konjunktiv Präsens', how: 'be- + Präsensstamm + Endung', use: 'Nach mikhāham (ich will), bāyad (müssen), shāyad (vielleicht), momken ast (möglich), damit und bei Vorschlägen (dass ich gehe). Ausdruck von Wunsch, Absicht, Notwendigkeit, Möglichkeit.' },
+    { k: 'subjperf', name: 'Konjunktiv Perfekt', how: 'Partizip + bāsham …', use: 'Vermutung oder Möglichkeit über Vergangenes, oft nach shāyad (vielleicht ist er gegangen) oder bei Wünschen und Zweifeln über Abgeschlossenes.' },
+    { k: 'impv', name: 'Imperativ', how: 'be- + Präsensstamm (du / ihr)', use: 'Befehl, Bitte, Aufforderung an eine Person (du) oder mehrere / höflich (ihr). Verneint mit na-.' }
   ];
 
   // v: Grundverb aus data/verben.json; nom: Nominalteil eines Komplexverbs ({fa,fin,tts}) oder null

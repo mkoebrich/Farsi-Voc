@@ -166,7 +166,7 @@ body{padding:env(safe-area-inset-top,0) 12px env(safe-area-inset-bottom,0)}
 .segm{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:2px 0 8px}
 .segm button{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:12px;padding:9px;font:inherit;cursor:pointer}
 .segm button.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:600}
-.conj-how{font-size:12px;color:var(--mut);margin-bottom:6px}
+.conj-how{font-size:13px;color:var(--mut);margin-bottom:6px;white-space:pre-line;background:var(--bg);border-radius:12px;padding:8px 10px}
 .crow{display:grid;grid-template-columns:84px 1fr;gap:8px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
 .crow:first-child{border-top:0}
 .cp{font-size:13px}

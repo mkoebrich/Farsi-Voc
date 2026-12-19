@@ -812,7 +812,7 @@ function renderConj() {
   head.append(fa, de, st);
 
   const tn = Konj.TENSES.find(t => t.k === conjSel.tense);
-  $('conj-how').textContent = tn ? tn.name + ': ' + tn.how : '';
+  $('conj-how').textContent = tn ? 'Bildung: ' + tn.how + '\nVerwendung: ' + tn.use : '';
   const rows = Konj.forms(b, conjSel.tense, conjSel.neg, c.nom);
   if (rows) rows.forEach((f, i) => {
     if (!f) return;
@@ -926,7 +926,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v22';
+const BUILD = 'v23';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
