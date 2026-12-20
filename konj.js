@@ -277,7 +277,7 @@
 
   // Gesprochene Präsensformen, bei denen die Quellen uneinig waren: Hinweis mit Vorbehalt
   const VORBEHALT = {
-    shemordan: 'Unter Vorbehalt: Üblich ist [[mi-shomāram]]; gelegentlich hört man auch [[mi-shmoram]] (Stamm verkürzt). Die Quellen sind sich nicht ganz einig. Bitte die Lehrkraft fragen, welche Form im Kurs gilt.',
+    shemordan: 'Unter Vorbehalt: Man hört beide Formen, [[mi-shomāram]] und [[mi-shmoram]] (Stamm verkürzt). Die Quellen sind sich nicht einig, welche im Alltag üblicher ist. Bitte die Lehrkraft fragen, welche Form im Kurs gilt.',
     neveshtan: 'Unter Vorbehalt: Im schnellen Gespräch fällt das e oft weg: [[mi-nvisam]], [[mi-nvise]]. Die volle Form gilt als Grundform. Bitte die Lehrkraft fragen.',
     shekastan: 'Unter Vorbehalt: Im schnellen Gespräch fällt das e oft weg: [[mi-shkanam]], [[mi-shkane]]. Die volle Form gilt als Grundform. Bitte die Lehrkraft fragen.'
   };
@@ -302,16 +302,21 @@
       h.push('Gesprochen enden die 2. und 3. Person Plural auf -in und -an statt -id und -and.' + ex);
     }
     if (tk === 'perf' && reg === 'alltag') {
-      const part = participle(v, false), pf = v.pst.fin;
+      const pf = ugsStem(v, P(v.pst.fa, v.pst.fin, v.pst.tts)).fin, pt = ugsStem(v, participle(v, false)).fin;
       const acc = pf.replace(/([aeiouā])([^aeiouā]*)$/, '$1\u0301$2');
-      h.push('Gesprochen klingt das Perfekt fast wie das Präteritum: [[' + pf + 'am]]. Der Unterschied liegt vor allem in der Betonung: Präteritum auf dem Verbstamm ([[' + acc + 'am]]), Perfekt auf der Endung ([[' + pf + 'ám]]). Verneint liegt die Betonung in beiden Zeitformen auf na- ([[ná' + pf + 'am]]); dort hört man keinen Unterschied. In der 3. Sg. unterscheiden sich beide auch in der Form: Perfekt [[' + part.fin + ']], Präteritum [[' + pf + ']].');
+      if (v.k === 'bāridan') h.push('In der 3. Sg. unterscheiden sich Perfekt und Präteritum in der Form: Perfekt [[' + pt + ']] (es hat geregnet), Präteritum [[' + pf + ']] (es regnete).');
+      else {
+        const ne = v.k === 'istādan' ? '' : ' Verneint liegt die Betonung in beiden Zeitformen auf na- ([[ná' + (/^[āuoie]/.test(pf) ? 'y' : '') + pf + 'am]]); dort hört man keinen Unterschied.';
+        h.push('Gesprochen klingt das Perfekt fast wie das Präteritum: [[' + pf + 'am]]. Der Unterschied liegt vor allem in der Betonung: Präteritum auf dem Verbstamm ([[' + acc + 'am]]), Perfekt auf der Endung ([[' + pf + 'ám]]).' + ne + ' In der 3. Sg. unterscheiden sich beide auch in der Form: Perfekt [[' + pt + ']], Präteritum [[' + pf + ']].');
+      }
     }
-    if (tk === 'pa_perf' && reg === 'alltag') h.push('3. Pl.: [[' + participle(v, false).fin + ' shodan]] sieht aus wie das Passiv Präteritum. Der Unterschied liegt in der Betonung: Perfekt [[' + participle(v, false).fin + ' shodán]] (am Ende), Präteritum [[' + participle(v, false).fin + ' shódan]] (am Stamm).');
-    if (tk === 'pa_perf' && reg === 'alltag') h.push('Gesprochen fällt «است» weg: «' + participle(v, false).fa + ' شده» [[' + participle(v, false).fin + ' shode]]. Unter Vorbehalt: Diese Form ist aus der Regel für das Perfekt abgeleitet und noch nicht von einer Lehrkraft bestätigt.');
-    if (tk === 'pa_fut' && reg === 'alltag') h.push('Im Gespräch ist das Passiv Futur kaum üblich: Man nimmt das Passiv Präsens mit Zeitangabe, z. B. فردا ' + participle(v, false).fa + ' می‌شه [[fardā ' + participle(v, false).fin + ' mi-she]]. Unter Vorbehalt: Diese Angabe ist aus der Regel für das Futur abgeleitet. Bitte die Lehrkraft fragen.');
+    if (tk === 'pa_perf' && reg === 'alltag') h.push('3. Pl.: [[' + ugsStem(v, participle(v, false)).fin + ' shodan]] sieht aus wie das Passiv Präteritum. Der Unterschied liegt in der Betonung: Perfekt [[' + ugsStem(v, participle(v, false)).fin + ' shodán]] (am Ende), Präteritum [[' + ugsStem(v, participle(v, false)).fin + ' shódan]] (am Stamm).');
+    if (tk === 'pa_perf' && reg === 'alltag') h.push('Gesprochen fällt «است» weg: «' + ugsStem(v, participle(v, false)).fa + ' شده» [[' + ugsStem(v, participle(v, false)).fin + ' shode]]. Unter Vorbehalt: Diese Form ist aus der Regel für das Perfekt abgeleitet und noch nicht von einer Lehrkraft bestätigt.');
+    if (tk === 'pa_fut' && reg === 'alltag') h.push('Im Gespräch ist das Passiv Futur kaum üblich: Man nimmt das Passiv Präsens mit Zeitangabe, z. B. فردا ' + ugsStem(v, participle(v, false)).fa + ' می‌شه [[fardā ' + ugsStem(v, participle(v, false)).fin + ' mi-she]].');
     if (tk === 'prs' && reg === 'alltag' && VORBEHALT[v.k]) h.push(VORBEHALT[v.k]);
     if (v.k === 'istādan' && reg === 'alltag' && ['pst', 'imperf', 'perf', 'plus', 'subjperf', 'pprog'].includes(tk)) h.push('Unter Vorbehalt: Die gesprochenen Formen von [[vāysādan]] sind nur teilweise bestätigt, die verneinten fehlen. Bitte die Lehrkraft fragen.');
-    if (v.k === 'istādan' && reg === 'alltag' && (tk === 'subj' || (neg && tk !== 'prs' && tk !== 'impv'))) h.push('Unter Vorbehalt: Für diese Form ist die gesprochene Fassung nicht gesichert und deshalb nicht aufgeführt. Hier stehen die Schriftformen. Bitte die Lehrkraft fragen.');
+    if (v.k === 'istādan' && reg === 'alltag' && tk === 'subj' && !neg) h.push('Unter Vorbehalt: Der gesprochene Konjunktiv [[vāysam]], [[vāyse]], [[vāysin]] ist nur teilweise bestätigt. Bitte die Lehrkraft fragen.');
+    if (v.k === 'istādan' && reg === 'alltag' && neg && !['prs', 'impv', 'prog', 'pprog'].includes(tk)) h.push('Unter Vorbehalt: Für diese Form ist die gesprochene Fassung nicht gesichert und deshalb nicht aufgeführt. Hier stehen die Schriftformen. Bitte die Lehrkraft fragen.');
     if (tk === 'subj' && reg === 'alltag') h.push('Gesprochen steht der kurze Stamm wie im Präsens ([[beram]], [[bekhām]]); die 3. Sg. endet auf -e, die 2. und 3. Pl. auf -in und -an.');
     if (tk === 'impv' && reg === 'alltag') h.push('Gesprochen endet der Plural auf -in statt -id ([[berin]]). Vor n wird ā zu u ([[bekhun]], [[bemun]]).');
     if ((tk === 'subjperf' || tk === 'plus') && reg === 'alltag') h.push('Gesprochen enden die 2. und 3. Person Plural auf -in und -an' + (tk === 'subjperf' ? ', die 3. Sg. auf -e ([[bāshe]])' : '') + '.');
@@ -401,9 +406,10 @@
   }
   // Gesprochener Konjunktiv: kurzer Stamm wie im Präsens (beram, bekhām), 3. Sg. -e, 2./3. Pl. -in/-an
   function colSubj(v, neg, nom) {
-    if (v.k === 'nushidan' || v.k === 'āmukhtan' || v.k === 'istādan' || (v.subjAsPerf && !actionDasht(v, nom))) return null;
+    if (v.k === 'nushidan' || v.k === 'āmukhtan' || (v.k === 'istādan' && neg) || (v.subjAsPerf && !actionDasht(v, nom))) return null;
     let out;
-    if (v.cop) out = withEnds(neg ? pre('na', BASH) : BASH, E_COL, false);
+    if (v.k === 'istādan') out = [['وایسم', 'vāysam'], ['وایسی', 'vāysi'], ['وایسه', 'vāyse'], ['وایسیم', 'vāysim'], ['وایسین', 'vāysin'], ['وایسن', 'vāysan']].map(a => P(a[0], a[1], a[0]));
+    else if (v.cop) out = withEnds(neg ? pre('na', BASH) : BASH, E_COL, false);
     else if (v.colf) {
       if (!/^mi-/.test(v.colf[0][1])) return null;
       out = v.colf.map(a => {
@@ -502,6 +508,7 @@
     return P(f.fa.replace(/د$/, 'ه'), f.fin.replace(/ad$/, 'e'), f.tts.replace(/َد$/, 'ِه'));
   }
   function compAlltag(v, tk, neg, nom) {
+    if (v.k === 'istādan' && neg) return null;   // gesprochene Verneinung nicht gesichert
     const b = forms(v, tk, neg, nom);
     if (!b) return null;
     if (tk === 'subjperf') return b.map((f, i) => ugsStem(v, i === 2 ? ugs3(f) : ugsEnd(f, i)));
@@ -546,7 +553,7 @@
     } else {   // -u
       S = [['ام', '-am', 'ا' + F + 'م'], ['یی', '-yi', 'یی'], ['ئه', '-e', 'ئِه'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], ['ان', '-an', 'ا' + F + 'ن']];
     }
-    const FUSE = { 0: 'am', 2: 'as', 4: 'in', 5: 'an' };   // khaste: gesprochen khastam, khastas, khastin, khastan
+    const FUSE = { 0: 'am', 2: 'as', 3: 'im', 4: 'in', 5: 'an' };   // khaste: gesprochen khastam, khastas, khastin, khastan
     return S.map((e, i) => (last === 'ه' && FUSE[i]) ? P(nom.fa + e[0], nom.fin.replace(/e$/, '') + FUSE[i], nom.tts + e[2]) : P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
   }
   // Gesprochener Nominalteil: Wortende -ān → -un (mehrabun, dandun, Irun), tamām → tamum
