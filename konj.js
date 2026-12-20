@@ -86,7 +86,7 @@
     { k: 'perf', name: 'Perfekt (vollendete Gegenwart)', how: 'Partizip (Präteritalstamm + e) + Endung', use: 'Vergangenes mit Bezug zur Gegenwart (ich bin gegangen). Wird auch für Berichte aus zweiter Hand und für Vermutungen benutzt, wenn man etwas nicht selbst erlebt hat.' },
     { k: 'plus', name: 'Plusquamperfekt (Vorvergangenheit)', how: 'Partizip + budam …', use: 'Vorvergangenheit: Etwas war schon geschehen, bevor etwas anderes geschah (ich war gegangen).' },
     { k: 'fut', name: 'Futur I (unvollendete Zukunft)', how: 'khāh- + Endung + Präteritalstamm (khāham raft)', use: 'Zukunft, eher formell und geschrieben (ich werde gehen). Gesprochen nimmt man meist das Präsens.' },
-    { k: 'fut2', name: 'Futur II (Vorzukunft)', how: 'Partizip + khāham bud', use: 'Etwas wird bis zu einem künftigen Zeitpunkt abgeschlossen sein (bis morgen werde ich gegangen sein), auch Vermutung über Vergangenes (er wird schon gegangen sein). Sehr selten, nur formell und geschrieben. Unter Vorbehalt: bitte die Lehrkraft fragen.' },
+    { k: 'fut2', name: 'Futur II (Vorzukunft)', how: 'Partizip + khāham bud', use: 'Etwas wird bis zu einem künftigen Zeitpunkt abgeschlossen sein (bis morgen werde ich gegangen sein). Anders als im Deutschen drückt es keine Vermutung aus. Sehr selten, nur formell und geschrieben. Unter Vorbehalt: bitte die Lehrkraft fragen.' },
     { k: 'subj', name: 'Konjunktiv Präsens (Möglichkeitsform Gegenwart)', how: 'be- + Präsensstamm + Endung', use: 'Nach mikhāham (ich will), bāyad (müssen), shāyad (vielleicht), momken ast (möglich), nach tā/ke (damit) und bei Vorschlägen (berim? = gehen wir?). Ausdruck von Wunsch, Absicht, Notwendigkeit, Möglichkeit.' },
     { k: 'subjperf', name: 'Konjunktiv Perfekt (Möglichkeitsform Vergangenheit)', how: 'Partizip + bāsham …', use: 'Vermutung oder Möglichkeit über Vergangenes, oft nach shāyad (vielleicht ist er gegangen) oder bei Wünschen und Zweifeln über Abgeschlossenes.' },
     { k: 'pa_prs', name: 'Passiv Präsens', how: 'Partizip + mi-shavad (shodan im Präsens)', use: 'Vorgangspassiv: Die Handlung geschieht, wer sie ausführt, bleibt offen (gofte mi-shavad = es wird gesagt). Meist schriftlich, nur 3. Person.' },
@@ -107,6 +107,7 @@
     if (tk === 'imperf') return !v.noImperf;
     if (tk === 'pprog') return !v.noProg && !v.noImperf;
     if (tk === 'subjperf') return !v.subjAsPerf || actionDasht(v, nom);
+    if (tk === 'fut2') return v.k !== 'budan' && v.k !== 'dāshtan';   // bude khāham bud / dāshte khāham bud: nicht üblich
     return true;
   }
   function tensesFor(v, nom) { return TENSES.filter(t => available(v, t.k, nom)); }
@@ -192,8 +193,8 @@
         break;
       }
       case 'fut2': {
-        const part = participle(v, false);    // Verneinung wie beim Futur an khāh-: rafte nakhāham bud
-        out = withEnds(neg ? pre('na', KHAH) : KHAH, E_PRS, false).map(a => cat(part, cat(a, BUD, ' '), ' '));
+        const part = participle(v, neg);    // na- am Partizip wie bei allen Partizip-Zeitformen: narafte khāham bud
+        out = withEnds(KHAH, E_PRS, false).map(a => cat(part, cat(a, BUD, ' '), ' '));
         break;
       }
       case 'subj': {
@@ -327,7 +328,14 @@
     if (tk === 'impv' && reg === 'alltag') h.push('Gesprochen endet der Plural auf -in statt -id ([[berin]]). Vor n wird ā zu u ([[bekhun]], [[bemun]]).');
     if ((tk === 'subjperf' || tk === 'plus') && reg === 'alltag') h.push('Gesprochen enden die 2. und 3. Person Plural auf -in und -an' + (tk === 'subjperf' ? ', die 3. Sg. auf -e ([[bāshe]])' : '') + '.');
     if ((tk === 'prog' || tk === 'pprog') && reg === 'alltag') h.push('Gesprochen: [[dāri]], [[dāre]], [[dārin]], [[dāran]] (Verlaufsform Gegenwart) und [[dāshtin]], [[dāshtan]] (Vergangenheit).');
-    if (tk === 'fut2') h.push('Unter Vorbehalt: Das Futur II ist sehr selten und kommt fast nur in formellen, geschriebenen Texten vor. Im Gespräch sagt man stattdessen z. B. [[ta fardā raftam]] (bis morgen bin ich gegangen) oder [[ehtemālan rafte]] (er ist wahrscheinlich gegangen). Bitte die Lehrkraft fragen.');
+    if (tk === 'fut2') {
+      h.push('Unter Vorbehalt: Das Futur II ist sehr selten und kommt fast nur in formellen, geschriebenen Texten vor. Im Gespräch nimmt man das Präteritum: تا تو برسی، من رفتم [[tā to beresi, man raftam]] (bis du ankommst, bin ich schon weg). Bitte die Lehrkraft fragen.');
+      h.push('Anders als im Deutschen drückt das Futur II keine Vermutung aus. Dafür sagt man احتمالاً رفته [[ehtemālan rafte]] oder شاید رفته باشه [[shāyad rafte bāshe]] (er ist wahrscheinlich / vielleicht gegangen).');
+      h.push('Die Verneinung steht am Partizip: [[narafte khāham bud]] (wie bei [[narafte budam]]).');
+      h.push('Beispiel: تا شما برسید، ما رفته خواهیم بود. [[tā shomā beresid, mā rafte khāhim bud.]] (Bis Sie ankommen, werden wir schon gegangen sein.) Gesprochen: تا شما برسین، ما رفتیم. [[tā shomā beresin, mā raftim.]]');
+      if (['neshastan', 'istādan', 'khābidan', 'shodan', 'mordan'].includes(v.k)) h.push('Bei diesem Verb wird das Partizip meist als Zustand gelesen (neshaste khāham bud = ich werde sitzen), nicht als „ich werde mich gesetzt haben“.');
+      if (['dānestan', 'tavānestan', 'khāstan'].includes(v.k)) h.push('Bei diesem Zustandsverb wirkt das Futur II sehr gekünstelt und ist praktisch ungebräuchlich.');
+    }
     if (tk === 'fut' && reg === 'alltag') h.push('Im Gespräch ist das Futur mit khāh- kaum üblich: Man nimmt das Präsens mit einer Zeitangabe, z. B. فردا می‌رم [[fardā mi-ram]] (morgen gehe ich).');
     if (tk === 'perf') {
       const part = participle(v, false);
