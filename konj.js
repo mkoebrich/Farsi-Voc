@@ -277,7 +277,7 @@
 
   // Gesprochene Präsensformen, bei denen die Quellen uneinig waren: Hinweis mit Vorbehalt
   const VORBEHALT = {
-    shemordan: 'Unter Vorbehalt: Gesprochen hört man auch [[mi-shmoram]] (Stamm verkürzt). Die Quellen sind sich uneinig. Bitte die Lehrkraft fragen, welche Form im Kurs gilt.',
+    shemordan: 'Unter Vorbehalt: Üblich ist [[mi-shomāram]]; gelegentlich hört man auch [[mi-shmoram]] (Stamm verkürzt). Die Quellen sind sich nicht ganz einig. Bitte die Lehrkraft fragen, welche Form im Kurs gilt.',
     neveshtan: 'Unter Vorbehalt: Im schnellen Gespräch fällt das e oft weg: [[mi-nvisam]], [[mi-nvise]]. Die volle Form gilt als Grundform. Bitte die Lehrkraft fragen.',
     shekastan: 'Unter Vorbehalt: Im schnellen Gespräch fällt das e oft weg: [[mi-shkanam]], [[mi-shkane]]. Die volle Form gilt als Grundform. Bitte die Lehrkraft fragen.'
   };
@@ -296,7 +296,10 @@
     }
     if ((tk === 'pst' || tk === 'imperf') && reg === 'alltag') {
       const u = UNUM[v.k];
-      h.push('Gesprochen enden die 2. und 3. Person Plural auf -in und -an statt -id und -and.' + (u ? ' Bei diesem Verb wird ā vor n zu u: [[' + v.fin + ']] → [[' + u[1] + 'am]].' : ''));
+      const ex = !u ? '' : v.k === 'āvardan' ? ' Gesprochen klingt [[āvardam]] meist wie [[āvordam]] (auch [[ovordam]]).'
+        : v.k === 'istādan' ? ' Gesprochen wird das ganze Verb von [[vāysādan]] gebildet: [[vāysādam]], [[mi-vāysādam]], [[vāysāde]].'
+        : ' Bei diesem Verb wird ā vor n zu u: [[' + v.fin + ']] → [[' + u[1] + 'am]].';
+      h.push('Gesprochen enden die 2. und 3. Person Plural auf -in und -an statt -id und -and.' + ex);
     }
     if (tk === 'perf' && reg === 'alltag') {
       const part = participle(v, false), pf = v.pst.fin;
@@ -336,6 +339,7 @@
     }
     if (v.k === 'raftan' && tk === 'subj' && !neg && reg !== 'alltag') h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
     if (v.k === 'raftan' && tk === 'impv' && !neg && reg !== 'alltag') h.push('Umgangssprachlich (ihr): [[berin]].');
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg && reg === 'alltag' && /ا$/.test(nom.fa)) h.push('Nach -ā sagt man im Alltag oft das eigene Verb: «' + nom.fa + ' هستن» [[' + nom.fin + ' hastan]]. Unter Vorbehalt: Die angehängte 3. Pl. (-an) wird unterschiedlich geschrieben und gesprochen; bitte die Lehrkraft fragen.');
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen: Das Verb „sein“ wird als Endung an das Wort angehängt. Die geschriebene Kurzform steht unter „Schriftsprache“ („kurz“), die gesprochene unter „Alltagssprache“.');
     if (v.k === 'nushidan' && tk === 'prs') h.push('Im Gespräch sagt man khordan: آب می‌خورم [[āb mi-khoram]].');
     if (v.k === 'āmukhtan' && tk === 'prs') h.push('Im Gespräch sagt man yād gereftan: یاد می‌گیرم [[yād mi-giram]].');
@@ -408,7 +412,7 @@
       });
     } else {
       const base = v.col ? P(v.col.fa, v.col.fin, v.col.tts) : v.prs;
-      const st = neg ? pre('na', base) : noBe(v, nom) ? base : pre('be', base, v.bo);
+      const st = neg ? pre('na', base) : (noBe(v, nom) && v.k !== 'shodan') ? base : pre('be', base, v.bo);   // tamum beshe: shodan gesprochen mit be-
       out = E_COL.map(e => P(st.fa + e[0], st.fin + e[1], st.tts + (e[1] === 'am' || e[1] === 'an' ? FATHA : '') + e[0]));
     }
     if (nom) out = out.map(f => joinNom(nom, f));
@@ -460,6 +464,7 @@
   // Gesprochene Vergangenheit: 2./3. Pl. auf -in/-an; bei einigen Verben wird ā vor n zu u (khundam, mundam, dunestam, tunestam, umadam)
   const UNUM = {
     'khāndan': ['خوند', 'khund', 'خوند'], 'māndan': ['موند', 'mund', 'موند'],
+    'āvardan': ['آورد', 'āvord', 'آوُرد'], 'istādan': ['وایساد', 'vāysād', 'وایساد'],
     'dānestan': ['دونست', 'dunest', 'دونِست'], 'tavānestan': ['تونست', 'tunest', 'تونِست'], 'āmadan': ['اومد', 'umad', 'اومَد']
   };
   function ugsStem(v, f) {
@@ -478,11 +483,13 @@
   function pastAlltag(v, tk, neg, nom) {
     if (tk === 'pst' || tk === 'imperf') {
       if (v.k === 'budan' && tk === 'imperf') return null;   // literarisch, im Gespräch nicht üblich
+      if (v.k === 'istādan' && neg) return null;   // gesprochene Verneinung nicht gesichert
       const b = forms(v, tk, neg, nom);
       let r = b && b.map((f, i) => ugsEnd(ugsStem(v, f), i));
       if (r && v.k === 'āmadan' && tk === 'imperf') r = r.map(f => P(f.fa.replace(/می‌اومد/, 'میومد'), f.fin.replace(/mi-umad/, 'mi-yumad'), f.tts.replace(/می‌اومَد/, 'میومَد')));   // mi-yumadam
       return r;
     }
+    if (v.k === 'istādan' && neg) return null;
     const b = forms(v, 'pst', neg, nom);
     if (!b) return null;
     const part = participle(v, neg);
@@ -530,14 +537,15 @@
     const last = nom.fa.slice(-1), Z = ZW, F = FATHA;
     let S;
     if (last === 'ه' || last === 'ی') {
-      S = [[Z + 'ام', '-am', Z + 'ا' + F + 'م'], [Z + 'ای', '-i', Z + 'ای'], last === 'ه' ? [Z + 'س', '-s', Z + 'س'] : ['ه', 'ye', KASRA + 'ه'],
+      S = [last === 'ه' ? [Z + 'م', 'am', F + 'م'] : [Z + 'ام', '-am', Z + 'ا' + F + 'م'], [Z + 'ای', '-i', Z + 'ای'], last === 'ه' ? [Z + 'س', '-s', Z + 'س'] : ['ه', 'ye', KASRA + 'ه'],
         [Z + 'ایم', '-im', Z + 'ایم'], [Z + 'این', '-in', Z + 'این'], [Z + 'ان', '-an', Z + 'ا' + F + 'ن']];
     } else if (last === 'ا') {
       S = [['م', 'm', 'م'], ['یی', '-yi', 'یی'], ['س', 's', 'س'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], ['ان', '-an', 'ا' + F + 'ن']];
     } else {   // -u
       S = [['ام', '-am', 'ا' + F + 'م'], ['یی', '-yi', 'یی'], ['ئه', '-e', 'ئِه'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], ['ان', '-an', 'ا' + F + 'ن']];
     }
-    return S.map((e, i) => (i === 2 && last === 'ه') ? P(nom.fa + e[0], nom.fin.replace(/e$/, '') + 'as', nom.tts + e[2]) : P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
+    const FUSE = { 0: 'am', 2: 'as', 4: 'in', 5: 'an' };   // khaste: gesprochen khastam, khastas, khastin, khastan
+    return S.map((e, i) => (last === 'ه' && FUSE[i]) ? P(nom.fa + e[0], nom.fin.replace(/e$/, '') + FUSE[i], nom.tts + e[2]) : P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
   }
   function extras(v, tk, neg, nom) {
     const res = [];
