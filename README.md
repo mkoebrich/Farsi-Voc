@@ -22,7 +22,7 @@ Karteikarten-Trainer für Farsi-Vokabeln aus dem Kurs „Ba ham“. Läuft als W
 ## Verben konjugieren
 Auf der Startseite (Knopf „Verben konjugieren“) und auf der aufgedeckten Karte eines Verbs (Knopf „Konjugieren“). Alle Verben der App sind dabei, auch Komplexverben wie `kār kardan`.
 
-- Zeitformen: Präsens, Verlaufsform Präsens, Präteritum, Durative Vergangenheit, Verlaufsform Vergangenheit, Perfekt, Plusquamperfekt, Futur, Konjunktiv Präsens, Konjunktiv Perfekt, Imperativ (du / ihr). Jeweils bejaht und verneint.
+- Zeitformen: Präsens (Gegenwart), Progressiv Präsens (Verlaufsform Gegenwart), Präteritum, Imperfekt (Durative Vergangenheit), Progressiv Imperfekt (Verlaufsform Vergangenheit), Perfekt (vollendete Gegenwart), Plusquamperfekt (Vorvergangenheit), Futur, Konjunktiv Präsens, Konjunktiv Perfekt, Imperativ (du / ihr). Jeweils bejaht und verneint.
 - Die Formen werden per Regel erzeugt (`konj.js`). `data/verben.json` enthält pro Grundverb nur zwei Stämme (Präteritalstamm, Präsensstamm) mit Umschrift und `tts` sowie Sonderkennzeichen (z. B. `dāshtan` ohne mi-, `budan` mit Kopula hastam/nistam).
 - Ein neues Verb, dessen Grundverb schon in `verben.json` steht, ist automatisch dabei, sobald es in der Vokabelliste steht (Farsi und Umschrift enden auf dem Grundverb). Ein neues Grundverb braucht einen Eintrag in `verben.json`.
 - Unter der Tabelle stehen Hinweise zur Zeitform (z. B. ugs. Formen, Etiketten wie „literarisch“ oder „selten“) und eingeklappt alle gleich geschriebenen Formen anderer Verben oder Zeitformen. Diese Liste entsteht automatisch aus den Regeln.
