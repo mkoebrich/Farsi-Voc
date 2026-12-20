@@ -80,7 +80,7 @@
   const TENSES = [
     { k: 'prs', name: 'Präsens (Gegenwart)', how: 'mi- + Präsensstamm + Endung', use: 'Gegenwart und Gewohnheiten (ich gehe), auch für die nahe Zukunft (morgen gehe ich). Im Alltag ersetzt es oft das Futur.' },
     { k: 'prog', name: 'Progressiv Präsens (Verlaufsform Gegenwart)', how: 'dār- + Präsens', use: 'Eine Handlung, die gerade jetzt abläuft (ich bin gerade dabei zu gehen).' },
-    { k: 'pst', name: 'Präteritum', how: 'Präteritalstamm + Endung', use: 'Eine abgeschlossene Handlung in der Vergangenheit, zum Erzählen von Ereignissen (ich ging, ich bin gegangen).' },
+    { k: 'pst', name: 'Präteritum (abgeschlossene Vergangenheit)', how: 'Präteritalstamm + Endung', use: 'Eine abgeschlossene Handlung in der Vergangenheit, zum Erzählen von Ereignissen (ich ging, ich bin gegangen).' },
     { k: 'imperf', name: 'Imperfekt (Durative Vergangenheit)', how: 'mi- + Präteritalstamm + Endung', use: 'Gewohnheit oder Wiederholung in der Vergangenheit (ich ging immer), auch für Hintergrund und Beschreibung. Außerdem für irreale Bedingungen: agar mi-dānestam = wenn ich es wüsste.' },
     { k: 'pprog', name: 'Progressiv Imperfekt (Verlaufsform Vergangenheit)', how: 'dāsht- + Imperfekt', use: 'Eine Handlung, die in der Vergangenheit gerade ablief (ich war gerade dabei zu gehen), oft als Hintergrund für ein anderes Ereignis.' },
     { k: 'perf', name: 'Perfekt (vollendete Gegenwart)', how: 'Partizip (Präteritalstamm + e) + Endung', use: 'Vergangenes mit Bezug zur Gegenwart (ich bin gegangen). Wird auch für Berichte aus zweiter Hand und für Vermutungen benutzt, wenn man etwas nicht selbst erlebt hat.' },
@@ -94,7 +94,7 @@
     { k: 'pa_perf', name: 'Passiv Perfekt', how: 'Partizip + shode ast', use: 'Vorgang mit Bezug zur Gegenwart (gofte shode ast = es ist gesagt worden). Nur 3. Person.' },
     { k: 'pa_fut', name: 'Passiv Futur', how: 'Partizip + khāhad shod', use: 'Künftiger Vorgang, formell (gofte khāhad shod = es wird gesagt werden). Nur 3. Person.' },
     { k: 'pa_subj', name: 'Passiv Konjunktiv', how: 'Partizip + shavad', use: 'Nach bāyad, shāyad, momken ast usw. (gofte shavad = dass gesagt wird). Nur 3. Person.' },
-    { k: 'impv', name: 'Imperativ', how: 'be- + Präsensstamm (du / ihr)', use: 'Befehl, Bitte, Aufforderung an eine Person (du), an mehrere (ihr) oder höflich (Sie). Verneint mit na-.' }
+    { k: 'impv', name: 'Imperativ (Befehlsform)', how: 'be- + Präsensstamm (du / ihr)', use: 'Befehl, Bitte, Aufforderung an eine Person (du), an mehrere (ihr) oder höflich (Sie). Verneint mit na-.' }
   ];
 
   // v: Grundverb aus data/verben.json; nom: Nominalteil eines Komplexverbs ({fa,fin,tts}) oder null
