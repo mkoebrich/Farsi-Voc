@@ -865,7 +865,7 @@ function renderConj() {
     if (sameAsSchrift && rows) {
       const nt = document.createElement('div');
       nt.className = 'conj-same';
-      nt.textContent = (conjSel.tense === 'fut' || conjSel.tense === 'pa_fut')
+      nt.textContent = (conjSel.tense === 'fut' || conjSel.tense === 'fut2' || conjSel.tense === 'pa_fut')
         ? 'Hier stehen die Schriftformen (siehe Hinweis unten).'
         : 'Für diese Zeitform ist keine eigene Alltagsform hinterlegt: Die Formen gelten auch im Gespräch. Gesprochen enden die Pluralformen oft auf -in und -an statt -id und -and.';
       table.appendChild(nt);
@@ -1035,7 +1035,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v53';
+const BUILD = 'v54';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
