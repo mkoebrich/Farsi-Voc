@@ -339,7 +339,7 @@
     }
     if (v.k === 'raftan' && tk === 'subj' && !neg && reg !== 'alltag') h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
     if (v.k === 'raftan' && tk === 'impv' && !neg && reg !== 'alltag') h.push('Umgangssprachlich (ihr): [[berin]].');
-    if (v.k === 'budan' && nom && tk === 'prs' && !neg && reg === 'alltag' && /ا$/.test(nom.fa)) h.push('Nach -ā sagt man im Alltag oft das eigene Verb: «' + nom.fa + ' هستن» [[' + nom.fin + ' hastan]]. Unter Vorbehalt: Die angehängte 3. Pl. (-an) wird unterschiedlich geschrieben und gesprochen; bitte die Lehrkraft fragen.');
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg && reg === 'alltag' && /ا$/.test(nom.fa)) h.push('Nach -ā sagt man im Alltag oft das eigene Verb: «' + nom.fa + ' هستن» [[' + nom.fin + ' hastan]].');
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen: Das Verb „sein“ wird als Endung an das Wort angehängt. Die geschriebene Kurzform steht unter „Schriftsprache“ („kurz“), die gesprochene unter „Alltagssprache“.');
     if (v.k === 'nushidan' && tk === 'prs') h.push('Im Gespräch sagt man khordan: آب می‌خورم [[āb mi-khoram]].');
     if (v.k === 'āmukhtan' && tk === 'prs') h.push('Im Gespräch sagt man yād gereftan: یاد می‌گیرم [[yād mi-giram]].');
@@ -547,29 +547,37 @@
     const FUSE = { 0: 'am', 2: 'as', 4: 'in', 5: 'an' };   // khaste: gesprochen khastam, khastas, khastin, khastan
     return S.map((e, i) => (last === 'ه' && FUSE[i]) ? P(nom.fa + e[0], nom.fin.replace(/e$/, '') + FUSE[i], nom.tts + e[2]) : P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
   }
-  function extras(v, tk, neg, nom) {
-    const res = [];
+  // Gesprochener Nominalteil: Wortende -ān → -un (mehrabun, dandun, Irun), tamām → tamum
+  function ugsNom(nom) {
+    if (!nom) return nom;
+    const fa = x => x.replace(/ان(?=[\s\u200c]|$)/g, 'ون').replace(/(^|[\s\u200c])تمام(?=[\s\u200c]|$)/g, '$1تموم');
+    const fin = x => x.replace(/ān(?=[\s-]|$)/g, 'un').replace(/(^|[\s-])tamām(?=[\s-]|$)/g, '$1tamum');
+    const r = P(fa(nom.fa), fin(nom.fin), fa(nom.tts));
+    return (r.fa === nom.fa && r.fin === nom.fin) ? nom : r;
+  }
+  function extras(v, tk, neg, nom0) {
+    const res = [], nom = nom0, nomA = ugsNom(nom0);
     if (v.k === 'istādan' && tk === 'impv' && !neg) {
       res.push({ reg: 'alltag', p: 1, label: 'du', ...P('وایسا', 'vāysā', 'وایسا') }, { reg: 'alltag', p: 4, label: 'ihr', ...P('وایسین', 'vāysin', 'وایسین') });
     }
     if (tk === 'prs') {
-      const c = colloquialPrs(v, neg, nom);
+      const c = colloquialPrs(v, neg, nomA);
       if (c) c.forEach((f, i) => { if (v.k === 'bāridan' && i !== 2) return; res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }); });   // bāridan: im Alltag nur 3. Sg.
     }
     if (tk === 'subj') {
-      const c = colSubj(v, neg, nom);
+      const c = colSubj(v, neg, nomA);
       if (c) c.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     if (tk === 'impv' && v.k !== 'istādan') {
-      const c = colImpv(v, neg, nom);
+      const c = colImpv(v, neg, nomA);
       if (c) c.forEach((f, i) => f && res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     if (tk === 'subjperf' || tk === 'plus' || tk === 'prog' || tk === 'pprog') {
-      const c = compAlltag(v, tk, neg, nom);
+      const c = compAlltag(v, tk, neg, nomA);
       if (c) c.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     if (tk === 'pst' || tk === 'imperf' || tk === 'perf') {
-      const a = pastAlltag(v, tk, neg, nom);
+      const a = pastAlltag(v, tk, neg, nomA);
       if (a) a.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     if (tk.slice(0, 3) === 'pa_' && available(v, tk, nom)) {
@@ -578,7 +586,7 @@
     }
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
       copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', p: i, label: 'kurz ' + UGS[i].slice(5), ...f }));
-      (/[اوهی]$/.test(nom.fa) ? copAlltag(nom) : copShort(nom, true)).forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
+      (/[اوهی]$/.test(nom.fa) ? copAlltag(nomA) : copShort(nomA, true)).forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     return v.k === 'bāridan' ? res.filter(x => x.p === 2) : res;   // bāridan: im Alltag nur 3. Sg.
   }
