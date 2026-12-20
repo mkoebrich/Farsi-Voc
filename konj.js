@@ -411,7 +411,8 @@
   function colImpv(v, neg, nom) {
     const b = forms(v, 'impv', neg, nom);
     if (!b || !b[1] || !b[4]) return null;
-    const un = f => P(f.fa.replace(/ان$/, 'ون'), f.fin.replace(/ān$/, 'un'), f.tts.replace(/ان$/, 'ون'));
+    const ua = x => x.replace(/وان$/, 'ون').replace(/ان$/, 'ون');
+    const un = f => P(ua(f.fa), f.fin.replace(/ān$/, 'un'), ua(f.tts));
     let sg = un(b[1]);
     if (v.k === 'neshastan') {   // beshin (nicht beneshin)
       const base = P(v.col.fa, v.col.fin, v.col.tts), st = neg ? pre('na', base) : pre('be', base, v.bo);
