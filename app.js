@@ -733,7 +733,7 @@ applyTheme(document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light')
 let verbBase = new Map();   // Infinitiv (Farsi) -> Grundverb aus data/verben.json
 let conjItems = [];         // alle konjugierbaren Wörter der App
 let conjFrom = 's-home';
-const conjSel = { idx: -1, tense: 'prs', neg: false };
+const conjSel = { idx: -1, tense: 'prs', neg: false, reg: 'schrift' };
 const PERSONS = [['ich', 'من', 'man'], ['du', 'تو', 'to'], ['er / sie / es', 'او', 'u'], ['wir', 'ما', 'mā'], ['ihr', 'شما', 'shomā'], ['sie', 'آنها', 'ānhā']];
 const normFa = s => (s || '').replace(/ي/g, 'ی').replace(/ك/g, 'ک').replace(/\s+/g, ' ').trim();
 
@@ -837,22 +837,46 @@ function renderConj() {
   how.textContent = tn ? 'Bildung: ' + tn.how + '\nVerwendung: ' + tn.use : '';
   if (lab) { const pl = document.createElement('span'); pl.className = 'pill'; pl.textContent = lab; how.appendChild(pl); }
   const rows = Konj.forms(b, conjSel.tense, conjSel.neg, c.nom);
-  if (rows) rows.forEach((f, i) => {
-    if (!f) return;
-    table.appendChild(conjRow(PERSONS[i][0], T(PERSONS[i][2]), f));
-  });
-  else {
-    const n = document.createElement('div');
-    n.className = 'conj-none';
-    n.textContent = 'Diese Zeitform gibt es für dieses Verb' + (conjSel.neg ? ' verneint' : '') + ' nicht.';
-    table.appendChild(n);
+  const ex = Konj.extras(b, conjSel.tense, conjSel.neg, c.nom);
+  const exA = ex.filter(x => x.reg === 'alltag'), exS = ex.filter(x => x.reg !== 'alltag');
+  // Schrift/Alltag nur anbieten, wenn es zu dieser Zeitform gesprochene Formen gibt
+  const hasA = exA.length > 0;
+  const reg = hasA && conjSel.reg === 'alltag' ? 'alltag' : 'schrift';
+  const regBox = $('conj-reg');
+  regBox.classList.toggle('hidden', !hasA);
+  if (hasA) {
+    regBox.querySelectorAll('button').forEach(x => x.classList.toggle('on', x.dataset.reg === reg));
+    const first = (rows && (rows.find(Boolean))) || exS[0];
+    $('reg-s-fa').textContent = first ? first.fa : ''; $('reg-s-fin').textContent = first ? T(first.fin) : '';
+    $('reg-a-fa').textContent = exA[0].fa; $('reg-a-fin').textContent = T(exA[0].fin);
   }
-  Konj.extras(b, conjSel.tense, conjSel.neg, c.nom).forEach(x => table.appendChild(conjRow(x.label, '', x)));
+  table.className = 'conj-table' + (hasA ? ' framed' + (reg === 'alltag' ? ' alltag' : '') : '');
+  if (hasA) {
+    const bar = document.createElement('div');
+    bar.className = 'conj-regbar';
+    bar.textContent = (reg === 'alltag' ? 'Alltagssprache' : 'Schriftsprache') + (tn ? ' · ' + tn.name : '');
+    table.appendChild(bar);
+  }
+  if (reg === 'alltag') {
+    exA.forEach(x => table.appendChild(conjRow(x.label, '', x)));
+  } else {
+    if (rows) rows.forEach((f, i) => {
+      if (!f) return;
+      table.appendChild(conjRow(PERSONS[i][0], T(PERSONS[i][2]), f));
+    });
+    else {
+      const n = document.createElement('div');
+      n.className = 'conj-none';
+      n.textContent = 'Diese Zeitform gibt es für dieses Verb' + (conjSel.neg ? ' verneint' : '') + ' nicht.';
+      table.appendChild(n);
+    }
+    exS.forEach(x => table.appendChild(conjRow(x.label, '', x)));
+  }
 
   // Hinweise zur Zeitform und zum Verb
   const hs = $('conj-hints');
   hs.textContent = '';
-  Konj.hints(b, conjSel.tense, conjSel.neg, c.nom).forEach(t => {
+  Konj.hints(b, conjSel.tense, conjSel.neg, c.nom, reg).forEach(t => {
     const d = document.createElement('div');
     d.className = 'chint';
     fillMarked(d, t);
@@ -919,6 +943,12 @@ function setupConj() {
   $('conj-q').oninput = () => { conjSel.idx = -1; conjOptions(); conjTenseOptions(); renderConj(); };
   $('conj-verb').onchange = e => { conjSel.idx = +e.target.value; conjTenseOptions(); renderConj(); };
   $('conj-tense').onchange = e => { conjSel.tense = e.target.value; renderConj(); };
+  $('conj-reg').onclick = e => {
+    const b = e.target.closest('button');
+    if (!b) return;
+    conjSel.reg = b.dataset.reg;
+    renderConj();
+  };
   $('conj-neg').onclick = e => {
     const b = e.target.closest('button');
     if (!b) return;
@@ -989,7 +1019,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v34';
+const BUILD = 'v35';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden

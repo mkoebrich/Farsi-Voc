@@ -276,7 +276,7 @@
   }
 
   // Liste von Hinweisen (Texte) für eine Zeitform
-  function hints(v, tk, neg, nom) {
+  function hints(v, tk, neg, nom, reg) {
     const h = [];
     const first = (t, n) => { const f = forms(v, t, n, nom); return f && f[0]; };
     if (tk.slice(0, 3) === 'pa_') {
@@ -308,10 +308,11 @@
     }
     if (v.k === 'raftan' && tk === 'subj' && !neg) h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
     if (v.k === 'raftan' && tk === 'impv' && !neg) h.push('Umgangssprachlich (ihr): [[berin]].');
-    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen (unten): Das Hilfsverb wird an den Nominalteil angehängt. „kurz“ ist die geschriebene Kurzform, „ugs.“ die gesprochene.');
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen: Das Hilfsverb wird an den Nominalteil angehängt. Die geschriebene Kurzform steht unter „Schriftsprache“ („kurz“), die gesprochene unter „Alltagssprache“.');
     if (v.k === 'nushidan' && tk === 'prs') h.push('Im Gespräch sagt man khordan: آب می‌خورم [[āb mi-khoram]].');
     if (v.k === 'āmukhtan' && tk === 'prs') h.push('Im Gespräch sagt man yād gereftan: یاد می‌گیرم [[yād mi-giram]].');
-    if (tk === 'prs') h.push('Gesprochen wird das Präsens meist verkürzt (Zeilen „ugs.“): Endungen -am -i -e -im -in -an, der Stamm wird oft kürzer.');
+    if (tk === 'prs' && reg === 'alltag') h.push('Gesprochen wird das Präsens meist verkürzt: Endungen -am, -i, -e, -im, -in, -an, der Stamm wird oft kürzer. In Texten unüblich.');
+    else if (tk === 'prs') h.push('Gesprochen wird das Präsens meist verkürzt. Diese Formen stehen unter „Alltagssprache“.');
     if (v.k === 'āvardan' && nom && nom.fin === 'dar' && !neg && (tk === 'subj' || tk === 'impv')) h.push('Umgangssprachlich: [[dar biyāram]] · [[dar biyār]].');
     if (nom && (tk === 'subj' || tk === 'impv')) {
       const n = nom.fin;
@@ -367,15 +368,15 @@
   function extras(v, tk, neg, nom) {
     const res = [];
     if (v.k === 'istādan' && tk === 'impv' && !neg) {
-      res.push({ label: 'ugs. du', ...P('وایسا', 'vāysā', 'وایسا') }, { label: 'ugs. ihr', ...P('وایسین', 'vāysin', 'وایسین') });
+      res.push({ reg: 'alltag', label: 'du', ...P('وایسا', 'vāysā', 'وایسا') }, { reg: 'alltag', label: 'ihr', ...P('وایسین', 'vāysin', 'وایسین') });
     }
     if (tk === 'prs') {
       const c = colloquialPrs(v, neg, nom);
-      if (c) c.forEach((f, i) => res.push({ label: UGS[i], ...f }));
+      if (c) c.forEach((f, i) => res.push({ reg: 'alltag', label: UGS[i].slice(5), ...f }));
     }
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
-      copShort(nom, false).forEach((f, i) => res.push({ label: 'kurz ' + UGS[i].slice(5), ...f }));
-      if (!/[اوهی]$/.test(nom.fa)) copShort(nom, true).forEach((f, i) => res.push({ label: UGS[i], ...f }));
+      copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', label: 'kurz ' + UGS[i].slice(5), ...f }));
+      if (!/[اوهی]$/.test(nom.fa)) copShort(nom, true).forEach((f, i) => res.push({ reg: 'alltag', label: UGS[i].slice(5), ...f }));
     }
     return res;
   }
