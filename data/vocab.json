@@ -46,7 +46,7 @@
    },
    {
     "fa": "من در این شهر زندگی می‌کنم.",
-    "fin": "man dar in shahr zendegi mikonam.",
+    "fin": "man dar in shahr zendegi mi-konam.",
     "de": "Ich lebe in dieser Stadt.",
     "quelle": "neu",
     "tts": "مَن دَر این شَهر زِندِگی می‌کُنَم."
@@ -188,7 +188,7 @@
    },
    {
     "fa": "یک لامپ جدید می‌خواهم.",
-    "fin": "yek lāmp-e jadid mikhāham.",
+    "fin": "yek lāmp-e jadid mi-khāham.",
     "de": "Ich möchte eine neue Glühbirne.",
     "quelle": "neu",
     "tts": "یِک لامپِ جَدید می‌خواهَم."
@@ -245,7 +245,7 @@
    },
    {
     "fa": "از اتوبان می‌رم.",
-    "fin": "az otobān miram.",
+    "fin": "az otobān mi-ram.",
     "de": "Ich fahre über die Autobahn.",
     "quelle": "neu",
     "tts": "اَز اُتوبان می‌رَم."
@@ -270,7 +270,7 @@
    },
    {
     "fa": "برادر بزرگ‌ترم در برلین زندگی می‌کند.",
-    "fin": "barādar-e bozorgtaram dar berlin zendegi mikonad.",
+    "fin": "barādar-e bozorgtaram dar berlin zendegi mi-konad.",
     "de": "Mein älterer Bruder lebt in Berlin.",
     "quelle": "neu",
     "tts": "بَرادَرِ بُزُرگ‌تَرَم دَر بِرلین زِندِگی می‌کُنَد."
@@ -373,7 +373,7 @@
    },
    {
     "fa": "کارت من کار نمی‌کند.",
-    "fin": "kārt-e man kār nemikonad.",
+    "fin": "kārt-e man kār nemi-konad.",
     "de": "Meine Karte funktioniert nicht.",
     "quelle": "neu",
     "tts": "کارتِ مَن کار نِمی‌کُنَد."
@@ -398,7 +398,7 @@
    },
    {
     "fa": "یک پاکت شیر می‌خرم.",
-    "fin": "yek pākat-e shir mikharam.",
+    "fin": "yek pākat-e shir mi-kharam.",
     "de": "Ich kaufe eine Packung Milch.",
     "quelle": "neu",
     "tts": "یِک پاکَتِ شیر می‌خَرَم."
@@ -423,14 +423,14 @@
    },
    {
     "fa": "من امروز به موزه می‌روم.",
-    "fin": "man emruz be muze miravam.",
+    "fin": "man emruz be muze mi-ravam.",
     "de": "Ich gehe heute ins Museum.",
     "quelle": "neu",
     "tts": "مَن اِمروز به موزه می‌رَوَم."
    },
    {
     "fa": "موزه ساعت چند باز می‌شود؟",
-    "fin": "muze sā'at-e chand bāz mishavad?",
+    "fin": "muze sā'at-e chand bāz mi-shavad?",
     "de": "Um wie viel Uhr öffnet das Museum?",
     "quelle": "neu",
     "tts": "موزه ساعَتِ چَند باز می‌شَوَد؟"
@@ -487,7 +487,7 @@
    },
    {
     "fa": "فردا دوباره می‌آیم.",
-    "fin": "fardā do-bāre miāyam.",
+    "fin": "fardā do-bāre mi-āyam.",
     "de": "Morgen komme ich wieder.",
     "quelle": "neu",
     "tts": "فَردا دوباره می‌آیَم."
@@ -544,7 +544,7 @@
   "bsp": [
    {
     "fa": "من فارسی یاد می‌گیرم.",
-    "fin": "man fārsi yād migiram.",
+    "fin": "man fārsi yād mi-giram.",
     "de": "Ich lerne Persisch.",
     "quelle": "CSV",
     "tts": "مَن فارسی یاد می‌گیرَم."
@@ -590,7 +590,7 @@
    },
    {
     "fa": "چی می‌خوری؟",
-    "fin": "chi mikhori?",
+    "fin": "chi mi-khori?",
     "de": "Was isst/trinkst du?",
     "quelle": "neu",
     "tts": "چی می‌خوری؟"
@@ -608,7 +608,7 @@
   "bsp": [
    {
     "fa": "او می‌خواهد معلم شود.",
-    "fin": "u mikhāhad mo'allem shavad.",
+    "fin": "u mi-khāhad mo'allem shavad.",
     "de": "Er/Sie will Lehrer/in werden.",
     "quelle": "CSV",
     "tts": "او می‌خواهَد مُعَلِم شَوَد."
@@ -654,7 +654,7 @@
    },
    {
     "fa": "می‌توانم یک سؤال بپرسم؟",
-    "fin": "mitavānam yek so'āl beporsam?",
+    "fin": "mi-tavānam yek so'āl beporsam?",
     "de": "Darf ich eine Frage stellen?",
     "quelle": "neu",
     "tts": "می‌تَوانَم یِک سُؤال بِپُرسَم؟"
@@ -693,7 +693,7 @@
    },
    {
     "fa": "دارم می‌خوانم.",
-    "fin": "dāram mikhānam.",
+    "fin": "dāram mi-khānam.",
     "de": "Ich lese gerade. (dāshtan als Hilfsverb für „gerade dabei“)",
     "quelle": "neu",
     "tts": "دارَم می‌خوانَم."
@@ -706,26 +706,26 @@
  {
   "id": 23,
   "fa": "نمی‌دونم!",
-  "fin": "nemidunam!",
+  "fin": "nemi-dunam!",
   "de": "Ich weiß es nicht!",
   "bsp": [
    {
     "fa": "متأسفم، نمی‌دونم.",
-    "fin": "mota'assefam, nemidunam.",
+    "fin": "mota'assefam, nemi-dunam.",
     "de": "Tut mir leid, ich weiß es nicht.",
     "quelle": "CSV",
     "tts": "مُتَأَسِفَم، نِمی‌دونَم."
    },
    {
     "fa": "اسمش را نمی‌دونم.",
-    "fin": "esmash rā nemidunam.",
+    "fin": "esmash rā nemi-dunam.",
     "de": "Ich weiß seinen/ihren Namen nicht.",
     "quelle": "neu",
     "tts": "اِسمَش را نِمی‌دونَم."
    },
    {
     "fa": "نمی‌دانم.",
-    "fin": "nemidānam.",
+    "fin": "nemi-dānam.",
     "de": "Ich weiß nicht. (Schriftsprache)",
     "quelle": "neu",
     "tts": "نِمی‌دانَم."
@@ -750,14 +750,14 @@
    },
    {
     "fa": "من به موسیقی گوش می‌دهم.",
-    "fin": "man be musiqi gush midaham.",
+    "fin": "man be musiqi gush mi-daham.",
     "de": "Ich höre Musik.",
     "quelle": "neu",
     "tts": "مَن به موسیقی گوش می‌دَهَم."
    },
    {
     "fa": "او به رادیو گوش می‌کند.",
-    "fin": "u be rādiyo gush mikonad.",
+    "fin": "u be rādiyo gush mi-konad.",
     "de": "Er/Sie hört Radio.",
     "quelle": "neu",
     "tts": "او به رادِیو گوش می‌کُنَد."
@@ -775,7 +775,7 @@
   "bsp": [
    {
     "fa": "ما داریم حرف می‌زنیم.",
-    "fin": "mā dārim harf mizanim.",
+    "fin": "mā dārim harf mi-zanim.",
     "de": "Wir reden gerade.",
     "quelle": "CSV",
     "tts": "ما داریم حَرف می‌زَنیم."
@@ -789,7 +789,7 @@
    },
    {
     "fa": "او فارسی حرف می‌زند.",
-    "fin": "u fārsi harf mizanad.",
+    "fin": "u fārsi harf mi-zanad.",
     "de": "Er/Sie spricht Persisch.",
     "quelle": "neu",
     "tts": "او فارسی حَرف می‌زَنَد."
@@ -807,21 +807,21 @@
   "bsp": [
    {
     "fa": "او روزنامه می‌خواند.",
-    "fin": "u ruznāme mikhānad.",
+    "fin": "u ruznāme mi-khānad.",
     "de": "Er liest die Zeitung.",
     "quelle": "CSV",
     "tts": "او روزنامه می‌خوانَد."
    },
    {
     "fa": "من هر شب کتاب می‌خوانم.",
-    "fin": "man har shab ketāb mikhānam.",
+    "fin": "man har shab ketāb mi-khānam.",
     "de": "Ich lese jeden Abend ein Buch.",
     "quelle": "neu",
     "tts": "مَن هَر شَب کِتاب می‌خوانَم."
    },
    {
     "fa": "او آواز می‌خواند.",
-    "fin": "u āvāz mikhānad.",
+    "fin": "u āvāz mi-khānad.",
     "de": "Er/Sie singt.",
     "quelle": "neu",
     "tts": "او آواز می‌خوانَد."
@@ -839,14 +839,14 @@
   "bsp": [
    {
     "fa": "من داستان می‌نویسم.",
-    "fin": "man dāstān minevisam.",
+    "fin": "man dāstān mi-nevisam.",
     "de": "Ich schreibe eine Geschichte.",
     "quelle": "CSV",
     "tts": "مَن داستان می‌نِویسَم."
    },
    {
     "fa": "او نامه می‌نویسد.",
-    "fin": "u nāme minevisad.",
+    "fin": "u nāme mi-nevisad.",
     "de": "Er/Sie schreibt einen Brief.",
     "quelle": "neu",
     "tts": "او نامه می‌نِویسَد."
@@ -871,7 +871,7 @@
   "bsp": [
    {
     "fa": "او گفت که می‌آید.",
-    "fin": "u goft ke miāyad.",
+    "fin": "u goft ke mi-āyad.",
     "de": "Er/Sie sagte, dass er/sie kommt.",
     "quelle": "CSV",
     "tts": "او گُفت که می‌آیَد."
@@ -1074,7 +1074,7 @@
   "bsp": [
    {
     "fa": "صبح بخیر! چای می‌خوری؟",
-    "fin": "sobh bekheir! chāy mikhori?",
+    "fin": "sobh bekheir! chāy mi-khori?",
     "de": "Guten Morgen! Trinkst du Tee?",
     "quelle": "neu",
     "tts": "صُبح بِخَیر! چای می‌خوری؟"
@@ -1106,7 +1106,7 @@
    },
    {
     "fa": "کلمه‌ها را تکرار می‌کنم.",
-    "fin": "kalame-hā rā tekrār mikonam.",
+    "fin": "kalame-hā rā tekrār mi-konam.",
     "de": "Ich wiederhole die Wörter.",
     "quelle": "neu",
     "tts": "کَلَمه‌ها را تِکرار می‌کُنَم."
@@ -1124,7 +1124,7 @@
   "bsp": [
    {
     "fa": "این واژه را می‌فهمی؟",
-    "fin": "in vāzhe rā mifahmi?",
+    "fin": "in vāzhe rā mi-fahmi?",
     "de": "Verstehst du dieses Wort?",
     "quelle": "CSV",
     "tts": "این واژه را می‌فَهمی؟"
@@ -1138,7 +1138,7 @@
    },
    {
     "fa": "هر روز ده واژه یاد می‌گیرم.",
-    "fin": "har ruz dah vāzhe yād migiram.",
+    "fin": "har ruz dah vāzhe yād mi-giram.",
     "de": "Ich lerne jeden Tag zehn Wörter.",
     "quelle": "neu",
     "tts": "هَر روز دَه واژه یاد می‌گیرَم."
@@ -1202,7 +1202,7 @@
    },
    {
     "fa": "شما را می‌شناسم.",
-    "fin": "shomā rā mishenāsam.",
+    "fin": "shomā rā mi-shenāsam.",
     "de": "Ich kenne Sie.",
     "quelle": "neu",
     "tts": "شُما را می‌شِناسَم."
@@ -1234,7 +1234,7 @@
    },
    {
     "fa": "می‌خوام خوشحال باشم.",
-    "fin": "mikhām khoshhāl bāsham.",
+    "fin": "mi-khām khoshhāl bāsham.",
     "de": "Ich will glücklich sein.",
     "quelle": "CSV",
     "tts": "می‌خوام خوشحال باشَم."
@@ -1284,7 +1284,7 @@
    },
    {
     "fa": "تو هم می‌آیی؟",
-    "fin": "to ham miāyi?",
+    "fin": "to ham mi-āyi?",
     "de": "Kommst du auch?",
     "quelle": "neu",
     "tts": "تو هَم می‌آیی؟"
@@ -1348,7 +1348,7 @@
    },
    {
     "fa": "من دوستم را معرفی می‌کنم.",
-    "fin": "man dustam rā mo'arrefi mikonam.",
+    "fin": "man dustam rā mo'arrefi mi-konam.",
     "de": "Ich stelle meinen Freund vor.",
     "quelle": "neu",
     "tts": "مَن دوستَم را مُعَرِفی می‌کُنَم."
@@ -1444,7 +1444,7 @@
    },
    {
     "fa": "من در تهران زندگی می‌کنم.",
-    "fin": "man dar tehrān zendegi mikonam.",
+    "fin": "man dar tehrān zendegi mi-konam.",
     "de": "Ich wohne in Teheran.",
     "quelle": "neu",
     "tts": "مَن دَر تِهران زِندِگی می‌کُنَم."
@@ -1469,21 +1469,21 @@
   "bsp": [
    {
     "fa": "من توی برلین زندگی می‌کنم.",
-    "fin": "man tuye berlin zendegi mikonam.",
+    "fin": "man tuye berlin zendegi mi-konam.",
     "de": "Ich wohne in Berlin.",
     "quelle": "CSV",
     "tts": "مَن تویِ بِرلین زِندِگی می‌کُنَم."
    },
    {
     "fa": "او با خانواده‌اش زندگی می‌کند.",
-    "fin": "u bā khānevāde-ash zendegi mikonad.",
+    "fin": "u bā khānevāde-ash zendegi mi-konad.",
     "de": "Er/Sie lebt mit seiner/ihrer Familie.",
     "quelle": "neu",
     "tts": "او با خانِواده‌اَش زِندِگی می‌کُنَد."
    },
    {
     "fa": "کجا زندگی می‌کنی؟",
-    "fin": "kojā zendegi mikoni?",
+    "fin": "kojā zendegi mi-koni?",
     "de": "Wo wohnst du?",
     "quelle": "neu",
     "tts": "کُجا زِندِگی می‌کُنی؟"
@@ -1508,7 +1508,7 @@
    },
    {
     "fa": "او آلمانی صحبت می‌کند.",
-    "fin": "u ālmāni sohbat mikonad.",
+    "fin": "u ālmāni sohbat mi-konad.",
     "de": "Er/Sie spricht Deutsch.",
     "quelle": "neu",
     "tts": "او آلمانی صُحبَت می‌کُنَد."
@@ -1533,7 +1533,7 @@
   "bsp": [
    {
     "fa": "من می‌خواستم بیام ولی نمی‌تونستم.",
-    "fin": "man mikhāstam biyām vali nemitunestam.",
+    "fin": "man mi-khāstam biyām vali nemi-tunestam.",
     "de": "Ich wollte kommen, aber ich konnte nicht.",
     "quelle": "CSV",
     "tts": "مَن می‌خواستَم بِیام وَلی نِمی‌تونِستَم."
@@ -1604,7 +1604,7 @@
    },
    {
     "fa": "چای و قهوه می‌خوری؟",
-    "fin": "chāy va ghahve mikhori?",
+    "fin": "chāy va ghahve mi-khori?",
     "de": "Trinkst du Tee und Kaffee?",
     "quelle": "neu",
     "tts": "چای وَ قَهوه می‌خوری؟"
@@ -1857,7 +1857,7 @@
   "bsp": [
    {
     "fa": "بله، من میام.",
-    "fin": "bale, man miyām.",
+    "fin": "bale, man mi-yām.",
     "de": "Ja, ich komme.",
     "quelle": "CSV",
     "tts": "بَله، مَن مِیام."
@@ -1889,7 +1889,7 @@
   "bsp": [
    {
     "fa": "نه، نمی‌رم.",
-    "fin": "na, nemiram.",
+    "fin": "na, nemi-ram.",
     "de": "Nein, ich gehe nicht.",
     "quelle": "CSV",
     "tts": "نه، نِمی‌رَم."
@@ -2092,7 +2092,7 @@
    },
    {
     "fa": "او اسپانیایی صحبت می‌کند.",
-    "fin": "u espāniyāyi sohbat mikonad.",
+    "fin": "u espāniyāyi sohbat mi-konad.",
     "de": "Er/Sie spricht Spanisch.",
     "quelle": "neu",
     "tts": "او اِسپانِیایی صُحبَت می‌کُنَد."
@@ -2149,7 +2149,7 @@
   "bsp": [
    {
     "fa": "من انگلیسی صحبت می‌کنم.",
-    "fin": "man engelisi sohbat mikonam.",
+    "fin": "man engelisi sohbat mi-konam.",
     "de": "Ich spreche Englisch.",
     "quelle": "CSV",
     "tts": "مَن اِنگِلیسی صُحبَت می‌کُنَم."
@@ -2188,7 +2188,7 @@
    },
    {
     "fa": "او فیلم روسی تماشا می‌کند.",
-    "fin": "u film-e rusi tamāshā mikonad.",
+    "fin": "u film-e rusi tamāshā mi-konad.",
     "de": "Er/Sie schaut einen russischen Film.",
     "quelle": "neu",
     "tts": "او فیلمِ روسی تَماشا می‌کُنَد."
@@ -2206,7 +2206,7 @@
   "bsp": [
    {
     "fa": "من ترکی یاد می‌گیرم.",
-    "fin": "man torki yād migiram.",
+    "fin": "man torki yād mi-giram.",
     "de": "Ich lerne Türkisch.",
     "quelle": "CSV",
     "tts": "مَن تُرکی یاد می‌گیرَم."
@@ -2245,7 +2245,7 @@
    },
    {
     "fa": "او عربی صحبت می‌کند.",
-    "fin": "u arabi sohbat mikonad.",
+    "fin": "u arabi sohbat mi-konad.",
     "de": "Er/Sie spricht Arabisch.",
     "quelle": "neu",
     "tts": "او عَرَبی صُحبَت می‌کُنَد."
@@ -2277,7 +2277,7 @@
    },
    {
     "fa": "کیفم را پیدا نمی‌کنم.",
-    "fin": "kifam rā peydā nemikonam.",
+    "fin": "kifam rā peydā nemi-konam.",
     "de": "Ich finde meine Tasche nicht.",
     "quelle": "neu",
     "tts": "کیفَم را پَیدا نِمی‌کُنَم."
@@ -2302,7 +2302,7 @@
    },
    {
     "fa": "او آلمانی با لهجه‌ی اتریشی صحبت می‌کند.",
-    "fin": "u ālmāni bā lahje-ye otrishi sohbat mikonad.",
+    "fin": "u ālmāni bā lahje-ye otrishi sohbat mi-konad.",
     "de": "Er/Sie spricht Deutsch mit österreichischem Akzent.",
     "quelle": "neu",
     "tts": "او آلمانی با لَهجه‌ی اُتریشی صُحبَت می‌کُنَد."
@@ -2352,7 +2352,7 @@
    },
    {
     "fa": "او ایتالیایی صحبت می‌کند.",
-    "fin": "u itāliyāyi sohbat mikonad.",
+    "fin": "u itāliyāyi sohbat mi-konad.",
     "de": "Er/Sie spricht Italienisch.",
     "quelle": "neu",
     "tts": "او ایتالِیایی صُحبَت می‌کُنَد."
@@ -2384,7 +2384,7 @@
    },
    {
     "fa": "او چینی صحبت می‌کند.",
-    "fin": "u chini sohbat mikonad.",
+    "fin": "u chini sohbat mi-konad.",
     "de": "Er/Sie spricht Chinesisch.",
     "quelle": "neu",
     "tts": "او چینی صُحبَت می‌کُنَد."
@@ -2416,7 +2416,7 @@
    },
    {
     "fa": "او ترک است و در برلین زندگی می‌کند.",
-    "fin": "u tork ast va dar berlin zendegi mikonad.",
+    "fin": "u tork ast va dar berlin zendegi mi-konad.",
     "de": "Er/Sie ist Türke/Türkin und lebt in Berlin.",
     "quelle": "neu",
     "tts": "او تُرک اَست وَ دَر بِرلین زِندِگی می‌کُنَد."
@@ -2498,7 +2498,7 @@
    },
    {
     "fa": "او عرب است و عربی صحبت می‌کند.",
-    "fin": "u arab ast va arabi sohbat mikonad.",
+    "fin": "u arab ast va arabi sohbat mi-konad.",
     "de": "Er/Sie ist Araber/in und spricht Arabisch.",
     "quelle": "neu",
     "tts": "او عَرَب اَست وَ عَرَبی صُحبَت می‌کُنَد."
@@ -2516,7 +2516,7 @@
   "bsp": [
    {
     "fa": "من توی آلمان زندگی می‌کنم.",
-    "fin": "man tuye ālmān zendegi mikonam.",
+    "fin": "man tuye ālmān zendegi mi-konam.",
     "de": "Ich lebe in Deutschland.",
     "quelle": "CSV",
     "tts": "مَن تویِ آلمان زِندِگی می‌کُنَم."
@@ -2605,7 +2605,7 @@
    },
    {
     "fa": "می‌خواهم به ایران سفر کنم.",
-    "fin": "mikhāham be irān safar konam.",
+    "fin": "mi-khāham be irān safar konam.",
     "de": "Ich möchte in den Iran reisen.",
     "quelle": "neu",
     "tts": "می‌خواهَم به ایران سَفَر کُنَم."
@@ -2648,7 +2648,7 @@
   "bsp": [
    {
     "fa": "او توی کانادا زندگی می‌کند.",
-    "fin": "u tuye kānādā zendegi mikonad.",
+    "fin": "u tuye kānādā zendegi mi-konad.",
     "de": "Er/Sie lebt in Kanada.",
     "quelle": "CSV",
     "tts": "او تویِ کانادا زِندِگی می‌کُنَد."
@@ -2730,7 +2730,7 @@
    },
    {
     "fa": "می‌خواهم به ایتالیا بروم.",
-    "fin": "mikhāham be itāliyā beravam.",
+    "fin": "mi-khāham be itāliyā beravam.",
     "de": "Ich möchte nach Italien fahren.",
     "quelle": "neu",
     "tts": "می‌خواهَم به ایتالِیا بِرَوَم."
@@ -2794,7 +2794,7 @@
    },
    {
     "fa": "من انگلیسی صحبت می‌کنم.",
-    "fin": "man engelisi sohbat mikonam.",
+    "fin": "man engelisi sohbat mi-konam.",
     "de": "Ich spreche Englisch.",
     "quelle": "neu",
     "tts": "مَن اِنگِلیسی صُحبَت می‌کُنَم."
@@ -2837,14 +2837,14 @@
   "bsp": [
    {
     "fa": "من جورابم را می‌پوشم.",
-    "fin": "man jurābam rā mipusham.",
+    "fin": "man jurābam rā mi-pusham.",
     "de": "Ich ziehe meine Socken an.",
     "quelle": "CSV",
     "tts": "مَن جورابَم را می‌پوشَم."
    },
    {
     "fa": "یک جفت جوراب می‌خرم.",
-    "fin": "yek joft jurāb mikharam.",
+    "fin": "yek joft jurāb mi-kharam.",
     "de": "Ich kaufe ein Paar Socken.",
     "quelle": "neu",
     "tts": "یِک جُفت جوراب می‌خَرَم."
@@ -2894,7 +2894,7 @@
   "bsp": [
    {
     "fa": "امروز باد شدیدی می‌وزد.",
-    "fin": "emruz bād-e shadidi mivazad.",
+    "fin": "emruz bād-e shadidi mi-vazad.",
     "de": "Heute weht ein starker Wind.",
     "quelle": "CSV",
     "tts": "اِمروز بادِ شَدیدی می‌وَزَد."
@@ -2926,7 +2926,7 @@
   "bsp": [
    {
     "fa": "یک انسان دانا خوب گوش می‌دهد.",
-    "fin": "yek ensān-e dānā khub gush midahad.",
+    "fin": "yek ensān-e dānā khub gush mi-dahad.",
     "de": "Ein weiser Mensch hört gut zu.",
     "quelle": "CSV",
     "tts": "یِک اِنسانِ دانا خوب گوش می‌دَهَد."
@@ -2951,7 +2951,7 @@
   "bsp": [
    {
     "fa": "تنها ثروت خوشبختی نمی‌آورد.",
-    "fin": "tanhā servat khoshbakhti nemiāvarad.",
+    "fin": "tanhā servat khoshbakhti nemi-āvarad.",
     "de": "Reichtum allein macht nicht glücklich.",
     "quelle": "CSV",
     "tts": "تَنها ثِروَت خوشبَختی نِمی‌آوَرَد."
@@ -2976,7 +2976,7 @@
   "bsp": [
    {
     "fa": "من یک کتاب می‌خونم.",
-    "fin": "man yek ketāb mikhunam.",
+    "fin": "man yek ketāb mi-khunam.",
     "de": "Ich lese ein Buch.",
     "quelle": "CSV",
     "tts": "مَن یِک کِتاب می‌خونَم."
@@ -3008,7 +3008,7 @@
   "bsp": [
    {
     "fa": "یک آهو توی دشت می‌دود.",
-    "fin": "yek āhu tuye dasht midavad.",
+    "fin": "yek āhu tuye dasht mi-davad.",
     "de": "Eine Gazelle rennt über die Ebene.",
     "quelle": "neu",
     "tts": "یِک آهو تویِ دَشت می‌دَوَد."
@@ -3047,7 +3047,7 @@
    },
    {
     "fa": "ابر سیاه می‌آید.",
-    "fin": "abr-e siyāh miāyad.",
+    "fin": "abr-e siyāh mi-āyad.",
     "de": "Eine dunkle Wolke zieht auf.",
     "quelle": "neu",
     "tts": "اَبرِ سِیاه می‌آیَد."
@@ -3079,7 +3079,7 @@
    },
    {
     "fa": "اتاق را تمیز می‌کنم.",
-    "fin": "otāgh rā tamiz mikonam.",
+    "fin": "otāgh rā tamiz mi-konam.",
     "de": "Ich putze das Zimmer.",
     "quelle": "neu",
     "tts": "اُتاق را تَمیز می‌کُنَم."
@@ -3097,7 +3097,7 @@
   "bsp": [
    {
     "fa": "می‌تونی جمله رو کامل کنی؟",
-    "fin": "mituni jomle ro kāmel koni?",
+    "fin": "mi-tuni jomle ro kāmel koni?",
     "de": "Kannst du den Satz vervollständigen?",
     "quelle": "CSV",
     "tts": "می‌تونی جُمله رو کامِل کُنی؟"
@@ -3154,7 +3154,7 @@
   "bsp": [
    {
     "fa": "پاپ توی واتیکان زندگی می‌کنه.",
-    "fin": "pāp tuye vātikān zendegi mikone.",
+    "fin": "pāp tuye vātikān zendegi mi-kone.",
     "de": "Der Papst lebt im Vatikan.",
     "quelle": "CSV",
     "tts": "پاپ تویِ واتیکان زِندِگی می‌کُنه."
@@ -3193,7 +3193,7 @@
    },
    {
     "fa": "تاب می‌خورم.",
-    "fin": "tāb mikhoram.",
+    "fin": "tāb mi-khoram.",
     "de": "Ich schaukle.",
     "quelle": "neu",
     "tts": "تاب می‌خورَم."
@@ -3211,7 +3211,7 @@
   "bsp": [
    {
     "fa": "من آب می‌خورم.",
-    "fin": "man āb mikhoram.",
+    "fin": "man āb mi-khoram.",
     "de": "Ich trinke Wasser.",
     "quelle": "CSV",
     "tts": "مَن آب می‌خورَم."
@@ -3243,7 +3243,7 @@
   "bsp": [
    {
     "fa": "پای من درد می‌کنه.",
-    "fin": "pā-ye man dard mikone.",
+    "fin": "pā-ye man dard mi-kone.",
     "de": "Mein Fuß tut weh.",
     "quelle": "CSV",
     "tts": "پای مَن دَرد می‌کُنه."
@@ -3257,7 +3257,7 @@
    },
    {
     "fa": "پیاده می‌روم.",
-    "fin": "piyāde miravam.",
+    "fin": "piyāde mi-ravam.",
     "de": "Ich gehe zu Fuß.",
     "quelle": "neu",
     "tts": "پِیاده می‌رَوَم."
@@ -3307,14 +3307,14 @@
    },
    {
     "fa": "او کجا زندگی می‌کند؟",
-    "fin": "u kojā zendegi mikonad?",
+    "fin": "u kojā zendegi mi-konad?",
     "de": "Wo wohnt er/sie?",
     "quelle": "neu",
     "tts": "او کُجا زِندِگی می‌کُنَد؟"
    },
    {
     "fa": "او را می‌شناسم.",
-    "fin": "u rā mishenāsam.",
+    "fin": "u rā mi-shenāsam.",
     "de": "Ich kenne ihn/sie.",
     "quelle": "neu",
     "tts": "او را می‌شِناسَم."
@@ -3339,7 +3339,7 @@
    },
    {
     "fa": "او کتاب‌ها را مرتب می‌کند.",
-    "fin": "u ketāb-hā rā morattab mikonad.",
+    "fin": "u ketāb-hā rā morattab mi-konad.",
     "de": "Er/Sie ordnet die Bücher.",
     "quelle": "neu",
     "tts": "او کِتاب‌ها را مُرَتَب می‌کُنَد."
@@ -3357,7 +3357,7 @@
   "bsp": [
    {
     "fa": "با تو میام.",
-    "fin": "bā to miyām.",
+    "fin": "bā to mi-yām.",
     "de": "Ich komme mit dir.",
     "quelle": "CSV",
     "tts": "با تو مِیام."
@@ -3389,7 +3389,7 @@
   "bsp": [
    {
     "fa": "من می‌رم هلند.",
-    "fin": "man miram holand.",
+    "fin": "man mi-ram holand.",
     "de": "Ich fahre nach Holland.",
     "quelle": "CSV",
     "tts": "مَن می‌رَم هُلَند."
@@ -3578,7 +3578,7 @@
   "bsp": [
    {
     "fa": "من یک سیب می‌خورم.",
-    "fin": "man yek sib mikhoram.",
+    "fin": "man yek sib mi-khoram.",
     "de": "Ich esse einen Apfel.",
     "quelle": "CSV",
     "tts": "مَن یِک سیب می‌خورَم."
@@ -3628,7 +3628,7 @@
   "bsp": [
    {
     "fa": "من چای با نبات می‌خورم.",
-    "fin": "man chāy bā nabāt mikhoram.",
+    "fin": "man chāy bā nabāt mi-khoram.",
     "de": "Ich trinke Tee mit Kandiszucker.",
     "quelle": "CSV",
     "tts": "مَن چای با نَبات می‌خورَم."
@@ -3685,21 +3685,21 @@
   "bsp": [
    {
     "fa": "دو تا برمی‌دارم.",
-    "fin": "do tā bar midāram.",
+    "fin": "do tā bar mi-dāram.",
     "de": "Ich nehme zwei Stück.",
     "quelle": "CSV",
     "tts": "دو تا بَرمی‌دارَم."
    },
    {
     "fa": "از صبح تا شب کار می‌کنم.",
-    "fin": "az sobh tā shab kār mikonam.",
+    "fin": "az sobh tā shab kār mi-konam.",
     "de": "Ich arbeite von morgens bis abends.",
     "quelle": "neu",
     "tts": "اَز صُبح تا شَب کار می‌کُنَم."
    },
    {
     "fa": "سه تا سیب می‌خوام.",
-    "fin": "se tā sib mikhām.",
+    "fin": "se tā sib mi-khām.",
     "de": "Ich möchte drei Äpfel.",
     "quelle": "neu",
     "tts": "سه تا سیب می‌خوام."
@@ -3724,7 +3724,7 @@
    },
    {
     "fa": "خانواده‌ام در ایران زندگی می‌کند.",
-    "fin": "khānevāde-am dar irān zendegi mikonad.",
+    "fin": "khānevāde-am dar irān zendegi mi-konad.",
     "de": "Meine Familie lebt im Iran.",
     "quelle": "neu",
     "tts": "خانِواده‌اَم دَر ایران زِندِگی می‌کُنَد."
@@ -3742,7 +3742,7 @@
   "bsp": [
    {
     "fa": "دایی من در پاریس زندگی می‌کند.",
-    "fin": "dāyi-ye man dar pāris zendegi mikonad.",
+    "fin": "dāyi-ye man dar pāris zendegi mi-konad.",
     "de": "Mein Onkel (mütterlicherseits) lebt in Paris.",
     "quelle": "CSV",
     "tts": "دایی مَن دَر پاریس زِندِگی می‌کُنَد."
@@ -3792,7 +3792,7 @@
   "bsp": [
    {
     "fa": "پدربزرگم هر روز چای می‌نوشد.",
-    "fin": "pedar-bozorgam har ruz chāy minushad.",
+    "fin": "pedar-bozorgam har ruz chāy mi-nushad.",
     "de": "Mein Opa trinkt jeden Tag Tee.",
     "quelle": "CSV",
     "tts": "پِدَربُزُرگَم هَر روز چای می‌نوشَد."
@@ -3817,7 +3817,7 @@
   "bsp": [
    {
     "fa": "پدرم به اداره می‌رود.",
-    "fin": "pedaram be edāre miravad.",
+    "fin": "pedaram be edāre mi-ravad.",
     "de": "Mein Vater geht ins Büro.",
     "quelle": "CSV",
     "tts": "پِدَرَم به اِداره می‌رَوَد."
@@ -3842,7 +3842,7 @@
   "bsp": [
    {
     "fa": "خواهرم با من به مدرسه می‌رود.",
-    "fin": "khāharam bā man be madrese miravad.",
+    "fin": "khāharam bā man be madrese mi-ravad.",
     "de": "Meine Schwester geht mit mir zur Schule.",
     "quelle": "CSV",
     "tts": "خواهَرَم با مَن به مَدرِسه می‌رَوَد."
@@ -3874,7 +3874,7 @@
    },
    {
     "fa": "عمه‌ام در شیراز زندگی می‌کند.",
-    "fin": "amme-am dar shirāz zendegi mikonad.",
+    "fin": "amme-am dar shirāz zendegi mi-konad.",
     "de": "Meine Tante (väterlicherseits) lebt in Shiraz.",
     "quelle": "neu",
     "tts": "عَمه‌اَم دَر شیراز زِندِگی می‌کُنَد."
@@ -3892,7 +3892,7 @@
   "bsp": [
    {
     "fa": "مادربزرگم غذای خوشمزه می‌پزد.",
-    "fin": "mādar-bozorgam ghazā-ye khoshmaze mipazad.",
+    "fin": "mādar-bozorgam ghazā-ye khoshmaze mi-pazad.",
     "de": "Meine Oma kocht leckeres Essen.",
     "quelle": "CSV",
     "tts": "مادَربُزُرگَم غَذای خوشمَزه می‌پَزَد."
@@ -3917,7 +3917,7 @@
   "bsp": [
    {
     "fa": "خاله‌ام روز جمعه به ما می‌آید.",
-    "fin": "khāle-am ruz-e jom'e be mā miāyad.",
+    "fin": "khāle-am ruz-e jom'e be mā mi-āyad.",
     "de": "Meine Tante (mütterlicherseits) kommt am Freitag zu uns.",
     "quelle": "CSV",
     "tts": "خاله‌اَم روزِ جُمعه به ما می‌آیَد."
@@ -3942,7 +3942,7 @@
   "bsp": [
    {
     "fa": "مادرم کتاب می‌خواند.",
-    "fin": "mādaram ketāb mikhānad.",
+    "fin": "mādaram ketāb mi-khānad.",
     "de": "Meine Mutter liest ein Buch.",
     "quelle": "CSV",
     "tts": "مادَرَم کِتاب می‌خوانَد."
@@ -3967,7 +3967,7 @@
   "bsp": [
    {
     "fa": "پسرعمویم بازی می‌کند.",
-    "fin": "pesar-amuyam bāzi mikonad.",
+    "fin": "pesar-amuyam bāzi mi-konad.",
     "de": "Mein Cousin spielt.",
     "quelle": "CSV",
     "tts": "پِسَرَعمویَم بازی می‌کُنَد."
@@ -4081,7 +4081,7 @@
    },
    {
     "fa": "همسرم در بانک کار می‌کند.",
-    "fin": "hamsaram dar bānk kār mikonad.",
+    "fin": "hamsaram dar bānk kār mi-konad.",
     "de": "Mein Mann/meine Frau arbeitet bei der Bank.",
     "quelle": "neu",
     "tts": "هَمسَرَم دَر بانک کار می‌کُنَد."
@@ -4224,7 +4224,7 @@
   "bsp": [
    {
     "fa": "پسرم فوتبال بازی می‌کند.",
-    "fin": "pesaram futbāl bāzi mikonad.",
+    "fin": "pesaram futbāl bāzi mi-konad.",
     "de": "Mein Sohn spielt Fußball.",
     "quelle": "CSV",
     "tts": "پِسَرَم فوتبال بازی می‌کُنَد."
@@ -4534,7 +4534,7 @@
   "bsp": [
    {
     "fa": "مگه تو نمی‌دونی؟",
-    "fin": "mage to nemiduni?",
+    "fin": "mage to nemi-duni?",
     "de": "Weißt du das etwa nicht?",
     "quelle": "CSV",
     "tts": "مَگه تو نِمی‌دونی؟"
@@ -4591,7 +4591,7 @@
    },
    {
     "fa": "آیا شما می‌فهمید؟",
-    "fin": "āyā shomā mifahmid?",
+    "fin": "āyā shomā mi-fahmid?",
     "de": "Verstehen Sie?",
     "quelle": "neu",
     "tts": "آیا شُما می‌فَهمید؟"
@@ -4805,7 +4805,7 @@
    },
    {
     "fa": "معلم روی تخته می‌نویسد.",
-    "fin": "mo'allem ruye takhte minevisad.",
+    "fin": "mo'allem ruye takhte mi-nevisad.",
     "de": "Der Lehrer schreibt an die Tafel.",
     "quelle": "neu",
     "tts": "مُعَلِم رویِ تَخته می‌نِویسَد."
@@ -4955,7 +4955,7 @@
    },
    {
     "fa": "بچه حباب درست می‌کند.",
-    "fin": "bache hobāb dorost mikonad.",
+    "fin": "bache hobāb dorost mi-konad.",
     "de": "Das Kind macht Seifenblasen.",
     "quelle": "neu",
     "tts": "بَچه حُباب دُرُست می‌کُنَد."
@@ -4980,14 +4980,14 @@
    },
    {
     "fa": "چرا نمی‌آیی؟",
-    "fin": "cherā nemiāyi?",
+    "fin": "cherā nemi-āyi?",
     "de": "Warum kommst du nicht?",
     "quelle": "neu",
     "tts": "چِرا نِمی‌آیی؟"
    },
    {
     "fa": "نمی‌آیی؟ — چرا!",
-    "fin": "nemiāyi? — cherā!",
+    "fin": "nemi-āyi? — cherā!",
     "de": "Kommst du nicht? – Doch!",
     "quelle": "neu",
     "tts": "نِمی‌آیی؟ — چِرا!"
@@ -5005,7 +5005,7 @@
   "bsp": [
    {
     "fa": "من و دوستم جدا زندگی می‌کنیم.",
-    "fin": "man o dustam jodā zendegi mikonim.",
+    "fin": "man o dustam jodā zendegi mi-konim.",
     "de": "Mein Freund und ich wohnen getrennt.",
     "quelle": "CSV",
     "tts": "مَن و دوستَم جُدا زِندِگی می‌کُنیم."
@@ -5119,7 +5119,7 @@
    },
    {
     "fa": "باران می‌آید، چتر لازم است.",
-    "fin": "bārān miāyad, chatr lāzem ast.",
+    "fin": "bārān mi-āyad, chatr lāzem ast.",
     "de": "Es regnet, man braucht einen Regenschirm.",
     "quelle": "neu",
     "tts": "باران می‌آیَد، چَتر لازِم اَست."
@@ -5219,7 +5219,7 @@
    },
    {
     "fa": "دست چپم درد می‌کند.",
-    "fin": "dast-e chapam dard mikonad.",
+    "fin": "dast-e chapam dard mi-konad.",
     "de": "Meine linke Hand tut weh.",
     "quelle": "neu",
     "tts": "دَستِ چَپَم دَرد می‌کُنَد."
@@ -5262,7 +5262,7 @@
   "bsp": [
    {
     "fa": "در مدرسه جبر یاد می‌گیریم.",
-    "fin": "dar madrese jabr yād migirim.",
+    "fin": "dar madrese jabr yād mi-girim.",
     "de": "In der Schule lernen wir Algebra.",
     "quelle": "CSV",
     "tts": "دَر مَدرِسه جَبر یاد می‌گیریم."
@@ -5433,7 +5433,7 @@
    },
    {
     "fa": "متأسفم، نمی‌توانم بیایم.",
-    "fin": "mota'assefam, nemitavānam biyāyam.",
+    "fin": "mota'assefam, nemi-tavānam biyāyam.",
     "de": "Tut mir leid, ich kann nicht kommen.",
     "quelle": "neu",
     "tts": "مُتَأَسِفَم، نِمی‌تَوانَم بِیایَم."
@@ -5478,19 +5478,19 @@
  {
   "id": 194,
   "fa": "معذرت می‌خوام!",
-  "fin": "ma'zerat mikhām!",
+  "fin": "ma'zerat mi-khām!",
   "de": "Ich entschuldige mich!",
   "bsp": [
    {
     "fa": "معذرت می‌خوام که دیر شد.",
-    "fin": "ma'zerat mikhām ke dir shod.",
+    "fin": "ma'zerat mi-khām ke dir shod.",
     "de": "Entschuldige, dass es spät wurde.",
     "quelle": "CSV",
     "tts": "مَعذِرَت می‌خوام که دیر شُد."
    },
    {
     "fa": "معذرت می‌خواهم.",
-    "fin": "ma'zerat mikhāham.",
+    "fin": "ma'zerat mi-khāham.",
     "de": "Ich bitte um Entschuldigung. (formell)",
     "quelle": "neu",
     "tts": "مَعذِرَت می‌خواهَم."
@@ -5697,7 +5697,7 @@
    },
    {
     "fa": "چشمم درد می‌کند.",
-    "fin": "chashmam dard mikonad.",
+    "fin": "chashmam dard mi-konad.",
     "de": "Mein Auge tut weh.",
     "quelle": "neu",
     "tts": "چَشمَم دَرد می‌کُنَد."
@@ -5711,7 +5711,7 @@
    },
    {
     "fa": "چشم! همین الان انجامش می‌دهم.",
-    "fin": "chashm! hamin alān anjāmash midaham.",
+    "fin": "chashm! hamin alān anjāmash mi-daham.",
     "de": "Gern! Ich mache das sofort.",
     "quelle": "CSV",
     "tts": "چَشم! هَمین اَلان اَنجامَش می‌دَهَم."
@@ -5750,7 +5750,7 @@
    },
    {
     "fa": "درس می‌خوانم.",
-    "fin": "dars mikhānam.",
+    "fin": "dars mi-khānam.",
     "de": "Ich lerne.",
     "quelle": "neu",
     "tts": "دَرس می‌خوانَم."
@@ -6057,7 +6057,7 @@
    },
    {
     "fa": "پایم درد می‌کند.",
-    "fin": "pāyam dard mikonad.",
+    "fin": "pāyam dard mi-konad.",
     "de": "Mein Fuß tut weh.",
     "quelle": "neu",
     "tts": "پایَم دَرد می‌کُنَد."
@@ -6257,7 +6257,7 @@
    },
    {
     "fa": "سوپرمارکت ساعت چند باز می‌شود؟",
-    "fin": "supermārket sā'at-e chand bāz mishavad?",
+    "fin": "supermārket sā'at-e chand bāz mi-shavad?",
     "de": "Um wie viel Uhr öffnet der Supermarkt?",
     "quelle": "neu",
     "tts": "سوپِرمارکِت ساعَتِ چَند باز می‌شَوَد؟"
@@ -6300,7 +6300,7 @@
   "bsp": [
    {
     "fa": "این آشپز در رستوران کار می‌کند.",
-    "fin": "in āshpaz dar restorān kār mikonad.",
+    "fin": "in āshpaz dar restorān kār mi-konad.",
     "de": "Dieser Koch arbeitet im Restaurant.",
     "quelle": "CSV",
     "tts": "این آشپَز دَر رِستوران کار می‌کُنَد."
@@ -6332,7 +6332,7 @@
    },
    {
     "fa": "امشب من آشپزی می‌کنم.",
-    "fin": "emshab man āshpazi mikonam.",
+    "fin": "emshab man āshpazi mi-konam.",
     "de": "Heute Abend koche ich.",
     "quelle": "neu",
     "tts": "اِمشَب مَن آشپَزی می‌کُنَم."
@@ -6350,7 +6350,7 @@
   "bsp": [
    {
     "fa": "راننده‌ی اتوبوس هر روز صبح زود کار می‌کند.",
-    "fin": "rānande-ye otobus har ruz sobh zud kār mikonad.",
+    "fin": "rānande-ye otobus har ruz sobh zud kār mi-konad.",
     "de": "Der Busfahrer arbeitet jeden Tag früh am Morgen.",
     "quelle": "CSV",
     "tts": "رانَنده‌ی اُتوبوس هَر روز صُبح زود کار می‌کُنَد."
@@ -6407,7 +6407,7 @@
    },
    {
     "fa": "مهندس پل را می‌سازد.",
-    "fin": "mohandes pol rā misāzad.",
+    "fin": "mohandes pol rā mi-sāzad.",
     "de": "Der Ingenieur baut die Brücke.",
     "quelle": "neu",
     "tts": "مُهَندِس پُل را می‌سازَد."
@@ -6450,7 +6450,7 @@
   "bsp": [
    {
     "fa": "پزشک به بیمار کمک می‌کند.",
-    "fin": "pezeshk be bimār komak mikonad.",
+    "fin": "pezeshk be bimār komak mi-konad.",
     "de": "Der Arzt hilft dem Patienten.",
     "quelle": "CSV",
     "tts": "پِزِشک به بیمار کُمَک می‌کُنَد."
@@ -6475,7 +6475,7 @@
   "bsp": [
    {
     "fa": "پست‌چی نامه‌ها را صبح می‌آورد.",
-    "fin": "postchi nāme-hā rā sobh miāvarad.",
+    "fin": "postchi nāme-hā rā sobh mi-āvarad.",
     "de": "Der Briefträger bringt morgens die Post.",
     "quelle": "CSV",
     "tts": "پُست‌چی نامه‌ها را صُبح می‌آوَرَد."
@@ -6500,7 +6500,7 @@
   "bsp": [
    {
     "fa": "آموزگار به بچه‌ها فارسی یاد می‌دهد.",
-    "fin": "āmuzgār be bache-hā fārsi yād midahad.",
+    "fin": "āmuzgār be bache-hā fārsi yād mi-dahad.",
     "de": "Der Lehrer bringt den Kindern Persisch bei.",
     "quelle": "CSV",
     "tts": "آموزگار به بَچه‌ها فارسی یاد می‌دَهَد."
@@ -6525,7 +6525,7 @@
   "bsp": [
    {
     "fa": "پرستار از بیمار مراقبت می‌کند.",
-    "fin": "parastār az bimār morāghebat mikonad.",
+    "fin": "parastār az bimār morāghebat mi-konad.",
     "de": "Die Krankenschwester kümmert sich um den Patienten.",
     "quelle": "CSV",
     "tts": "پَرَستار اَز بیمار مُراقِبَت می‌کُنَد."
@@ -6550,7 +6550,7 @@
   "bsp": [
    {
     "fa": "فروشنده توی مغازه کار می‌کند.",
-    "fin": "forushande tuye maghāze kār mikonad.",
+    "fin": "forushande tuye maghāze kār mi-konad.",
     "de": "Der Verkäufer arbeitet im Laden.",
     "quelle": "CSV",
     "tts": "فُروشَنده تویِ مَغازه کار می‌کُنَد."
@@ -6600,7 +6600,7 @@
   "bsp": [
    {
     "fa": "وکیل از موکل دفاع می‌کند.",
-    "fin": "vakil az movakkel defā' mikonad.",
+    "fin": "vakil az movakkel defā' mi-konad.",
     "de": "Der Anwalt verteidigt den Mandanten.",
     "quelle": "CSV",
     "tts": "وَکیل اَز مُوَکِل دِفاع می‌کُنَد."
@@ -6657,7 +6657,7 @@
    },
    {
     "fa": "روزنامه‌نگار مصاحبه می‌کند.",
-    "fin": "ruznāme-negār mosāhebe mikonad.",
+    "fin": "ruznāme-negār mosāhebe mi-konad.",
     "de": "Der Journalist führt ein Interview.",
     "quelle": "neu",
     "tts": "روزنامه‌نِگار مُصاحِبه می‌کُنَد."
@@ -6675,14 +6675,14 @@
   "bsp": [
    {
     "fa": "نانوا هر صبح نان تازه می‌پزد.",
-    "fin": "nānvā har sobh nān-e tāze mipazad.",
+    "fin": "nānvā har sobh nān-e tāze mi-pazad.",
     "de": "Der Bäcker backt jeden Morgen frisches Brot.",
     "quelle": "CSV",
     "tts": "نانوا هَر صُبح نانِ تازه می‌پَزَد."
    },
    {
     "fa": "به نانوایی می‌روم.",
-    "fin": "be nānvāyi miravam.",
+    "fin": "be nānvāyi mi-ravam.",
     "de": "Ich gehe zur Bäckerei.",
     "quelle": "neu",
     "tts": "به نانوایی می‌رَوَم."
@@ -6700,14 +6700,14 @@
   "bsp": [
    {
     "fa": "کشاورز در مزرعه کار می‌کند.",
-    "fin": "keshāvarz dar mazra'e kār mikonad.",
+    "fin": "keshāvarz dar mazra'e kār mi-konad.",
     "de": "Der Bauer arbeitet auf dem Feld.",
     "quelle": "CSV",
     "tts": "کِشاوَرز دَر مَزرَعه کار می‌کُنَد."
    },
    {
     "fa": "کشاورز گندم می‌کارد.",
-    "fin": "keshāvarz gandom mikārad.",
+    "fin": "keshāvarz gandom mi-kārad.",
     "de": "Der Bauer sät Weizen.",
     "quelle": "neu",
     "tts": "کِشاوَرز گَندُم می‌کارَد."
@@ -6725,7 +6725,7 @@
   "bsp": [
    {
     "fa": "مدیر جلسه را اداره می‌کند.",
-    "fin": "modir jalase rā edāre mikonad.",
+    "fin": "modir jalase rā edāre mi-konad.",
     "de": "Die Direktorin leitet die Sitzung.",
     "quelle": "CSV",
     "tts": "مُدیر جَلَسه را اِداره می‌کُنَد."
@@ -6750,7 +6750,7 @@
   "bsp": [
    {
     "fa": "آرایشگر در آرایشگاه کار می‌کند.",
-    "fin": "ārāyeshgar dar ārāyeshgāh kār mikonad.",
+    "fin": "ārāyeshgar dar ārāyeshgāh kār mi-konad.",
     "de": "Die Friseurin arbeitet im Salon.",
     "quelle": "CSV",
     "tts": "آرایِشگَر دَر آرایِشگاه کار می‌کُنَد."
@@ -6775,7 +6775,7 @@
   "bsp": [
    {
     "fa": "من روزنامه می‌خوانم.",
-    "fin": "man ruznāme mikhānam.",
+    "fin": "man ruznāme mi-khānam.",
     "de": "Ich lese die Zeitung.",
     "quelle": "CSV",
     "tts": "مَن روزنامه می‌خوانَم."
@@ -6800,21 +6800,21 @@
   "bsp": [
    {
     "fa": "او در بانک کار می‌کند.",
-    "fin": "u dar bānk kār mikonad.",
+    "fin": "u dar bānk kār mi-konad.",
     "de": "Er arbeitet in der Bank.",
     "quelle": "CSV",
     "tts": "او دَر بانک کار می‌کُنَد."
    },
    {
     "fa": "من هر روز کار می‌کنم.",
-    "fin": "man har ruz kār mikonam.",
+    "fin": "man har ruz kār mi-konam.",
     "de": "Ich arbeite jeden Tag.",
     "quelle": "neu",
     "tts": "مَن هَر روز کار می‌کُنَم."
    },
    {
     "fa": "این ماشین کار نمی‌کند.",
-    "fin": "in māshin kār nemikonad.",
+    "fin": "in māshin kār nemi-konad.",
     "de": "Diese Maschine funktioniert nicht.",
     "quelle": "neu",
     "tts": "این ماشین کار نِمی‌کُنَد."
@@ -6839,7 +6839,7 @@
    },
    {
     "fa": "چه کار می‌کنی؟",
-    "fin": "che kār mikoni?",
+    "fin": "che kār mi-koni?",
     "de": "Was machst du? / Was arbeitest du?",
     "quelle": "neu",
     "tts": "چه کار می‌کُنی؟"
@@ -6864,7 +6864,7 @@
   "bsp": [
    {
     "fa": "ما در یک شرکت بزرگ کار می‌کنیم.",
-    "fin": "mā dar yek sherkat-e bozorg kār mikonim.",
+    "fin": "mā dar yek sherkat-e bozorg kār mi-konim.",
     "de": "Wir arbeiten in einer großen Firma.",
     "quelle": "CSV",
     "tts": "ما دَر یِک شِرکَتِ بُزُرگ کار می‌کُنیم."
@@ -6889,7 +6889,7 @@
   "bsp": [
    {
     "fa": "کارمندان به دفتر می‌آیند.",
-    "fin": "kārmandān be daftar miāyand.",
+    "fin": "kārmandān be daftar mi-āyand.",
     "de": "Die Angestellten kommen ins Büro.",
     "quelle": "CSV",
     "tts": "کارمَندان به دَفتَر می‌آیَند."
@@ -6921,7 +6921,7 @@
    },
    {
     "fa": "به آرایشگاه می‌روم.",
-    "fin": "be ārāyeshgāh miravam.",
+    "fin": "be ārāyeshgāh mi-ravam.",
     "de": "Ich gehe zum Friseur.",
     "quelle": "neu",
     "tts": "به آرایِشگاه می‌رَوَم."
@@ -6939,21 +6939,21 @@
   "bsp": [
    {
     "fa": "من هر روز کتاب می‌خوانم.",
-    "fin": "man har ruz ketāb mikhānam.",
+    "fin": "man har ruz ketāb mi-khānam.",
     "de": "Ich lese jeden Tag ein Buch.",
     "quelle": "CSV",
     "tts": "مَن هَر روز کِتاب می‌خوانَم."
    },
    {
     "fa": "هر روز ورزش می‌کنم.",
-    "fin": "har ruz varzesh mikonam.",
+    "fin": "har ruz varzesh mi-konam.",
     "de": "Ich treibe jeden Tag Sport.",
     "quelle": "neu",
     "tts": "هَر روز وَرزِش می‌کُنَم."
    },
    {
     "fa": "او هر روز می‌آید.",
-    "fin": "u har ruz miāyad.",
+    "fin": "u har ruz mi-āyad.",
     "de": "Er/Sie kommt jeden Tag.",
     "quelle": "neu",
     "tts": "او هَر روز می‌آیَد."
@@ -6978,7 +6978,7 @@
    },
    {
     "fa": "نان تازه می‌خرم.",
-    "fin": "nān-e tāze mikharam.",
+    "fin": "nān-e tāze mi-kharam.",
     "de": "Ich kaufe frisches Brot.",
     "quelle": "neu",
     "tts": "نانِ تازه می‌خَرَم."
@@ -7003,7 +7003,7 @@
    },
    {
     "fa": "مادر نان می‌پزد.",
-    "fin": "mādar nān mipazad.",
+    "fin": "mādar nān mi-pazad.",
     "de": "Mutter backt Brot.",
     "quelle": "neu",
     "tts": "مادَر نان می‌پَزَد."
@@ -7028,14 +7028,14 @@
   "bsp": [
    {
     "fa": "دیگه نمی‌خوام.",
-    "fin": "dige nemikhām.",
+    "fin": "dige nemi-khām.",
     "de": "Ich will nicht mehr.",
     "quelle": "neu",
     "tts": "دیگه نِمی‌خوام."
    },
    {
     "fa": "دیگه اینجا زندگی نمی‌کنم.",
-    "fin": "dige injā zendegi nemikonam.",
+    "fin": "dige injā zendegi nemi-konam.",
     "de": "Ich wohne nicht mehr hier.",
     "quelle": "neu",
     "tts": "دیگه اینجا زِندِگی نِمی‌کُنَم."
@@ -7049,7 +7049,7 @@
    },
    {
     "fa": "من دیگر قهوه نمی‌خورم.",
-    "fin": "man digar ghahve nemikhoram.",
+    "fin": "man digar ghahve nemi-khoram.",
     "de": "Ich trinke keinen Kaffee mehr.",
     "quelle": "CSV",
     "tts": "مَن دیگَر قَهوه نِمی‌خورَم."
@@ -7074,7 +7074,7 @@
   "bsp": [
    {
     "fa": "پدربزرگم در مزرعه زندگی می‌کند.",
-    "fin": "pedar-bozorgam dar mazra'e zendegi mikonad.",
+    "fin": "pedar-bozorgam dar mazra'e zendegi mi-konad.",
     "de": "Mein Großvater lebt auf einem Bauernhof.",
     "quelle": "CSV",
     "tts": "پِدَربُزُرگَم دَر مَزرَعه زِندِگی می‌کُنَد."
@@ -7124,7 +7124,7 @@
   "bsp": [
    {
     "fa": "امروز در خانه می‌مانم.",
-    "fin": "emruz dar khāne mimānam.",
+    "fin": "emruz dar khāne mi-mānam.",
     "de": "Heute bleibe ich zu Hause.",
     "quelle": "CSV",
     "tts": "اِمروز دَر خانه می‌مانَم."
@@ -7156,7 +7156,7 @@
    },
    {
     "fa": "لباسم را عوض می‌کنم.",
-    "fin": "lebāsam rā avaz mikonam.",
+    "fin": "lebāsam rā avaz mi-konam.",
     "de": "Ich ziehe mich um.",
     "quelle": "neu",
     "tts": "لِباسَم را عَوَض می‌کُنَم."
@@ -7174,7 +7174,7 @@
   "bsp": [
    {
     "fa": "ما لباس‌ها را طراحی می‌کنیم.",
-    "fin": "mā lebās-hā rā tarrāhi mikonim.",
+    "fin": "mā lebās-hā rā tarrāhi mi-konim.",
     "de": "Wir designen die Kleidung.",
     "quelle": "CSV",
     "tts": "ما لِباس‌ها را طَراحی می‌کُنیم."
@@ -7206,7 +7206,7 @@
    },
    {
     "fa": "می‌خواهم خانه را بفروشم.",
-    "fin": "mikhāham khāne rā beforusham.",
+    "fin": "mi-khāham khāne rā beforusham.",
     "de": "Ich möchte das Haus verkaufen.",
     "quelle": "neu",
     "tts": "می‌خواهَم خانه را بِفُروشَم."
@@ -7256,7 +7256,7 @@
    },
    {
     "fa": "پارچه را می‌خرم.",
-    "fin": "pārche rā mikharam.",
+    "fin": "pārche rā mi-kharam.",
     "de": "Ich kaufe den Stoff.",
     "quelle": "neu",
     "tts": "پارچه را می‌خَرَم."
@@ -7331,14 +7331,14 @@
   "bsp": [
    {
     "fa": "نمی‌روم چون بیمارم.",
-    "fin": "nemiravam chon bimāram.",
+    "fin": "nemi-ravam chon bimāram.",
     "de": "Ich gehe nicht, weil ich krank bin.",
     "quelle": "CSV",
     "tts": "نِمی‌رَوَم چون بیمارَم."
    },
    {
     "fa": "چون باران می‌آید، خانه می‌مانم.",
-    "fin": "chon bārān miāyad, khāne mimānam.",
+    "fin": "chon bārān mi-āyad, khāne mi-mānam.",
     "de": "Weil es regnet, bleibe ich zu Hause.",
     "quelle": "neu",
     "tts": "چون باران می‌آیَد، خانه می‌مانَم."
@@ -7381,14 +7381,14 @@
   "bsp": [
    {
     "fa": "ما آخر هفته به سفر می‌رویم.",
-    "fin": "mā ākhar-e hafte be safar miravim.",
+    "fin": "mā ākhar-e hafte be safar mi-ravim.",
     "de": "Am Wochenende fahren wir weg.",
     "quelle": "CSV",
     "tts": "ما آخَرِ هَفته به سَفَر می‌رَویم."
    },
    {
     "fa": "آخر هفته چه می‌کنی؟",
-    "fin": "ākhar-e hafte che mikoni?",
+    "fin": "ākhar-e hafte che mi-koni?",
     "de": "Was machst du am Wochenende?",
     "quelle": "neu",
     "tts": "آخَرِ هَفته چه می‌کُنی؟"
@@ -7413,7 +7413,7 @@
    },
    {
     "fa": "هفته‌ی آینده می‌آیم.",
-    "fin": "hafte-ye āyande miāyam.",
+    "fin": "hafte-ye āyande mi-āyam.",
     "de": "Nächste Woche komme ich.",
     "quelle": "neu",
     "tts": "هَفته‌ی آیَنده می‌آیَم."
@@ -7438,7 +7438,7 @@
    },
    {
     "fa": "حسابدار در بانک کار می‌کند.",
-    "fin": "hesābdār dar bānk kār mikonad.",
+    "fin": "hesābdār dar bānk kār mi-konad.",
     "de": "Der Buchhalter arbeitet in der Bank.",
     "quelle": "neu",
     "tts": "حِسابدار دَر بانک کار می‌کُنَد."
@@ -7463,7 +7463,7 @@
    },
    {
     "fa": "با ماشین‌حساب جمع می‌کنم.",
-    "fin": "bā māshin-hesāb jam' mikonam.",
+    "fin": "bā māshin-hesāb jam' mi-konam.",
     "de": "Ich rechne mit dem Taschenrechner zusammen.",
     "quelle": "neu",
     "tts": "با ماشین‌حِساب جَمع می‌کُنَم."
@@ -7631,7 +7631,7 @@
   "bsp": [
    {
     "fa": "ما ظهر ناهار می‌خوریم.",
-    "fin": "mā zohr nāhār mikhorim.",
+    "fin": "mā zohr nāhār mi-khorim.",
     "de": "Mittags essen wir zu Mittag.",
     "quelle": "CSV",
     "tts": "ما ظُهر ناهار می‌خوریم."
@@ -7663,7 +7663,7 @@
    },
    {
     "fa": "من نیمه‌وقت کار می‌کنم.",
-    "fin": "man nime-vaght kār mikonam.",
+    "fin": "man nime-vaght kār mi-konam.",
     "de": "Ich arbeite halbtags.",
     "quelle": "neu",
     "tts": "مَن نیمه‌وَقت کار می‌کُنَم."
@@ -7738,7 +7738,7 @@
    },
    {
     "fa": "کم شیر می‌خورم.",
-    "fin": "kam shir mikhoram.",
+    "fin": "kam shir mi-khoram.",
     "de": "Ich trinke wenig Milch.",
     "quelle": "neu",
     "tts": "کَم شیر می‌خورَم."
@@ -7781,7 +7781,7 @@
   "bsp": [
    {
     "fa": "او تمام‌وقت کار می‌کند.",
-    "fin": "u tamām-vaght kār mikonad.",
+    "fin": "u tamām-vaght kār mi-konad.",
     "de": "Sie arbeitet Vollzeit.",
     "quelle": "CSV",
     "tts": "او تَمام‌وَقت کار می‌کُنَد."
@@ -7806,7 +7806,7 @@
   "bsp": [
    {
     "fa": "پلیس به ما کمک می‌کند.",
-    "fin": "polis be mā komak mikonad.",
+    "fin": "polis be mā komak mi-konad.",
     "de": "Der Polizist hilft uns.",
     "quelle": "CSV",
     "tts": "پُلیس به ما کُمَک می‌کُنَد."
@@ -7831,7 +7831,7 @@
   "bsp": [
    {
     "fa": "مترجم به سرعت ترجمه می‌کند.",
-    "fin": "motarjem be sor'at tarjome mikonad.",
+    "fin": "motarjem be sor'at tarjome mi-konad.",
     "de": "Der Übersetzer übersetzt schnell.",
     "quelle": "CSV",
     "tts": "مُتَرجِم به سُرعَت تَرجُمه می‌کُنَد."
@@ -7856,7 +7856,7 @@
   "bsp": [
    {
     "fa": "رئیس‌جمهور در تلویزیون صحبت می‌کند.",
-    "fin": "ra'is-jomhur dar televiziyon sohbat mikonad.",
+    "fin": "ra'is-jomhur dar televiziyon sohbat mi-konad.",
     "de": "Der Präsident spricht im Fernsehen.",
     "quelle": "CSV",
     "tts": "رَئیس‌جُمهور دَر تِلِویزِیون صُحبَت می‌کُنَد."
@@ -7881,14 +7881,14 @@
   "bsp": [
    {
     "fa": "نظافت‌چی اداره را تمیز می‌کند.",
-    "fin": "nezāfat-chi edāre rā tamiz mikonad.",
+    "fin": "nezāfat-chi edāre rā tamiz mi-konad.",
     "de": "Die Putzfrau reinigt das Büro.",
     "quelle": "CSV",
     "tts": "نِظافَت‌چی اِداره را تَمیز می‌کُنَد."
    },
    {
     "fa": "نظافت‌چی هر روز می‌آید.",
-    "fin": "nezāfat-chi har ruz miāyad.",
+    "fin": "nezāfat-chi har ruz mi-āyad.",
     "de": "Die Reinigungskraft kommt jeden Tag.",
     "quelle": "neu",
     "tts": "نِظافَت‌چی هَر روز می‌آیَد."
@@ -7906,7 +7906,7 @@
   "bsp": [
    {
     "fa": "مکانیک ماشین را تعمیر می‌کند.",
-    "fin": "mekānik māshin rā ta'mir mikonad.",
+    "fin": "mekānik māshin rā ta'mir mi-konad.",
     "de": "Der Mechaniker repariert das Auto.",
     "quelle": "CSV",
     "tts": "مِکانیک ماشین را تَعمیر می‌کُنَد."
@@ -7931,7 +7931,7 @@
   "bsp": [
    {
     "fa": "قاضی یک حکم صادر می‌کند.",
-    "fin": "ghāzi yek hokm sāder mikonad.",
+    "fin": "ghāzi yek hokm sāder mi-konad.",
     "de": "Der Richter spricht ein Urteil.",
     "quelle": "CSV",
     "tts": "قاضی یِک حُکم صادِر می‌کُنَد."
@@ -7956,7 +7956,7 @@
   "bsp": [
    {
     "fa": "خلبان هواپیما را هدایت می‌کند.",
-    "fin": "khalabān havāpeymā rā hedāyat mikonad.",
+    "fin": "khalabān havāpeymā rā hedāyat mi-konad.",
     "de": "Der Pilot steuert das Flugzeug.",
     "quelle": "CSV",
     "tts": "خَلَبان هَواپَیما را هِدایَت می‌کُنَد."
@@ -7981,14 +7981,14 @@
   "bsp": [
    {
     "fa": "در اوقات فراغتم کتاب می‌خوانم.",
-    "fin": "dar oghāt-e farāghatam ketāb mikhānam.",
+    "fin": "dar oghāt-e farāghatam ketāb mi-khānam.",
     "de": "In meiner Freizeit lese ich.",
     "quelle": "CSV",
     "tts": "دَر اوقاتِ فَراغَتَم کِتاب می‌خوانَم."
    },
    {
     "fa": "اوقات فراغتت را چطور می‌گذرانی؟",
-    "fin": "oghāt-e farāghatat rā chetor migozarāni?",
+    "fin": "oghāt-e farāghatat rā chetor mi-gozarāni?",
     "de": "Wie verbringst du deine Freizeit?",
     "quelle": "neu",
     "tts": "اوقاتِ فَراغَتَت را چِطور می‌گُذَرانی؟"
@@ -8013,7 +8013,7 @@
    },
    {
     "fa": "من دارم می‌رم.",
-    "fin": "man dāram miram.",
+    "fin": "man dāram mi-ram.",
     "de": "Ich gehe gerade.",
     "quelle": "neu",
     "tts": "مَن دارَم می‌رَم."
@@ -8038,7 +8038,7 @@
   "bsp": [
    {
     "fa": "ما به سینما می‌رویم.",
-    "fin": "mā be sinamā miravim.",
+    "fin": "mā be sinamā mi-ravim.",
     "de": "Wir gehen ins Kino.",
     "quelle": "CSV",
     "tts": "ما به سینَما می‌رَویم."
@@ -8063,7 +8063,7 @@
   "bsp": [
    {
     "fa": "هر شب تلویزیون تماشا می‌کنم.",
-    "fin": "har shab televiziyon tamāshā mikonam.",
+    "fin": "har shab televiziyon tamāshā mi-konam.",
     "de": "Ich sehe abends fern.",
     "quelle": "CSV",
     "tts": "هَر شَب تِلِویزِیون تَماشا می‌کُنَم."
@@ -8088,7 +8088,7 @@
   "bsp": [
    {
     "fa": "می‌خواهم این فیلم را ببینم.",
-    "fin": "mikhāham in film rā bebinam.",
+    "fin": "mi-khāham in film rā bebinam.",
     "de": "Ich möchte diesen Film sehen.",
     "quelle": "CSV",
     "tts": "می‌خواهَم این فیلم را بِبینَم."
@@ -8120,7 +8120,7 @@
    },
    {
     "fa": "برادرم عکاسی می‌کند.",
-    "fin": "barādaram akkāsi mikonad.",
+    "fin": "barādaram akkāsi mi-konad.",
     "de": "Mein Bruder fotografiert.",
     "quelle": "neu",
     "tts": "بَرادَرَم عَکاسی می‌کُنَد."
@@ -8138,7 +8138,7 @@
   "bsp": [
    {
     "fa": "من موسیقی گوش می‌دهم.",
-    "fin": "man musiqi gush midaham.",
+    "fin": "man musiqi gush mi-daham.",
     "de": "Ich höre Musik.",
     "quelle": "CSV",
     "tts": "مَن موسیقی گوش می‌دَهَم."
@@ -8163,7 +8163,7 @@
   "bsp": [
    {
     "fa": "ما هر روز ورزش می‌کنیم.",
-    "fin": "mā har ruz varzesh mikonim.",
+    "fin": "mā har ruz varzesh mi-konim.",
     "de": "Wir treiben jeden Tag Sport.",
     "quelle": "CSV",
     "tts": "ما هَر روز وَرزِش می‌کُنیم."
@@ -8188,14 +8188,14 @@
   "bsp": [
    {
     "fa": "ما توی پارک پیاده‌روی می‌کنیم.",
-    "fin": "mā tuye pārk piyāde-ravi mikonim.",
+    "fin": "mā tuye pārk piyāde-ravi mi-konim.",
     "de": "Wir machen einen Spaziergang im Park.",
     "quelle": "CSV",
     "tts": "ما تویِ پارک پِیاده‌رَوی می‌کُنیم."
    },
    {
     "fa": "هر شب پیاده‌روی می‌کنم.",
-    "fin": "har shab piyāde-ravi mikonam.",
+    "fin": "har shab piyāde-ravi mi-konam.",
     "de": "Ich gehe jeden Abend spazieren.",
     "quelle": "neu",
     "tts": "هَر شَب پِیاده‌رَوی می‌کُنَم."
@@ -8213,14 +8213,14 @@
   "bsp": [
    {
     "fa": "تو می‌خوای چی کار کنی؟",
-    "fin": "to mikhāy chi kār koni?",
+    "fin": "to mi-khāy chi kār koni?",
     "de": "Was willst du machen?",
     "quelle": "CSV",
     "tts": "تو می‌خوای چی کار کُنی؟"
    },
    {
     "fa": "این کار را می‌کنم.",
-    "fin": "in kār rā mikonam.",
+    "fin": "in kār rā mi-konam.",
     "de": "Ich mache das.",
     "quelle": "neu",
     "tts": "این کار را می‌کُنَم."
@@ -8245,7 +8245,7 @@
    },
    {
     "fa": "او گیتار می‌زند.",
-    "fin": "u gitār mizanad.",
+    "fin": "u gitār mi-zanad.",
     "de": "Er/Sie spielt Gitarre.",
     "quelle": "neu",
     "tts": "او گیتار می‌زَنَد."
@@ -8270,7 +8270,7 @@
    },
    {
     "fa": "من به ایران می‌روم.",
-    "fin": "man be irān miravam.",
+    "fin": "man be irān mi-ravam.",
     "de": "Ich fahre in den Iran.",
     "quelle": "neu",
     "tts": "مَن به ایران می‌رَوَم."
@@ -8352,7 +8352,7 @@
    },
    {
     "fa": "بچه‌ها توی پارک بازی می‌کنند.",
-    "fin": "bache-hā tuye pārk bāzi mikonand.",
+    "fin": "bache-hā tuye pārk bāzi mi-konand.",
     "de": "Die Kinder spielen im Park.",
     "quelle": "neu",
     "tts": "بَچه‌ها تویِ پارک بازی می‌کُنَند."
@@ -8384,7 +8384,7 @@
    },
    {
     "fa": "چه وقت می‌آیی؟",
-    "fin": "che vaght miāyi?",
+    "fin": "che vaght mi-āyi?",
     "de": "Wann kommst du?",
     "quelle": "neu",
     "tts": "چه وَقت می‌آیی؟"
@@ -8409,14 +8409,14 @@
   "bsp": [
    {
     "fa": "کی می‌خوای بیای؟",
-    "fin": "key mikhāy biyāi?",
+    "fin": "key mi-khāy biyāi?",
     "de": "Wann willst du kommen?",
     "quelle": "CSV",
     "tts": "کَی می‌خوای بِیای؟"
    },
    {
     "fa": "او فردا می‌آید.",
-    "fin": "u fardā miāyad.",
+    "fin": "u fardā mi-āyad.",
     "de": "Er/Sie kommt morgen.",
     "quelle": "neu",
     "tts": "او فَردا می‌آیَد."
@@ -8466,14 +8466,14 @@
   "bsp": [
    {
     "fa": "باشه! من هم میام.",
-    "fin": "bāshe! man ham miyām.",
+    "fin": "bāshe! man ham mi-yām.",
     "de": "OK! Ich komme auch.",
     "quelle": "CSV",
     "tts": "باشه! مَن هَم مِیام."
    },
    {
     "fa": "باشه، فردا می‌بینمت.",
-    "fin": "bāshe, fardā mibinamet.",
+    "fin": "bāshe, fardā mi-binamet.",
     "de": "OK, ich sehe dich morgen.",
     "quelle": "neu",
     "tts": "باشه، فَردا می‌بینَمِت."
@@ -8573,7 +8573,7 @@
   "bsp": [
    {
     "fa": "او به ژاپن سفر می‌کند.",
-    "fin": "u be zhāpon safar mikonad.",
+    "fin": "u be zhāpon safar mi-konad.",
     "de": "Er/Sie reist nach Japan.",
     "quelle": "CSV",
     "tts": "او به ژاپُن سَفَر می‌کُنَد."
@@ -8648,7 +8648,7 @@
   "bsp": [
    {
     "fa": "ما از بازار خرید می‌کنیم.",
-    "fin": "mā az bāzār kharid mikonim.",
+    "fin": "mā az bāzār kharid mi-konim.",
     "de": "Wir kaufen im Bazar ein.",
     "quelle": "CSV",
     "tts": "ما اَز بازار خَرید می‌کُنیم."
@@ -8848,7 +8848,7 @@
   "bsp": [
    {
     "fa": "امروز برای شنا به استخر می‌رویم.",
-    "fin": "emruz barāye shenā be estakhr miravim.",
+    "fin": "emruz barāye shenā be estakhr mi-ravim.",
     "de": "Heute gehen wir zum Schwimmen ins Schwimmbad.",
     "quelle": "CSV",
     "tts": "اِمروز بَرایِ شِنا به اِستَخر می‌رَویم."
@@ -8873,14 +8873,14 @@
   "bsp": [
    {
     "fa": "شب‌ها شطرنج بازی می‌کنیم.",
-    "fin": "shab-hā shatranj bāzi mikonim.",
+    "fin": "shab-hā shatranj bāzi mi-konim.",
     "de": "Abends spielen wir Schach.",
     "quelle": "CSV",
     "tts": "شَب‌ها شَطرَنج بازی می‌کُنیم."
    },
    {
     "fa": "پدرم شطرنج خوب بازی می‌کند.",
-    "fin": "pedaram shatranj khub bāzi mikonad.",
+    "fin": "pedaram shatranj khub bāzi mi-konad.",
     "de": "Mein Vater spielt gut Schach.",
     "quelle": "neu",
     "tts": "پِدَرَم شَطرَنج خوب بازی می‌کُنَد."
@@ -8898,7 +8898,7 @@
   "bsp": [
    {
     "fa": "او ویولن خیلی خوب می‌زند.",
-    "fin": "u violon kheili khub mizanad.",
+    "fin": "u violon kheili khub mi-zanad.",
     "de": "Er/Sie spielt sehr gut Geige.",
     "quelle": "CSV",
     "tts": "او ویولُن خَیلی خوب می‌زَنَد."
@@ -8930,7 +8930,7 @@
    },
    {
     "fa": "هر ماه مجله می‌خرم.",
-    "fin": "har māh majalle mikharam.",
+    "fin": "har māh majalle mi-kharam.",
     "de": "Jeden Monat kaufe ich eine Zeitschrift.",
     "quelle": "neu",
     "tts": "هَر ماه مَجَله می‌خَرَم."
@@ -8948,14 +8948,14 @@
   "bsp": [
    {
     "fa": "مدرسه ساعت هفت شروع می‌شود.",
-    "fin": "madrese sā'at-e haft shoru' mishavad.",
+    "fin": "madrese sā'at-e haft shoru' mi-shavad.",
     "de": "Die Schule beginnt um sieben.",
     "quelle": "CSV",
     "tts": "مَدرِسه ساعَتِ هَفت شُروع می‌شَوَد."
    },
    {
     "fa": "بچه‌ها به مدرسه می‌روند.",
-    "fin": "bache-hā be madrese miravand.",
+    "fin": "bache-hā be madrese mi-ravand.",
     "de": "Die Kinder gehen zur Schule.",
     "quelle": "neu",
     "tts": "بَچه‌ها به مَدرِسه می‌رَوَند."
@@ -9062,7 +9062,7 @@
    },
    {
     "fa": "او اسب سوار می‌شود.",
-    "fin": "u asb savār mishavad.",
+    "fin": "u asb savār mi-shavad.",
     "de": "Er/Sie reitet.",
     "quelle": "neu",
     "tts": "او اَسب سَوار می‌شَوَد."
@@ -9087,14 +9087,14 @@
    },
    {
     "fa": "دست راستم درد می‌کند.",
-    "fin": "dast-e rāstam dard mikonad.",
+    "fin": "dast-e rāstam dard mi-konad.",
     "de": "Meine rechte Hand tut weh.",
     "quelle": "neu",
     "tts": "دَستِ راستَم دَرد می‌کُنَد."
    },
    {
     "fa": "راست می‌گویی.",
-    "fin": "rāst miguyi.",
+    "fin": "rāst mi-guyi.",
     "de": "Du sagst die Wahrheit.",
     "quelle": "neu",
     "tts": "راست می‌گویی."
@@ -9112,14 +9112,14 @@
   "bsp": [
    {
     "fa": "او ساز می‌زند.",
-    "fin": "u sāz mizanad.",
+    "fin": "u sāz mi-zanad.",
     "de": "Er/Sie spielt ein Instrument.",
     "quelle": "CSV",
     "tts": "او ساز می‌زَنَد."
    },
    {
     "fa": "تو چه سازی می‌زنی؟",
-    "fin": "to che sāzi mizani?",
+    "fin": "to che sāzi mi-zani?",
     "de": "Welches Instrument spielst du?",
     "quelle": "neu",
     "tts": "تو چه سازی می‌زَنی؟"
@@ -9194,7 +9194,7 @@
    },
    {
     "fa": "سس گوجه می‌خوام.",
-    "fin": "sos-e gojje mikhām.",
+    "fin": "sos-e gojje mi-khām.",
     "de": "Ich möchte Tomatensoße.",
     "quelle": "neu",
     "tts": "سُسِ گوجه می‌خوام."
@@ -9351,7 +9351,7 @@
    },
    {
     "fa": "یک لیوان شربت می‌خوام.",
-    "fin": "yek livān sharbat mikhām.",
+    "fin": "yek livān sharbat mi-khām.",
     "de": "Ich möchte ein Glas Saft.",
     "quelle": "neu",
     "tts": "یِک لیوان شَربَت می‌خوام."
@@ -9451,14 +9451,14 @@
    },
    {
     "fa": "یادم نمیاد.",
-    "fin": "yādam nemiyād.",
+    "fin": "yādam nemi-yād.",
     "de": "Ich erinnere mich nicht.",
     "quelle": "neu",
     "tts": "یادَم نِمِیاد."
    },
    {
     "fa": "فارسی یاد می‌گیرم.",
-    "fin": "fārsi yād migiram.",
+    "fin": "fārsi yād mi-giram.",
     "de": "Ich lerne Persisch.",
     "quelle": "neu",
     "tts": "فارسی یاد می‌گیرَم."
@@ -9501,7 +9501,7 @@
   "bsp": [
    {
     "fa": "شراب نمی‌خورم.",
-    "fin": "sharāb nemikhoram.",
+    "fin": "sharāb nemi-khoram.",
     "de": "Ich trinke keinen Wein.",
     "quelle": "CSV",
     "tts": "شَراب نِمی‌خورَم."
@@ -9583,7 +9583,7 @@
    },
    {
     "fa": "آب یخ می‌خوام.",
-    "fin": "āb-e yakh mikhām.",
+    "fin": "āb-e yakh mi-khām.",
     "de": "Ich möchte eiskaltes Wasser.",
     "quelle": "neu",
     "tts": "آبِ یَخ می‌خوام."
@@ -9601,7 +9601,7 @@
   "bsp": [
    {
     "fa": "شستم درد می‌کنه.",
-    "fin": "shastam dard mikone.",
+    "fin": "shastam dard mi-kone.",
     "de": "Mein Daumen tut weh.",
     "quelle": "CSV",
     "tts": "شَستَم دَرد می‌کُنه."
@@ -9658,7 +9658,7 @@
    },
    {
     "fa": "از مار می‌ترسم.",
-    "fin": "az mār mitarsam.",
+    "fin": "az mār mi-tarsam.",
     "de": "Ich habe Angst vor Schlangen.",
     "quelle": "neu",
     "tts": "اَز مار می‌تَرسَم."
@@ -9726,7 +9726,7 @@
   "bsp": [
    {
     "fa": "من در اتاق کار کتاب می‌خوانم.",
-    "fin": "man dar otāgh-e kār ketāb mikhānam.",
+    "fin": "man dar otāgh-e kār ketāb mi-khānam.",
     "de": "Ich lese im Arbeitszimmer ein Buch.",
     "quelle": "CSV",
     "tts": "مَن دَر اُتاقِ کار کِتاب می‌خوانَم."
@@ -9801,7 +9801,7 @@
   "bsp": [
    {
     "fa": "مادرم در آشپزخانه غذا می‌پزد.",
-    "fin": "mādaram dar āshpazkhāne ghazā mipazad.",
+    "fin": "mādaram dar āshpazkhāne ghazā mi-pazad.",
     "de": "Meine Mutter kocht in der Küche.",
     "quelle": "CSV",
     "tts": "مادَرَم دَر آشپَزخانه غَذا می‌پَزَد."
@@ -10001,7 +10001,7 @@
   "bsp": [
    {
     "fa": "یک فنجان چای می‌خورم.",
-    "fin": "yek fenjān chāy mikhoram.",
+    "fin": "yek fenjān chāy mi-khoram.",
     "de": "Ich trinke eine Tasse Tee.",
     "quelle": "CSV",
     "tts": "یِک فِنجان چای می‌خورَم."
@@ -10201,7 +10201,7 @@
   "bsp": [
    {
     "fa": "من طبقه‌ی بالا زندگی می‌کنم.",
-    "fin": "man tabaghe-ye bālā zendegi mikonam.",
+    "fin": "man tabaghe-ye bālā zendegi mi-konam.",
     "de": "Ich wohne im oberen Stockwerk.",
     "quelle": "CSV",
     "tts": "مَن طَبَقه‌ی بالا زِندِگی می‌کُنَم."
@@ -10408,7 +10408,7 @@
    },
    {
     "fa": "هیچی نمی‌دونم.",
-    "fin": "hichi nemidunam.",
+    "fin": "hichi nemi-dunam.",
     "de": "Ich weiß nichts.",
     "quelle": "neu",
     "tts": "هیچی نِمی‌دونَم."
@@ -10458,7 +10458,7 @@
    },
    {
     "fa": "ماشین قرمز می‌خوام.",
-    "fin": "māshin-e ghermez mikhām.",
+    "fin": "māshin-e ghermez mi-khām.",
     "de": "Ich möchte ein rotes Auto.",
     "quelle": "neu",
     "tts": "ماشینِ قِرمِز می‌خوام."
@@ -10586,7 +10586,7 @@
    },
    {
     "fa": "چای سیاه می‌خورم.",
-    "fin": "chāy-e siyāh mikhoram.",
+    "fin": "chāy-e siyāh mi-khoram.",
     "de": "Ich trinke schwarzen Tee.",
     "quelle": "neu",
     "tts": "چای سِیاه می‌خورَم."
@@ -10636,7 +10636,7 @@
    },
    {
     "fa": "کفش قهوه‌ای می‌خوام.",
-    "fin": "kafsh-e ghahve'i mikhām.",
+    "fin": "kafsh-e ghahve'i mi-khām.",
     "de": "Ich möchte braune Schuhe.",
     "quelle": "neu",
     "tts": "کَفشِ قَهوه‌ای می‌خوام."
@@ -10868,7 +10868,7 @@
    },
    {
     "fa": "در این محله زندگی می‌کنم.",
-    "fin": "dar in mahalle zendegi mikonam.",
+    "fin": "dar in mahalle zendegi mi-konam.",
     "de": "Ich wohne in diesem Viertel.",
     "quelle": "neu",
     "tts": "دَر این مَحَله زِندِگی می‌کُنَم."
@@ -10911,7 +10911,7 @@
   "bsp": [
    {
     "fa": "ما در طبقه‌ی سوم زندگی می‌کنیم.",
-    "fin": "mā dar tabaghe-ye sevvom zendegi mikonim.",
+    "fin": "mā dar tabaghe-ye sevvom zendegi mi-konim.",
     "de": "Wir wohnen im dritten Stock.",
     "quelle": "CSV",
     "tts": "ما دَر طَبَقه‌ی سِوُم زِندِگی می‌کُنیم."
@@ -10961,7 +10961,7 @@
   "bsp": [
    {
     "fa": "این کتاب خیلی کوچکه و توی جیب جا می‌شه.",
-    "fin": "in ketāb kheili kuchake va tuye jib jā mishe.",
+    "fin": "in ketāb kheili kuchake va tuye jib jā mi-she.",
     "de": "Dieses Buch ist sehr klein und passt in die Tasche.",
     "quelle": "CSV",
     "tts": "این کِتاب خَیلی کوچَکه وَ تویِ جیب جا می‌شه."
@@ -11086,7 +11086,7 @@
   "bsp": [
    {
     "fa": "من در طبقه‌ی یکم زندگی می‌کنم.",
-    "fin": "man dar tabaghe-ye yekom zendegi mikonam.",
+    "fin": "man dar tabaghe-ye yekom zendegi mi-konam.",
     "de": "Ich wohne im ersten Stock.",
     "quelle": "CSV",
     "tts": "مَن دَر طَبَقه‌ی یِکُم زِندِگی می‌کُنَم."
@@ -11111,7 +11111,7 @@
   "bsp": [
    {
     "fa": "دوستم در طبقه‌ی دوم زندگی می‌کنه.",
-    "fin": "dustam dar tabaghe-ye dovvom zendegi mikone.",
+    "fin": "dustam dar tabaghe-ye dovvom zendegi mi-kone.",
     "de": "Mein Freund wohnt im zweiten Stock.",
     "quelle": "CSV",
     "tts": "دوستَم دَر طَبَقه‌ی دُوُم زِندِگی می‌کُنه."
@@ -11193,7 +11193,7 @@
   "bsp": [
    {
     "fa": "پنج دقیقه صبر کن، میام.",
-    "fin": "panj daghighe sabr kon, miyām.",
+    "fin": "panj daghighe sabr kon, mi-yām.",
     "de": "Warte fünf Minuten, ich komme.",
     "quelle": "CSV",
     "tts": "پَنج دَقیقه صَبر کُن، مِیام."
@@ -11300,7 +11300,7 @@
   "bsp": [
    {
     "fa": "متأسفانه نمی‌تونم بیام.",
-    "fin": "mota'assefāne nemitunam biyām.",
+    "fin": "mota'assefāne nemi-tunam biyām.",
     "de": "Leider kann ich nicht kommen.",
     "quelle": "CSV",
     "tts": "مُتَأَسِفانه نِمی‌تونَم بِیام."
@@ -11332,7 +11332,7 @@
    },
    {
     "fa": "هر روز سر کار می‌روم.",
-    "fin": "har ruz sar-e kār miravam.",
+    "fin": "har ruz sar-e kār mi-ravam.",
     "de": "Ich gehe jeden Tag zur Arbeit.",
     "quelle": "neu",
     "tts": "هَر روز سَرِ کار می‌رَوَم."
@@ -11457,7 +11457,7 @@
    },
    {
     "fa": "همه چیز را یادداشت می‌کنم.",
-    "fin": "hame chiz rā yāddāsht mikonam.",
+    "fin": "hame chiz rā yāddāsht mi-konam.",
     "de": "Ich notiere alles.",
     "quelle": "neu",
     "tts": "هَمه چیز را یادداشت می‌کُنَم."
@@ -11470,19 +11470,19 @@
  {
   "id": 425,
   "fa": "خواهش می‌کنم!",
-  "fin": "khāhesh mikonam!",
+  "fin": "khāhesh mi-konam!",
   "de": "Bitte schön!",
   "bsp": [
    {
     "fa": "— مرسی! — خواهش می‌کنم!",
-    "fin": "— mersi! — khāhesh mikonam!",
+    "fin": "— mersi! — khāhesh mi-konam!",
     "de": "– Danke! – Bitte schön!",
     "quelle": "CSV",
     "tts": "— مِرسی! — خواهِش می‌کُنَم!"
    },
    {
     "fa": "خواهش می‌کنم، بنشینید.",
-    "fin": "khāhesh mikonam, beneshinid.",
+    "fin": "khāhesh mi-konam, beneshinid.",
     "de": "Bitte, setzen Sie sich.",
     "quelle": "neu",
     "tts": "خواهِش می‌کُنَم، بِنِشینید."
@@ -11557,7 +11557,7 @@
    },
    {
     "fa": "کراوات می‌بندم.",
-    "fin": "kerāvāt mibandam.",
+    "fin": "kerāvāt mi-bandam.",
     "de": "Ich binde eine Krawatte um.",
     "quelle": "neu",
     "tts": "کِراوات می‌بَندَم."
@@ -11607,7 +11607,7 @@
    },
    {
     "fa": "کفش نو می‌خوام.",
-    "fin": "kafsh-e no mikhām.",
+    "fin": "kafsh-e no mi-khām.",
     "de": "Ich möchte neue Schuhe.",
     "quelle": "neu",
     "tts": "کَفشِ نو می‌خوام."
@@ -11750,7 +11750,7 @@
   "bsp": [
    {
     "fa": "بچه زود می‌خوابد.",
-    "fin": "bache zud mikhābad.",
+    "fin": "bache zud mi-khābad.",
     "de": "Das Kind schläft früh ein.",
     "quelle": "CSV",
     "tts": "بَچه زود می‌خوابَد."
@@ -11882,7 +11882,7 @@
   "bsp": [
    {
     "fa": "گل‌ها بوی خوب می‌دن.",
-    "fin": "gol-hā buy-e khub midan.",
+    "fin": "gol-hā buy-e khub mi-dan.",
     "de": "Die Blumen duften gut.",
     "quelle": "CSV",
     "tts": "گُل‌ها بوی خوب می‌دَن."
@@ -11957,7 +11957,7 @@
   "bsp": [
    {
     "fa": "زمستون همین پالتو رو می‌پوشم.",
-    "fin": "zemestun hamin pālto ro mipusham.",
+    "fin": "zemestun hamin pālto ro mi-pusham.",
     "de": "Im Winter trage ich diesen Mantel.",
     "quelle": "CSV",
     "tts": "زِمِستون هَمین پالتو رو می‌پوشَم."
@@ -11989,7 +11989,7 @@
    },
    {
     "fa": "دستکش گرم می‌خوام.",
-    "fin": "dastkesh-e garm mikhām.",
+    "fin": "dastkesh-e garm mi-khām.",
     "de": "Ich möchte warme Handschuhe.",
     "quelle": "neu",
     "tts": "دَستکِشِ گَرم می‌خوام."
@@ -12239,7 +12239,7 @@
    },
    {
     "fa": "شیرینی برای مهمان‌ها می‌خرم.",
-    "fin": "shirini barāye mehmān-hā mikharam.",
+    "fin": "shirini barāye mehmān-hā mi-kharam.",
     "de": "Ich kaufe Gebäck für die Gäste.",
     "quelle": "neu",
     "tts": "شیرینی بَرایِ مِهمان‌ها می‌خَرَم."
@@ -12314,7 +12314,7 @@
    },
    {
     "fa": "گردو می‌شکنم.",
-    "fin": "gerdu mishekanam.",
+    "fin": "gerdu mi-shekanam.",
     "de": "Ich knacke Walnüsse.",
     "quelle": "neu",
     "tts": "گِردو می‌شِکَنَم."
@@ -12332,7 +12332,7 @@
   "bsp": [
    {
     "fa": "می‌خوام لباس بخرم.",
-    "fin": "mikhām lebās bekharam.",
+    "fin": "mi-khām lebās bekharam.",
     "de": "Ich möchte Kleidung kaufen.",
     "quelle": "CSV",
     "tts": "می‌خوام لِباس بِخَرَم."
@@ -12364,7 +12364,7 @@
    },
    {
     "fa": "امروز خرید می‌کنم.",
-    "fin": "emruz kharid mikonam.",
+    "fin": "emruz kharid mi-konam.",
     "de": "Heute gehe ich einkaufen.",
     "quelle": "neu",
     "tts": "اِمروز خَرید می‌کُنَم."
@@ -12414,7 +12414,7 @@
    },
    {
     "fa": "نانوایی صبح باز می‌شود.",
-    "fin": "nānvāyi sobh bāz mishavad.",
+    "fin": "nānvāyi sobh bāz mi-shavad.",
     "de": "Die Bäckerei öffnet morgens.",
     "quelle": "neu",
     "tts": "نانوایی صُبح باز می‌شَوَد."
@@ -12439,7 +12439,7 @@
    },
    {
     "fa": "قصابی ساعت هشت باز می‌شود.",
-    "fin": "ghassābi sā'at-e hasht bāz mishavad.",
+    "fin": "ghassābi sā'at-e hasht bāz mi-shavad.",
     "de": "Die Metzgerei öffnet um acht.",
     "quelle": "neu",
     "tts": "قَصابی ساعَتِ هَشت باز می‌شَوَد."
@@ -12539,7 +12539,7 @@
    },
    {
     "fa": "چیز دیگری می‌خواهید؟",
-    "fin": "chiz-e digari mikhāhid?",
+    "fin": "chiz-e digari mi-khāhid?",
     "de": "Möchten Sie noch etwas?",
     "quelle": "neu",
     "tts": "چیزِ دیگَری می‌خواهید؟"
@@ -12721,14 +12721,14 @@
   "bsp": [
    {
     "fa": "هر شب یک استکان چای می‌خورم.",
-    "fin": "har shab yek estekān chāy mikhoram.",
+    "fin": "har shab yek estekān chāy mi-khoram.",
     "de": "Ich trinke jeden Abend ein Glas Tee.",
     "quelle": "CSV",
     "tts": "هَر شَب یِک اِستِکان چای می‌خورَم."
    },
    {
     "fa": "چای می‌خوری؟",
-    "fin": "chāy mikhori?",
+    "fin": "chāy mi-khori?",
     "de": "Möchtest du Tee?",
     "quelle": "neu",
     "tts": "چای می‌خوری؟"
@@ -12828,7 +12828,7 @@
    },
    {
     "fa": "یک موز می‌خوام.",
-    "fin": "yek moz mikhām.",
+    "fin": "yek moz mi-khām.",
     "de": "Ich möchte eine Banane.",
     "quelle": "neu",
     "tts": "یِک موز می‌خوام."
@@ -12878,7 +12878,7 @@
    },
    {
     "fa": "ماست تازه می‌خوام.",
-    "fin": "māst-e tāze mikhām.",
+    "fin": "māst-e tāze mi-khām.",
     "de": "Ich möchte frischen Joghurt.",
     "quelle": "neu",
     "tts": "ماستِ تازه می‌خوام."
@@ -12896,14 +12896,14 @@
   "bsp": [
    {
     "fa": "می‌خوام یک چیز بهت بگم.",
-    "fin": "mikhām yek chiz behet begam.",
+    "fin": "mi-khām yek chiz behet begam.",
     "de": "Ich möchte dir etwas sagen.",
     "quelle": "CSV",
     "tts": "می‌خوام یِک چیز بِهِت بِگَم."
    },
    {
     "fa": "چه می‌خواهید؟",
-    "fin": "che mikhāhid?",
+    "fin": "che mi-khāhid?",
     "de": "Was möchten Sie?",
     "quelle": "neu",
     "tts": "چه می‌خواهید؟"
@@ -12960,7 +12960,7 @@
    },
    {
     "fa": "دیگه چی می‌خواهید؟",
-    "fin": "dige chi mikhāhid?",
+    "fin": "dige chi mi-khāhid?",
     "de": "Was möchten Sie noch?",
     "quelle": "neu",
     "tts": "دیگه چی می‌خواهید؟"
@@ -13053,7 +13053,7 @@
   "bsp": [
    {
     "fa": "من دو دانه سیب می‌خوام.",
-    "fin": "man do dāne sib mikhām.",
+    "fin": "man do dāne sib mi-khām.",
     "de": "Ich möchte zwei Äpfel.",
     "quelle": "CSV",
     "tts": "مَن دو دانه سیب می‌خوام."
@@ -13160,7 +13160,7 @@
    },
    {
     "fa": "کاهو و گوجه می‌خرم.",
-    "fin": "kāhu va gojje mikharam.",
+    "fin": "kāhu va gojje mi-kharam.",
     "de": "Ich kaufe Salat und Tomaten.",
     "quelle": "neu",
     "tts": "کاهو وَ گوجه می‌خَرَم."
@@ -13185,7 +13185,7 @@
    },
    {
     "fa": "خامه می‌خوای؟",
-    "fin": "khāme mikhāy?",
+    "fin": "khāme mi-khāy?",
     "de": "Willst du Sahne?",
     "quelle": "neu",
     "tts": "خامه می‌خوای؟"
@@ -13210,7 +13210,7 @@
    },
    {
     "fa": "زردآلو در تابستان می‌رسد.",
-    "fin": "zardālu dar tābestān miresad.",
+    "fin": "zardālu dar tābestān mi-resad.",
     "de": "Aprikosen reifen im Sommer.",
     "quelle": "neu",
     "tts": "زَردآلو دَر تابِستان می‌رِسَد."
@@ -13410,7 +13410,7 @@
    },
    {
     "fa": "گوجه می‌خرم.",
-    "fin": "gojje mikharam.",
+    "fin": "gojje mi-kharam.",
     "de": "Ich kaufe Tomaten.",
     "quelle": "neu",
     "tts": "گوجه می‌خَرَم."
@@ -13585,7 +13585,7 @@
    },
    {
     "fa": "قهوه می‌خوری؟",
-    "fin": "ghahve mikhori?",
+    "fin": "ghahve mi-khori?",
     "de": "Trinkst du Kaffee?",
     "quelle": "neu",
     "tts": "قَهوه می‌خوری؟"
@@ -13660,7 +13660,7 @@
    },
    {
     "fa": "سبزیجات تازه می‌خرم.",
-    "fin": "sabzijāt-e tāze mikharam.",
+    "fin": "sabzijāt-e tāze mi-kharam.",
     "de": "Ich kaufe frisches Gemüse.",
     "quelle": "neu",
     "tts": "سَبزیجاتِ تازه می‌خَرَم."
@@ -13685,7 +13685,7 @@
    },
    {
     "fa": "نوشیدنی سرد می‌خوام.",
-    "fin": "nushidani-ye sard mikhām.",
+    "fin": "nushidani-ye sard mi-khām.",
     "de": "Ich möchte ein kaltes Getränk.",
     "quelle": "neu",
     "tts": "نوشیدَنی سَرد می‌خوام."
@@ -13753,7 +13753,7 @@
   "bsp": [
    {
     "fa": "گوشت گوسفند را برای کباب استفاده می‌کنیم.",
-    "fin": "gusht-e gusfand rā barāye kabāb estefāde mikonim.",
+    "fin": "gusht-e gusfand rā barāye kabāb estefāde mi-konim.",
     "de": "Wir verwenden Hammelfleisch für den Kebab.",
     "quelle": "CSV",
     "tts": "گوشتِ گوسفَند را بَرایِ کَباب اِستِفاده می‌کُنیم."
@@ -13885,7 +13885,7 @@
    },
    {
     "fa": "تخم‌مرغ آب‌پز می‌خوام.",
-    "fin": "tokhm-e morgh-e ābpaz mikhām.",
+    "fin": "tokhm-e morgh-e ābpaz mi-khām.",
     "de": "Ich möchte ein gekochtes Ei.",
     "quelle": "neu",
     "tts": "تُخمِ‌مُرغِ آب‌پَز می‌خوام."
@@ -13910,7 +13910,7 @@
    },
    {
     "fa": "شکر نمی‌خورم.",
-    "fin": "shekar nemikhoram.",
+    "fin": "shekar nemi-khoram.",
     "de": "Ich esse keinen Zucker.",
     "quelle": "neu",
     "tts": "شِکَر نِمی‌خورَم."
@@ -13978,14 +13978,14 @@
   "bsp": [
    {
     "fa": "امشب به تئاتر می‌رویم.",
-    "fin": "emshab be te'ātr miravim.",
+    "fin": "emshab be te'ātr mi-ravim.",
     "de": "Heute Abend gehen wir ins Theater.",
     "quelle": "CSV",
     "tts": "اِمشَب به تِئاتر می‌رَویم."
    },
    {
     "fa": "تئاتر ساعت هشت شروع می‌شود.",
-    "fin": "te'ātr sā'at-e hasht shoru' mishavad.",
+    "fin": "te'ātr sā'at-e hasht shoru' mi-shavad.",
     "de": "Das Theater beginnt um acht.",
     "quelle": "neu",
     "tts": "تِئاتر ساعَتِ هَشت شُروع می‌شَوَد."
@@ -14003,14 +14003,14 @@
   "bsp": [
    {
     "fa": "من این را می‌دانم.",
-    "fin": "man in rā midānam.",
+    "fin": "man in rā mi-dānam.",
     "de": "Ich weiß das.",
     "quelle": "CSV",
     "tts": "مَن این را می‌دانَم."
    },
    {
     "fa": "نمی‌دانم کجاست.",
-    "fin": "nemidānam kojāst.",
+    "fin": "nemi-dānam kojāst.",
     "de": "Ich weiß nicht, wo es ist.",
     "quelle": "neu",
     "tts": "نِمی‌دانَم کُجاست."
@@ -14203,14 +14203,14 @@
   "bsp": [
    {
     "fa": "بعد از کلاس به منزل می‌روم.",
-    "fin": "ba'd az kelās be manzel miravam.",
+    "fin": "ba'd az kelās be manzel mi-ravam.",
     "de": "Nach dem Kurs gehe ich nach Hause.",
     "quelle": "CSV",
     "tts": "بَعد اَز کِلاس به مَنزِل می‌رَوَم."
    },
    {
     "fa": "بعد می‌آیم.",
-    "fin": "ba'd miāyam.",
+    "fin": "ba'd mi-āyam.",
     "de": "Ich komme später.",
     "quelle": "neu",
     "tts": "بَعد می‌آیَم."
@@ -14235,7 +14235,7 @@
    },
    {
     "fa": "من در دانشگاه درس می‌خوانم.",
-    "fin": "man dar dāneshgāh dars mikhānam.",
+    "fin": "man dar dāneshgāh dars mi-khānam.",
     "de": "Ich studiere an der Universität.",
     "quelle": "neu",
     "tts": "مَن دَر دانِشگاه دَرس می‌خوانَم."
@@ -14310,7 +14310,7 @@
    },
    {
     "fa": "با مترو می‌روم.",
-    "fin": "bā metro miravam.",
+    "fin": "bā metro mi-ravam.",
     "de": "Ich fahre mit der U-Bahn.",
     "quelle": "neu",
     "tts": "با مِترو می‌رَوَم."
@@ -14335,7 +14335,7 @@
    },
    {
     "fa": "به کتاب‌فروشی می‌روم.",
-    "fin": "be ketāb-forushi miravam.",
+    "fin": "be ketāb-forushi mi-ravam.",
     "de": "Ich gehe in den Buchladen.",
     "quelle": "neu",
     "tts": "به کِتاب‌فُروشی می‌رَوَم."
@@ -14385,7 +14385,7 @@
    },
    {
     "fa": "با هواپیما سفر می‌کنم.",
-    "fin": "bā havāpeymā safar mikonam.",
+    "fin": "bā havāpeymā safar mi-konam.",
     "de": "Ich reise mit dem Flugzeug.",
     "quelle": "neu",
     "tts": "با هَواپَیما سَفَر می‌کُنَم."
@@ -14410,7 +14410,7 @@
    },
    {
     "fa": "پیاده می‌روم.",
-    "fin": "piyāde miravam.",
+    "fin": "piyāde mi-ravam.",
     "de": "Ich gehe zu Fuß.",
     "quelle": "neu",
     "tts": "پِیاده می‌رَوَم."
@@ -14435,7 +14435,7 @@
    },
    {
     "fa": "قطار ساعت ده می‌رود.",
-    "fin": "ghatār sā'at-e dah miravad.",
+    "fin": "ghatār sā'at-e dah mi-ravad.",
     "de": "Der Zug fährt um zehn.",
     "quelle": "neu",
     "tts": "قَطار ساعَتِ دَه می‌رَوَد."
@@ -14485,7 +14485,7 @@
    },
    {
     "fa": "موتور ماشین صدا می‌کند.",
-    "fin": "motor-e māshin sedā mikonad.",
+    "fin": "motor-e māshin sedā mi-konad.",
     "de": "Der Automotor macht Geräusche.",
     "quelle": "neu",
     "tts": "موتورِ ماشین صِدا می‌کُنَد."
@@ -14535,7 +14535,7 @@
    },
    {
     "fa": "کجا پیاده می‌شوی؟",
-    "fin": "kojā piyāde mishavi?",
+    "fin": "kojā piyāde mi-shavi?",
     "de": "Wo steigst du aus?",
     "quelle": "neu",
     "tts": "کُجا پِیاده می‌شَوی؟"
@@ -14578,7 +14578,7 @@
   "bsp": [
    {
     "fa": "این راه به شهر می‌رود.",
-    "fin": "in rāh be shahr miravad.",
+    "fin": "in rāh be shahr mi-ravad.",
     "de": "Dieser Weg führt zur Stadt.",
     "quelle": "CSV",
     "tts": "این راه به شَهر می‌رَوَد."
@@ -14653,14 +14653,14 @@
   "bsp": [
    {
     "fa": "من نمی‌تونم به مهمانی بیام.",
-    "fin": "man nemitunam be mehmāni biyām.",
+    "fin": "man nemi-tunam be mehmāni biyām.",
     "de": "Ich kann nicht zur Feier kommen.",
     "quelle": "CSV",
     "tts": "مَن نِمی‌تونَم به مِهمانی بِیام."
    },
    {
     "fa": "می‌توانم کمک کنم؟",
-    "fin": "mitavānam komak konam?",
+    "fin": "mi-tavānam komak konam?",
     "de": "Kann ich helfen?",
     "quelle": "neu",
     "tts": "می‌تَوانَم کُمَک کُنَم؟"
@@ -14999,7 +14999,7 @@
    },
    {
     "fa": "غذای داغ می‌خوام.",
-    "fin": "ghazā-ye dāgh mikhām.",
+    "fin": "ghazā-ye dāgh mi-khām.",
     "de": "Ich möchte warmes Essen.",
     "quelle": "neu",
     "tts": "غَذای داغ می‌خوام."
@@ -15117,14 +15117,14 @@
   "bsp": [
    {
     "fa": "من هر روز به کتابخانه می‌روم.",
-    "fin": "man har ruz be ketābkhāne miravam.",
+    "fin": "man har ruz be ketābkhāne mi-ravam.",
     "de": "Ich gehe jeden Tag in die Bibliothek.",
     "quelle": "CSV",
     "tts": "مَن هَر روز به کِتابخانه می‌رَوَم."
    },
    {
     "fa": "کتابخانه ساعت هشت باز می‌شود.",
-    "fin": "ketābkhāne sā'at-e hasht bāz mishavad.",
+    "fin": "ketābkhāne sā'at-e hasht bāz mi-shavad.",
     "de": "Die Bibliothek öffnet um acht.",
     "quelle": "neu",
     "tts": "کِتابخانه ساعَتِ هَشت باز می‌شَوَد."
@@ -15149,7 +15149,7 @@
    },
    {
     "fa": "برای سفر خوراکی می‌خرم.",
-    "fin": "barāye safar khorāki mikharam.",
+    "fin": "barāye safar khorāki mi-kharam.",
     "de": "Für die Reise kaufe ich Snacks.",
     "quelle": "neu",
     "tts": "بَرایِ سَفَر خوراکی می‌خَرَم."
@@ -15174,7 +15174,7 @@
    },
    {
     "fa": "از وسایل نقلیه‌ی عمومی استفاده می‌کنم.",
-    "fin": "az vasāyel-e naghliye-ye omumi estefāde mikonam.",
+    "fin": "az vasāyel-e naghliye-ye omumi estefāde mi-konam.",
     "de": "Ich benutze öffentliche Verkehrsmittel.",
     "quelle": "neu",
     "tts": "اَز وَسایِلِ نَقلِیه‌ی عُمومی اِستِفاده می‌کُنَم."
@@ -15224,7 +15224,7 @@
    },
    {
     "fa": "فقط یک چای می‌خوام.",
-    "fin": "faghat yek chāy mikhām.",
+    "fin": "faghat yek chāy mi-khām.",
     "de": "Ich möchte nur einen Tee.",
     "quelle": "neu",
     "tts": "فَقَط یِک چای می‌خوام."
@@ -15424,7 +15424,7 @@
    },
    {
     "fa": "در کوچه بازی می‌کنند.",
-    "fin": "dar kuche bāzi mikonand.",
+    "fin": "dar kuche bāzi mi-konand.",
     "de": "Sie spielen in der Gasse.",
     "quelle": "neu",
     "tts": "دَر کوچه بازی می‌کُنَند."
@@ -15542,7 +15542,7 @@
   "bsp": [
    {
     "fa": "او عصبانی بود و حرف نمی‌زد.",
-    "fin": "u asabāni bud va harf nemizad.",
+    "fin": "u asabāni bud va harf nemi-zad.",
     "de": "Er/Sie war wütend und sprach nicht.",
     "quelle": "CSV",
     "tts": "او عَصَبانی بود وَ حَرف نِمی‌زَد."
@@ -15806,7 +15806,7 @@
    },
    {
     "fa": "کباب کوبیده می‌خوام.",
-    "fin": "kabāb-e kubide mikhām.",
+    "fin": "kabāb-e kubide mi-khām.",
     "de": "Ich möchte Kebab Kubide (Hackfleischspieß).",
     "quelle": "neu",
     "tts": "کَبابِ کوبیده می‌خوام."
@@ -15920,7 +15920,7 @@
    },
    {
     "fa": "خوابم می‌آید.",
-    "fin": "khābam miāyad.",
+    "fin": "khābam mi-āyad.",
     "de": "Ich bin müde (wörtlich: Schlaf kommt mir).",
     "quelle": "neu",
     "tts": "خوابَم می‌آیَد."
@@ -15952,7 +15952,7 @@
    },
    {
     "fa": "هر روز ساعت هفت صبحانه می‌خورم.",
-    "fin": "har ruz sā'at-e haft sobhāne mikhoram.",
+    "fin": "har ruz sā'at-e haft sobhāne mi-khoram.",
     "de": "Ich frühstücke jeden Tag um sieben Uhr.",
     "quelle": "neu",
     "tts": "هَر روز ساعَتِ هَفت صُبحانه می‌خورَم."
@@ -15977,14 +15977,14 @@
    },
    {
     "fa": "چیزی می‌نوشید؟",
-    "fin": "chizi minushid?",
+    "fin": "chizi mi-nushid?",
     "de": "Trinken Sie etwas?",
     "quelle": "neu",
     "tts": "چیزی می‌نوشید؟"
    },
    {
     "fa": "در گفتار معمولاً «خوردن» می‌گویند: چای خوردم.",
-    "fin": "dar goftār ma'mulan «khordan» miguyand: chāy khordam.",
+    "fin": "dar goftār ma'mulan «khordan» mi-guyand: chāy khordam.",
     "de": "Im Gespräch sagt man meistens „khordan“: Ich habe Tee getrunken.",
     "quelle": "neu",
     "tts": "دَر گُفتار مَعمولاً «خوردَن» می‌گویَند: چای خوردَم."
@@ -16009,7 +16009,7 @@
    },
    {
     "fa": "ناهار چی می‌خوری؟",
-    "fin": "nāhār chi mikhori?",
+    "fin": "nāhār chi mi-khori?",
     "de": "Was isst du zu Mittag?",
     "quelle": "neu",
     "tts": "ناهار چی می‌خوری؟"
@@ -16066,7 +16066,7 @@
    },
    {
     "fa": "با کباب دوغ می‌خورم.",
-    "fin": "bā kabāb dugh mikhoram.",
+    "fin": "bā kabāb dugh mi-khoram.",
     "de": "Zum Kebab trinke ich dugh.",
     "quelle": "neu",
     "tts": "با کَباب دوغ می‌خورَم."
@@ -16098,7 +16098,7 @@
    },
    {
     "fa": "برای شما چای درست می‌کنم.",
-    "fin": "barāye shomā chāy dorost mikonam.",
+    "fin": "barāye shomā chāy dorost mi-konam.",
     "de": "Ich mache Ihnen Tee.",
     "quelle": "neu",
     "tts": "بَرایِ شُما چای دُرُست می‌کُنَم."
@@ -16212,7 +16212,7 @@
    },
    {
     "fa": "ماشین خیلی تند می‌رفت.",
-    "fin": "māshin kheili tond miraft.",
+    "fin": "māshin kheili tond mi-raft.",
     "de": "Das Auto fuhr sehr schnell.",
     "quelle": "neu",
     "tts": "ماشین خَیلی تُند می‌رَفت."
@@ -16426,21 +16426,21 @@
   "bsp": [
    {
     "fa": "من او را خیلی خوب می‌شناسم.",
-    "fin": "man u rā kheili khub mishenāsam.",
+    "fin": "man u rā kheili khub mi-shenāsam.",
     "de": "Ich kenne ihn/sie sehr gut.",
     "quelle": "CSV",
     "tts": "مَن او را خَیلی خوب می‌شِناسَم."
    },
    {
     "fa": "او را نمی‌شناسم.",
-    "fin": "u rā nemishenāsam.",
+    "fin": "u rā nemi-shenāsam.",
     "de": "Ich kenne ihn/sie nicht.",
     "quelle": "neu",
     "tts": "او را نِمی‌شِناسَم."
    },
    {
     "fa": "شما همدیگر را می‌شناسید؟",
-    "fin": "shomā hamdigar rā mishenāsid?",
+    "fin": "shomā hamdigar rā mi-shenāsid?",
     "de": "Kennen Sie sich?",
     "quelle": "neu",
     "tts": "شُما هَمدیگَر را می‌شِناسید؟"
@@ -16490,7 +16490,7 @@
   "bsp": [
    {
     "fa": "من حتماً می‌آیم.",
-    "fin": "man hatman miāyam.",
+    "fin": "man hatman mi-āyam.",
     "de": "Ich komme bestimmt.",
     "quelle": "CSV",
     "tts": "مَن حَتماً می‌آیَم."
@@ -16529,7 +16529,7 @@
    },
    {
     "fa": "فردا چی با خودت می‌آوری؟",
-    "fin": "fardā chi bā khodet miāvari?",
+    "fin": "fardā chi bā khodet mi-āvari?",
     "de": "Was bringst du morgen mit?",
     "quelle": "neu",
     "tts": "فَردا چی با خودِت می‌آوَری؟"
@@ -16579,7 +16579,7 @@
    },
    {
     "fa": "صورت‌حساب را می‌دهم.",
-    "fin": "surat-hesāb rā midaham.",
+    "fin": "surat-hesāb rā mi-daham.",
     "de": "Ich bezahle die Rechnung.",
     "quelle": "neu",
     "tts": "صورَت‌حِساب را می‌دَهَم."
@@ -16722,7 +16722,7 @@
   "bsp": [
    {
     "fa": "یک برش کیک می‌خواهم.",
-    "fin": "yek boresh-e keyk mikhāham.",
+    "fin": "yek boresh-e keyk mi-khāham.",
     "de": "Ich möchte ein Stück Kuchen.",
     "quelle": "CSV",
     "tts": "یِک بُرِشِ کَیک می‌خواهَم."
@@ -16761,7 +16761,7 @@
    },
    {
     "fa": "شانه‌ام درد می‌کند.",
-    "fin": "shāne-am dard mikonad.",
+    "fin": "shāne-am dard mi-konad.",
     "de": "Meine Schulter tut weh.",
     "quelle": "neu",
     "tts": "شانه‌اَم دَرد می‌کُنَد."
@@ -16943,7 +16943,7 @@
    },
    {
     "fa": "تخم‌مرغ سرخ‌کرده می‌خورم.",
-    "fin": "tokhm-e morgh-e sorkh-karde mikhoram.",
+    "fin": "tokhm-e morgh-e sorkh-karde mi-khoram.",
     "de": "Ich esse Spiegelei (gebratenes Ei).",
     "quelle": "neu",
     "tts": "تُخمِ‌مُرغِ سُرخ‌کَرده می‌خورَم."
@@ -17286,14 +17286,14 @@
   "bsp": [
    {
     "fa": "آب بعد از چند دقیقه بخار می‌شود.",
-    "fin": "āb ba'd az chand daghighe bokhār mishavad.",
+    "fin": "āb ba'd az chand daghighe bokhār mi-shavad.",
     "de": "Wasser verdampft nach ein paar Minuten.",
     "quelle": "CSV",
     "tts": "آب بَعد اَز چَند دَقیقه بُخار می‌شَوَد."
    },
    {
     "fa": "از قابلمه بخار بلند می‌شود.",
-    "fin": "az ghābleme bokhār boland mishavad.",
+    "fin": "az ghābleme bokhār boland mi-shavad.",
     "de": "Aus dem Topf steigt Dampf auf.",
     "quelle": "neu",
     "tts": "اَز قابلِمه بُخار بُلَند می‌شَوَد."
@@ -17382,7 +17382,7 @@
    },
    {
     "fa": "فلفل تند نمی‌خورم.",
-    "fin": "felfel-e tond nemikhoram.",
+    "fin": "felfel-e tond nemi-khoram.",
     "de": "Ich esse keine scharfen Chilis.",
     "quelle": "neu",
     "tts": "فِلفِلِ تُند نِمی‌خورَم."
@@ -17450,14 +17450,14 @@
   "bsp": [
    {
     "fa": "ما با هم کار می‌کنیم.",
-    "fin": "mā bā ham kār mikonim.",
+    "fin": "mā bā ham kār mi-konim.",
     "de": "Wir arbeiten zusammen.",
     "quelle": "CSV",
     "tts": "ما با هَم کار می‌کُنیم."
    },
    {
     "fa": "با هم می‌رویم؟",
-    "fin": "bā ham miravim?",
+    "fin": "bā ham mi-ravim?",
     "de": "Gehen wir zusammen?",
     "quelle": "neu",
     "tts": "با هَم می‌رَویم؟"
@@ -17500,7 +17500,7 @@
   "bsp": [
    {
     "fa": "خواننده گریه می‌کرد.",
-    "fin": "khānande gerye mikard.",
+    "fin": "khānande gerye mi-kard.",
     "de": "Die Sängerin weinte.",
     "quelle": "CSV",
     "tts": "خوانَنده گِریه می‌کَرد."
@@ -17550,14 +17550,14 @@
   "bsp": [
    {
     "fa": "ما هر شب یک قصه می‌گفتیم.",
-    "fin": "mā har shab yek ghesse miguftim.",
+    "fin": "mā har shab yek ghesse mi-guftim.",
     "de": "Wir erzählten jeden Abend eine Geschichte.",
     "quelle": "CSV",
     "tts": "ما هَر شَب یِک قِصه می‌گُفتیم."
    },
    {
     "fa": "مادربزرگ برای بچه‌ها قصه می‌گوید.",
-    "fin": "mādarbozorg barāye bache-hā ghesse miguyad.",
+    "fin": "mādarbozorg barāye bache-hā ghesse mi-guyad.",
     "de": "Die Großmutter erzählt den Kindern Geschichten.",
     "quelle": "neu",
     "tts": "مادَربُزُرگ بَرایِ بَچه‌ها قِصه می‌گویَد."
@@ -17657,7 +17657,7 @@
    },
    {
     "fa": "دقیقاً ساعت پنج می‌آیم.",
-    "fin": "daghighan sā'at-e panj miāyam.",
+    "fin": "daghighan sā'at-e panj mi-āyam.",
     "de": "Ich komme genau um fünf.",
     "quelle": "neu",
     "tts": "دَقیقاً ساعَتِ پَنج می‌آیَم."
@@ -17675,14 +17675,14 @@
   "bsp": [
    {
     "fa": "معمولاً صبح‌ها صبحانه می‌خورم.",
-    "fin": "ma'mulan sobh-hā sobhāne mikhoram.",
+    "fin": "ma'mulan sobh-hā sobhāne mi-khoram.",
     "de": "Normalerweise frühstücke ich morgens.",
     "quelle": "CSV",
     "tts": "مَعمولاً صُبح‌ها صُبحانه می‌خورَم."
    },
    {
     "fa": "معمولاً دیر می‌خوابم.",
-    "fin": "ma'mulan dir mikhābam.",
+    "fin": "ma'mulan dir mi-khābam.",
     "de": "Normalerweise gehe ich spät schlafen.",
     "quelle": "neu",
     "tts": "مَعمولاً دیر می‌خوابَم."
@@ -17700,7 +17700,7 @@
   "bsp": [
    {
     "fa": "مثلاً در ایتالیا پیتزا زیاد می‌خورند.",
-    "fin": "masalan dar itāliyā pitzā ziyād mikhorand.",
+    "fin": "masalan dar itāliyā pitzā ziyād mi-khorand.",
     "de": "Zum Beispiel isst man in Italien viel Pizza.",
     "quelle": "CSV",
     "tts": "مَثَلاً دَر ایتالِیا پیتزا زِیاد می‌خورَند."
@@ -17725,14 +17725,14 @@
   "bsp": [
    {
     "fa": "کاکائو را با شیر مخلوط می‌کنم.",
-    "fin": "kākā'o rā bā shir makhlut mikonam.",
+    "fin": "kākā'o rā bā shir makhlut mi-konam.",
     "de": "Ich mische Kakao mit Milch.",
     "quelle": "CSV",
     "tts": "کاکائو را با شیر مَخلوط می‌کُنَم."
    },
    {
     "fa": "یک لیوان کاکائو داغ می‌خواهم.",
-    "fin": "yek livān kākā'o-ye dāgh mikhāham.",
+    "fin": "yek livān kākā'o-ye dāgh mi-khāham.",
     "de": "Ich möchte eine Tasse heißen Kakao.",
     "quelle": "neu",
     "tts": "یِک لیوان کاکائو داغ می‌خواهَم."
@@ -17750,14 +17750,14 @@
   "bsp": [
    {
     "fa": "پنگوئن‌ها در هوای سرد زندگی می‌کنند.",
-    "fin": "pangu'an-hā dar havā-ye sard zendegi mikonand.",
+    "fin": "pangu'an-hā dar havā-ye sard zendegi mi-konand.",
     "de": "Pinguine leben in kaltem Wetter.",
     "quelle": "CSV",
     "tts": "پَنگوئَن‌ها دَر هَوای سَرد زِندِگی می‌کُنَند."
    },
    {
     "fa": "پنگوئن نمی‌تواند پرواز کند.",
-    "fin": "pangu'an nemitavānad parvāz konad.",
+    "fin": "pangu'an nemi-tavānad parvāz konad.",
     "de": "Ein Pinguin kann nicht fliegen.",
     "quelle": "neu",
     "tts": "پَنگوئَن نِمی‌تَوانَد پَرواز کُنَد."
@@ -17832,7 +17832,7 @@
    },
    {
     "fa": "هوای تازه می‌خواهم.",
-    "fin": "havā-ye tāze mikhāham.",
+    "fin": "havā-ye tāze mi-khāham.",
     "de": "Ich brauche frische Luft.",
     "quelle": "neu",
     "tts": "هَوای تازه می‌خواهَم."
@@ -17882,7 +17882,7 @@
   "bsp": [
    {
     "fa": "سرکه را توی سالاد می‌ریزم.",
-    "fin": "serke rā tuye sālād mirizam.",
+    "fin": "serke rā tuye sālād mi-rizam.",
     "de": "Ich gebe Essig in den Salat.",
     "quelle": "CSV",
     "tts": "سِرکه را تویِ سالاد می‌ریزَم."
@@ -17914,7 +17914,7 @@
    },
    {
     "fa": "روغن زیتون می‌خرم.",
-    "fin": "roghan-e zeytun mikharam.",
+    "fin": "roghan-e zeytun mi-kharam.",
     "de": "Ich kaufe Olivenöl.",
     "quelle": "neu",
     "tts": "روغَنِ زَیتون می‌خَرَم."
@@ -17932,7 +17932,7 @@
   "bsp": [
    {
     "fa": "بادام را توی آش می‌ریزم.",
-    "fin": "bādām rā tuye āsh mirizam.",
+    "fin": "bādām rā tuye āsh mi-rizam.",
     "de": "Ich gebe Mandeln in die Suppe.",
     "quelle": "CSV",
     "tts": "بادام را تویِ آش می‌ریزَم."
@@ -17964,7 +17964,7 @@
    },
    {
     "fa": "آخر هفته به برلین می‌روم.",
-    "fin": "ākhar-e hafte be berlin miravam.",
+    "fin": "ākhar-e hafte be berlin mi-ravam.",
     "de": "Am Wochenende fahre ich nach Berlin.",
     "quelle": "neu",
     "tts": "آخَرِ هَفته به بِرلین می‌رَوَم."
@@ -18089,14 +18089,14 @@
   "bsp": [
    {
     "fa": "چنگال را برمی‌دارم.",
-    "fin": "changāl rā bar midāram.",
+    "fin": "changāl rā bar mi-dāram.",
     "de": "Ich nehme die Gabel.",
     "quelle": "CSV",
     "tts": "چَنگال را بَرمی‌دارَم."
    },
    {
     "fa": "چنگال تمیز می‌خواهم.",
-    "fin": "changāl-e tamiz mikhāham.",
+    "fin": "changāl-e tamiz mi-khāham.",
     "de": "Ich möchte eine saubere Gabel.",
     "quelle": "neu",
     "tts": "چَنگالِ تَمیز می‌خواهَم."
@@ -18271,7 +18271,7 @@
    },
    {
     "fa": "یک بشقاب برنج می‌خواهم.",
-    "fin": "yek boshghāb berenj mikhāham.",
+    "fin": "yek boshghāb berenj mi-khāham.",
     "de": "Ich möchte einen Teller Reis.",
     "quelle": "neu",
     "tts": "یِک بُشقاب بِرِنج می‌خواهَم."
@@ -18346,7 +18346,7 @@
    },
    {
     "fa": "وسایل آشپزخانه را می‌خرم.",
-    "fin": "vasāyel-e āshpazkhāne rā mikharam.",
+    "fin": "vasāyel-e āshpazkhāne rā mi-kharam.",
     "de": "Ich kaufe Küchengeräte.",
     "quelle": "neu",
     "tts": "وَسایِلِ آشپَزخانه را می‌خَرَم."
@@ -18364,7 +18364,7 @@
   "bsp": [
    {
     "fa": "برای اسموتی از مخلوط‌کن استفاده می‌کنم.",
-    "fin": "barāye smuti az makhlut-kon estefāde mikonam.",
+    "fin": "barāye smuti az makhlut-kon estefāde mi-konam.",
     "de": "Ich benutze den Mixer für den Smoothie.",
     "quelle": "CSV",
     "tts": "بَرایِ اسموتی اَز مَخلوط‌کُن اِستِفاده می‌کُنَم."
@@ -18389,7 +18389,7 @@
   "bsp": [
    {
     "fa": "من جمله می‌سازم.",
-    "fin": "man jomle misāzam.",
+    "fin": "man jomle mi-sāzam.",
     "de": "Ich bilde Sätze.",
     "quelle": "CSV",
     "tts": "مَن جُمله می‌سازَم."
@@ -18414,14 +18414,14 @@
   "bsp": [
    {
     "fa": "او می‌خواهد جمله بسازد.",
-    "fin": "u mikhāhad jomle besāzad.",
+    "fin": "u mi-khāhad jomle besāzad.",
     "de": "Er/Sie möchte einen Satz bilden.",
     "quelle": "CSV",
     "tts": "او می‌خواهَد جُمله بِسازَد."
    },
    {
     "fa": "آن‌ها یک خانه می‌سازند.",
-    "fin": "ān-hā yek khāne misāzand.",
+    "fin": "ān-hā yek khāne mi-sāzand.",
     "de": "Sie bauen ein Haus.",
     "quelle": "neu",
     "tts": "آن‌ها یِک خانه می‌سازَند."
@@ -18571,14 +18571,14 @@
   "bsp": [
    {
     "fa": "ما خودمون غذا درست می‌کنیم.",
-    "fin": "mā khodemun ghazā dorost mikonim.",
+    "fin": "mā khodemun ghazā dorost mi-konim.",
     "de": "Wir kochen selbst.",
     "quelle": "neu",
     "tts": "ما خودِمون غَذا دُرُست می‌کُنیم."
    },
    {
     "fa": "خودمان را خوب می‌شناسیم.",
-    "fin": "khodemān rā khub mishenāsim.",
+    "fin": "khodemān rā khub mi-shenāsim.",
     "de": "Wir kennen uns selbst gut.",
     "quelle": "neu",
     "tts": "خودِمان را خوب می‌شِناسیم."
@@ -18703,7 +18703,7 @@
   "bsp": [
    {
     "fa": "من فارسی یاد می‌گیرم.",
-    "fin": "man fārsi yād migiram.",
+    "fin": "man fārsi yād mi-giram.",
     "de": "Ich lerne Persisch.",
     "quelle": "neu",
     "tts": "مَن فارسی یاد می‌گیرَم."
@@ -18735,7 +18735,7 @@
    },
    {
     "fa": "برای نوروز سفره‌ی هفت‌سین می‌چینیم.",
-    "fin": "barāye nowruz sofre-ye haft-sin michinim.",
+    "fin": "barāye nowruz sofre-ye haft-sin mi-chinim.",
     "de": "Zu Nowruz decken wir den Haft-Sin-Tisch.",
     "quelle": "neu",
     "tts": "بَرایِ نَوروز سُفره‌ی هَفت‌سین می‌چینیم."
@@ -18835,7 +18835,7 @@
    },
    {
     "fa": "امشب چه می‌خوری؟",
-    "fin": "emshab che mikhori?",
+    "fin": "emshab che mi-khori?",
     "de": "Was isst du heute Abend?",
     "quelle": "neu",
     "tts": "اِمشَب چه می‌خوری؟"
@@ -18853,14 +18853,14 @@
   "bsp": [
    {
     "fa": "گاهی پیاده به کار می‌روم.",
-    "fin": "gāhi piyāde be kār miravam.",
+    "fin": "gāhi piyāde be kār mi-ravam.",
     "de": "Manchmal gehe ich zu Fuß zur Arbeit.",
     "quelle": "neu",
     "tts": "گاهی پِیاده به کار می‌رَوَم."
    },
    {
     "fa": "گاهی قهوه می‌خورم.",
-    "fin": "gāhi ghahve mikhoram.",
+    "fin": "gāhi ghahve mi-khoram.",
     "de": "Manchmal trinke ich Kaffee.",
     "quelle": "neu",
     "tts": "گاهی قَهوه می‌خورَم."
@@ -18878,7 +18878,7 @@
   "bsp": [
    {
     "fa": "بعد از ناهار استراحت می‌کنم.",
-    "fin": "ba'd az nāhār esterāhat mikonam.",
+    "fin": "ba'd az nāhār esterāhat mi-konam.",
     "de": "Nach dem Mittagessen ruhe ich mich aus.",
     "quelle": "neu",
     "tts": "بَعد اَز ناهار اِستِراحَت می‌کُنَم."
@@ -18935,7 +18935,7 @@
    },
    {
     "fa": "مثل همیشه چای می‌خورم.",
-    "fin": "mesl-e hamishe chāy mikhoram.",
+    "fin": "mesl-e hamishe chāy mi-khoram.",
     "de": "Wie immer trinke ich Tee.",
     "quelle": "neu",
     "tts": "مِثلِ هَمیشه چای می‌خورَم."
@@ -18960,7 +18960,7 @@
    },
    {
     "fa": "آخر هفته قایق‌سواری می‌کنیم.",
-    "fin": "ākhar-e hafte ghāyegh-savāri mikonim.",
+    "fin": "ākhar-e hafte ghāyegh-savāri mi-konim.",
     "de": "Am Wochenende fahren wir Boot.",
     "quelle": "neu",
     "tts": "آخَرِ هَفته قایِق‌سَواری می‌کُنیم."
@@ -19003,7 +19003,7 @@
   "bsp": [
    {
     "fa": "تابستان به دریا می‌روم.",
-    "fin": "tābestān be daryā miravam.",
+    "fin": "tābestān be daryā mi-ravam.",
     "de": "Im Sommer fahre ich ans Meer.",
     "quelle": "neu",
     "tts": "تابِستان به دَریا می‌رَوَم."
@@ -19028,7 +19028,7 @@
   "bsp": [
    {
     "fa": "رود از شهر می‌گذرد.",
-    "fin": "rud az shahr migozarad.",
+    "fin": "rud az shahr mi-gozarad.",
     "de": "Der Fluss fließt durch die Stadt.",
     "quelle": "neu",
     "tts": "رود اَز شَهر می‌گُذَرَد."
@@ -19053,7 +19053,7 @@
   "bsp": [
    {
     "fa": "فردا به تو زنگ می‌زنم.",
-    "fin": "fardā be to zang mizanam.",
+    "fin": "fardā be to zang mi-zanam.",
     "de": "Morgen rufe ich dich an.",
     "quelle": "neu",
     "tts": "فَردا به تو زَنگ می‌زَنَم."
@@ -19085,7 +19085,7 @@
    },
    {
     "fa": "می‌خواهم یک ماشین اجاره کنم.",
-    "fin": "mikhāham yek māshin ejāre konam.",
+    "fin": "mi-khāham yek māshin ejāre konam.",
     "de": "Ich möchte ein Auto mieten.",
     "quelle": "neu",
     "tts": "می‌خواهَم یِک ماشین اِجاره کُنَم."
@@ -19103,7 +19103,7 @@
   "bsp": [
    {
     "fa": "قطار ساعت پنج می‌رسد.",
-    "fin": "ghatār sā'at-e panj miresad.",
+    "fin": "ghatār sā'at-e panj mi-resad.",
     "de": "Der Zug kommt um fünf an.",
     "quelle": "neu",
     "tts": "قَطار ساعَتِ پَنج می‌رِسَد."
@@ -19178,7 +19178,7 @@
   "bsp": [
    {
     "fa": "امشب خانه می‌مانم.",
-    "fin": "emshab khāne mimānam.",
+    "fin": "emshab khāne mi-mānam.",
     "de": "Heute Abend bleibe ich zu Hause.",
     "quelle": "neu",
     "tts": "اِمشَب خانه می‌مانَم."
@@ -19253,14 +19253,14 @@
   "bsp": [
    {
     "fa": "هیچ وقت دیر نمی‌آیم.",
-    "fin": "hich vaght dir nemiāyam.",
+    "fin": "hich vaght dir nemi-āyam.",
     "de": "Ich komme nie zu spät.",
     "quelle": "neu",
     "tts": "هیچ وَقت دیر نِمی‌آیَم."
    },
    {
     "fa": "هرگز او را فراموش نمی‌کنم.",
-    "fin": "hargez u rā farāmush nemikonam.",
+    "fin": "hargez u rā farāmush nemi-konam.",
     "de": "Ich werde ihn/sie nie vergessen.",
     "quelle": "neu",
     "tts": "هَرگِز او را فَراموش نِمی‌کُنَم."
@@ -19303,7 +19303,7 @@
   "bsp": [
    {
     "fa": "در تعطیلات به ایتالیا می‌روم.",
-    "fin": "dar ta'tilāt be itāliyā miravam.",
+    "fin": "dar ta'tilāt be itāliyā mi-ravam.",
     "de": "Im Urlaub fahre ich nach Italien.",
     "quelle": "neu",
     "tts": "دَر تَعطیلات به ایتالِیا می‌رَوَم."
@@ -19353,7 +19353,7 @@
   "bsp": [
    {
     "fa": "لوبیا را با برنج می‌خوریم.",
-    "fin": "lubiyā rā bā berenj mikhorim.",
+    "fin": "lubiyā rā bā berenj mi-khorim.",
     "de": "Wir essen Bohnen mit Reis.",
     "quelle": "neu",
     "tts": "لوبِیا را با بِرِنج می‌خوریم."
@@ -19410,7 +19410,7 @@
    },
    {
     "fa": "بستنی چه مزه‌ای می‌خواهی؟",
-    "fin": "bastani che maze-i mikhāhi?",
+    "fin": "bastani che maze-i mi-khāhi?",
     "de": "Welche Eissorte möchtest du?",
     "quelle": "neu",
     "tts": "بَستَنی چه مَزه‌ای می‌خواهی؟"
@@ -19642,7 +19642,7 @@
    },
    {
     "fa": "در زمستان جاده‌ها برفی می‌شوند.",
-    "fin": "dar zemestān jāde-hā barfi mishavand.",
+    "fin": "dar zemestān jāde-hā barfi mi-shavand.",
     "de": "Im Winter werden die Straßen verschneit.",
     "quelle": "neu",
     "tts": "دَر زِمِستان جاده‌ها بَرفی می‌شَوَند."
@@ -19767,7 +19767,7 @@
    },
    {
     "fa": "برف می‌بارد.",
-    "fin": "barf mibārad.",
+    "fin": "barf mi-bārad.",
     "de": "Es schneit.",
     "quelle": "neu",
     "tts": "بَرف می‌بارَد."
@@ -19917,7 +19917,7 @@
    },
    {
     "fa": "حدود ساعت پنج می‌رسم.",
-    "fin": "hodud-e sā'at-e panj miresam.",
+    "fin": "hodud-e sā'at-e panj mi-resam.",
     "de": "Ich komme gegen fünf an.",
     "quelle": "neu",
     "tts": "حُدودِ ساعَتِ پَنج می‌رِسَم."
@@ -19930,19 +19930,19 @@
  {
   "id": 3057,
   "fa": "می‌پزم",
-  "fin": "mipazam",
+  "fin": "mi-pazam",
   "de": "ich koche, ich backe",
   "bsp": [
    {
     "fa": "هر آخر هفته نان می‌پزم.",
-    "fin": "har ākhar-e hafte nān mipazam.",
+    "fin": "har ākhar-e hafte nān mi-pazam.",
     "de": "Jedes Wochenende backe ich Brot.",
     "quelle": "neu",
     "tts": "هَر آخَرِ هَفته نان می‌پَزَم."
    },
    {
     "fa": "امشب برنج می‌پزم.",
-    "fin": "emshab berenj mipazam.",
+    "fin": "emshab berenj mi-pazam.",
     "de": "Heute Abend koche ich Reis.",
     "quelle": "neu",
     "tts": "اِمشَب بِرِنج می‌پَزَم."
@@ -20035,7 +20035,7 @@
   "bsp": [
    {
     "fa": "صبحانه جو دوسر می‌خورم.",
-    "fin": "sobhāne jo-ye do-sar mikhoram.",
+    "fin": "sobhāne jo-ye do-sar mi-khoram.",
     "de": "Zum Frühstück esse ich Hafer.",
     "quelle": "neu",
     "tts": "صُبحانه جو دوسَر می‌خورَم."
@@ -20085,7 +20085,7 @@
   "bsp": [
    {
     "fa": "پدر و مادرم در برلین زندگی می‌کنند.",
-    "fin": "pedar-o-mādaram dar berlin zendegi mikonand.",
+    "fin": "pedar-o-mādaram dar berlin zendegi mi-konand.",
     "de": "Meine Eltern leben in Berlin.",
     "quelle": "neu",
     "tts": "پِدَر و مادَرَم دَر بِرلین زِندِگی می‌کُنَند."
@@ -20117,7 +20117,7 @@
    },
    {
     "fa": "پخت‌وپز وقت می‌برد.",
-    "fin": "pokht-o-paz vaght mibarad.",
+    "fin": "pokht-o-paz vaght mi-barad.",
     "de": "Kochen braucht Zeit.",
     "quelle": "neu",
     "tts": "پُخت‌وپَز وَقت می‌بَرَد."
@@ -20142,7 +20142,7 @@
    },
    {
     "fa": "وقتی که باران می‌آید، خانه می‌مانم.",
-    "fin": "vaghti ke bārān miāyad, khāne mimānam.",
+    "fin": "vaghti ke bārān mi-āyad, khāne mi-mānam.",
     "de": "Wenn es regnet, bleibe ich zu Hause.",
     "quelle": "neu",
     "tts": "وَقتی که باران می‌آیَد، خانه می‌مانَم."
@@ -20267,7 +20267,7 @@
    },
    {
     "fa": "همسرم امروز کار می‌کند.",
-    "fin": "hamsaram emruz kār mikonad.",
+    "fin": "hamsaram emruz kār mi-konad.",
     "de": "Mein Mann / Meine Frau arbeitet heute.",
     "quelle": "neu",
     "tts": "هَمسَرَم اِمروز کار می‌کُنَد."
@@ -20285,7 +20285,7 @@
   "bsp": [
    {
     "fa": "او تنها زندگی می‌کند.",
-    "fin": "u tanhā zendegi mikonad.",
+    "fin": "u tanhā zendegi mi-konad.",
     "de": "Er/Sie lebt allein.",
     "quelle": "neu",
     "tts": "او تَنها زِندِگی می‌کُنَد."
@@ -20330,19 +20330,19 @@
  {
   "id": 3073,
   "fa": "یادم نمیاد",
-  "fin": "yādam nemiyād",
+  "fin": "yādam nemi-yād",
   "de": "Ich erinnere mich nicht",
   "bsp": [
    {
     "fa": "یادم نمیاد کجا گذاشتمش.",
-    "fin": "yādam nemiyād kojā gozāshtamesh.",
+    "fin": "yādam nemi-yād kojā gozāshtamesh.",
     "de": "Ich erinnere mich nicht, wo ich es hingelegt habe.",
     "quelle": "neu",
     "tts": "یادَم نِمِیاد کُجا گُذاشتَمِش."
    },
    {
     "fa": "اسمش یادم نمیاد.",
-    "fin": "esmesh yādam nemiyād.",
+    "fin": "esmesh yādam nemi-yād.",
     "de": "Ich erinnere mich nicht an seinen/ihren Namen.",
     "quelle": "neu",
     "tts": "اِسمِش یادَم نِمِیاد."
@@ -20360,7 +20360,7 @@
   "bsp": [
    {
     "fa": "کدوم کتاب را می‌خواهی؟",
-    "fin": "kodum ketāb rā mikhāhi?",
+    "fin": "kodum ketāb rā mi-khāhi?",
     "de": "Welches Buch möchtest du?",
     "quelle": "neu",
     "tts": "کُدوم کِتاب را می‌خواهی؟"
@@ -20392,7 +20392,7 @@
    },
    {
     "fa": "سال آینده به ایران سفر می‌کنم.",
-    "fin": "sāl-e āyande be irān safar mikonam.",
+    "fin": "sāl-e āyande be irān safar mi-konam.",
     "de": "Nächstes Jahr reise ich in den Iran.",
     "quelle": "neu",
     "tts": "سالِ آیَنده به ایران سَفَر می‌کُنَم."
@@ -20492,7 +20492,7 @@
    },
    {
     "fa": "خورشید از شرق طلوع می‌کند.",
-    "fin": "khorshid az shargh tolu' mikonad.",
+    "fin": "khorshid az shargh tolu' mi-konad.",
     "de": "Die Sonne geht im Osten auf.",
     "quelle": "neu",
     "tts": "خورشید اَز شَرق طُلوع می‌کُنَد."
@@ -20517,7 +20517,7 @@
    },
    {
     "fa": "خورشید در غرب غروب می‌کند.",
-    "fin": "khorshid dar gharb ghorub mikonad.",
+    "fin": "khorshid dar gharb ghorub mi-konad.",
     "de": "Die Sonne geht im Westen unter.",
     "quelle": "neu",
     "tts": "خورشید دَر غَرب غُروب می‌کُنَد."
@@ -20610,7 +20610,7 @@
   "bsp": [
    {
     "fa": "او در خارج زندگی می‌کند.",
-    "fin": "u dar khārej zendegi mikonad.",
+    "fin": "u dar khārej zendegi mi-konad.",
     "de": "Er/Sie lebt im Ausland.",
     "quelle": "neu",
     "tts": "او دَر خارِج زِندِگی می‌کُنَد."
@@ -20642,7 +20642,7 @@
    },
    {
     "fa": "فرانسوی صحبت می‌کنم.",
-    "fin": "farānsavi sohbat mikonam.",
+    "fin": "farānsavi sohbat mi-konam.",
     "de": "Ich spreche Französisch.",
     "quelle": "neu",
     "tts": "فَرانسَوی صُحبَت می‌کُنَم."
@@ -20774,7 +20774,7 @@
   "bsp": [
    {
     "fa": "امسال به ایران می‌روم.",
-    "fin": "emsāl be irān miravam.",
+    "fin": "emsāl be irān mi-ravam.",
     "de": "Dieses Jahr fahre ich in den Iran.",
     "quelle": "neu",
     "tts": "اِمسال به ایران می‌رَوَم."
@@ -20799,7 +20799,7 @@
   "bsp": [
    {
     "fa": "کریسمس را در آلمان جشن می‌گیریم.",
-    "fin": "kerismes rā dar ālmān jashn migirim.",
+    "fin": "kerismes rā dar ālmān jashn mi-girim.",
     "de": "Weihnachten feiern wir in Deutschland.",
     "quelle": "neu",
     "tts": "کِریسمِس را دَر آلمان جَشن می‌گیریم."
@@ -20856,7 +20856,7 @@
    },
    {
     "fa": "در دسامبر برف می‌آید.",
-    "fin": "dar desāmbr barf miāyad.",
+    "fin": "dar desāmbr barf mi-āyad.",
     "de": "Im Dezember schneit es.",
     "quelle": "neu",
     "tts": "دَر دِسامبر بَرف می‌آیَد."
@@ -20924,7 +20924,7 @@
   "bsp": [
    {
     "fa": "من در اروپا زندگی می‌کنم.",
-    "fin": "man dar orupā zendegi mikonam.",
+    "fin": "man dar orupā zendegi mi-konam.",
     "de": "Ich lebe in Europa.",
     "quelle": "neu",
     "tts": "مَن دَر اُروپا زِندِگی می‌کُنَم."
@@ -20999,7 +20999,7 @@
   "bsp": [
    {
     "fa": "او در آمریکا زندگی می‌کند.",
-    "fin": "u dar āmrikā zendegi mikonad.",
+    "fin": "u dar āmrikā zendegi mi-konad.",
     "de": "Er/Sie lebt in den USA.",
     "quelle": "neu",
     "tts": "او دَر آمریکا زِندِگی می‌کُنَد."
@@ -21024,7 +21024,7 @@
   "bsp": [
    {
     "fa": "کانگورو در استرالیا زندگی می‌کند.",
-    "fin": "kāngoru dar ostorāliyā zendegi mikonad.",
+    "fin": "kāngoru dar ostorāliyā zendegi mi-konad.",
     "de": "Das Känguru lebt in Australien.",
     "quelle": "neu",
     "tts": "کانگورو دَر اُستُرالِیا زِندِگی می‌کُنَد."
@@ -21206,7 +21206,7 @@
    },
    {
     "fa": "شوهر خاله‌ی من در شیراز زندگی می‌کند.",
-    "fin": "shohar-khāle-ye man dar shirāz zendegi mikonad.",
+    "fin": "shohar-khāle-ye man dar shirāz zendegi mi-konad.",
     "de": "Der Mann meiner Tante lebt in Schiras.",
     "quelle": "neu",
     "tts": "شوهَر خاله‌ی مَن دَر شیراز زِندِگی می‌کُنَد."
@@ -21281,7 +21281,7 @@
    },
    {
     "fa": "از ترس می‌میرم.",
-    "fin": "az tars mimiram.",
+    "fin": "az tars mi-miram.",
     "de": "Ich sterbe vor Angst.",
     "quelle": "neu",
     "tts": "اَز تَرس می‌میرَم."
@@ -21324,7 +21324,7 @@
   "bsp": [
    {
     "fa": "هر روز ساعت هشت سر کار می‌روم.",
-    "fin": "har ruz sā'at-e hasht sar-e kār miravam.",
+    "fin": "har ruz sā'at-e hasht sar-e kār mi-ravam.",
     "de": "Jeden Tag gehe ich um acht zur Arbeit.",
     "quelle": "neu",
     "tts": "هَر روز ساعَتِ هَشت سَرِ کار می‌رَوَم."
@@ -21506,7 +21506,7 @@
    },
    {
     "fa": "خواهرم می‌خواهد طراح لباس بشود.",
-    "fin": "khāharam mikhāhad tarrāh-e lebās beshavad.",
+    "fin": "khāharam mi-khāhad tarrāh-e lebās beshavad.",
     "de": "Meine Schwester möchte Modedesignerin werden.",
     "quelle": "neu",
     "tts": "خواهَرَم می‌خواهَد طَراحِ لِباس بِشَوَد."
@@ -21649,7 +21649,7 @@
   "bsp": [
    {
     "fa": "اغلب پیاده می‌روم.",
-    "fin": "aghlab piyāde miravam.",
+    "fin": "aghlab piyāde mi-ravam.",
     "de": "Ich gehe meistens zu Fuß.",
     "quelle": "neu",
     "tts": "اَغلَب پِیاده می‌رَوَم."
@@ -21749,7 +21749,7 @@
   "bsp": [
    {
     "fa": "با هم غذا می‌خوریم.",
-    "fin": "bā ham ghazā mikhorim.",
+    "fin": "bā ham ghazā mi-khorim.",
     "de": "Wir essen zusammen.",
     "quelle": "neu",
     "tts": "با هَم غَذا می‌خوریم."
@@ -21774,7 +21774,7 @@
   "bsp": [
    {
     "fa": "مادرم غذا می‌پزد.",
-    "fin": "mādaram ghazā mipazad.",
+    "fin": "mādaram ghazā mi-pazad.",
     "de": "Meine Mutter kocht.",
     "quelle": "neu",
     "tts": "مادَرَم غَذا می‌پَزَد."
@@ -21799,7 +21799,7 @@
   "bsp": [
    {
     "fa": "به رستوران می‌رویم.",
-    "fin": "be restorān miravim.",
+    "fin": "be restorān mi-ravim.",
     "de": "Wir gehen ins Restaurant.",
     "quelle": "neu",
     "tts": "به رِستوران می‌رَویم."
@@ -21856,7 +21856,7 @@
    },
    {
     "fa": "درباره‌ی این کتاب چه فکر می‌کنی؟",
-    "fin": "darbāre-ye in ketāb che fekr mikoni?",
+    "fin": "darbāre-ye in ketāb che fekr mi-koni?",
     "de": "Was denkst du über dieses Buch?",
     "quelle": "neu",
     "tts": "دَرباره‌ی این کِتاب چه فِکر می‌کُنی؟"
@@ -21899,14 +21899,14 @@
   "bsp": [
    {
     "fa": "در سینما پاپ‌کورن می‌خوریم.",
-    "fin": "dar sinemā pāpkorn mikhorim.",
+    "fin": "dar sinemā pāpkorn mi-khorim.",
     "de": "Im Kino essen wir Popcorn.",
     "quelle": "neu",
     "tts": "دَر سینِما پاپ‌کورن می‌خوریم."
    },
    {
     "fa": "یک پاپ‌کورن بزرگ می‌خواهم.",
-    "fin": "yek pāpkorn-e bozorg mikhāham.",
+    "fin": "yek pāpkorn-e bozorg mi-khāham.",
     "de": "Ich möchte ein großes Popcorn.",
     "quelle": "neu",
     "tts": "یِک پاپ‌کورنِ بُزُرگ می‌خواهَم."
@@ -22049,14 +22049,14 @@
   "bsp": [
    {
     "fa": "بانک ساعت نه باز می‌شود.",
-    "fin": "bānk sā'at-e noh bāz mishavad.",
+    "fin": "bānk sā'at-e noh bāz mi-shavad.",
     "de": "Die Bank öffnet um neun.",
     "quelle": "neu",
     "tts": "بانک ساعَتِ نُه باز می‌شَوَد."
    },
    {
     "fa": "به بانک می‌روم.",
-    "fin": "be bānk miravam.",
+    "fin": "be bānk mi-ravam.",
     "de": "Ich gehe zur Bank.",
     "quelle": "neu",
     "tts": "به بانک می‌رَوَم."
@@ -22094,7 +22094,7 @@
  {
   "id": 3148,
   "fa": "میان",
-  "fin": "miyān",
+  "fin": "mi-yān",
   "de": "zwischen, inmitten",
   "bsp": [
    {
@@ -22149,14 +22149,14 @@
   "bsp": [
    {
     "fa": "همیشه صبح‌ها چای می‌خورم.",
-    "fin": "hamishe sobh-hā chāy mikhoram.",
+    "fin": "hamishe sobh-hā chāy mi-khoram.",
     "de": "Morgens trinke ich immer Tee.",
     "quelle": "neu",
     "tts": "هَمیشه صُبح‌ها چای می‌خورَم."
    },
    {
     "fa": "او همیشه می‌خندد.",
-    "fin": "u hamishe mikhandad.",
+    "fin": "u hamishe mi-khandad.",
     "de": "Er/Sie lacht immer.",
     "quelle": "neu",
     "tts": "او هَمیشه می‌خَندَد."
@@ -22181,7 +22181,7 @@
    },
    {
     "fa": "هر هفته به استخر می‌روم.",
-    "fin": "har hafte be estakhr miravam.",
+    "fin": "har hafte be estakhr mi-ravam.",
     "de": "Jede Woche gehe ich ins Schwimmbad.",
     "quelle": "neu",
     "tts": "هَر هَفته به اِستَخر می‌رَوَم."
@@ -22206,7 +22206,7 @@
    },
    {
     "fa": "پس‌فردا به برلین می‌روم.",
-    "fin": "pasfardā be berlin miravam.",
+    "fin": "pasfardā be berlin mi-ravam.",
     "de": "Übermorgen fahre ich nach Berlin.",
     "quelle": "neu",
     "tts": "پَس‌فَردا به بِرلین می‌رَوَم."
@@ -22224,14 +22224,14 @@
   "bsp": [
    {
     "fa": "صبح‌ها قهوه می‌خورم.",
-    "fin": "sobh-hā ghahve mikhoram.",
+    "fin": "sobh-hā ghahve mi-khoram.",
     "de": "Morgens trinke ich Kaffee.",
     "quelle": "neu",
     "tts": "صُبح‌ها قَهوه می‌خورَم."
    },
    {
     "fa": "صبح‌ها دیر بیدار می‌شوم.",
-    "fin": "sobh-hā dir bidār mishavam.",
+    "fin": "sobh-hā dir bidār mi-shavam.",
     "de": "Morgens stehe ich spät auf.",
     "quelle": "neu",
     "tts": "صُبح‌ها دیر بیدار می‌شَوَم."
@@ -22249,14 +22249,14 @@
   "bsp": [
    {
     "fa": "بعضی وقت‌ها دیر می‌آیم.",
-    "fin": "ba'zi vaght-hā dir miāyam.",
+    "fin": "ba'zi vaght-hā dir mi-āyam.",
     "de": "Manchmal komme ich spät.",
     "quelle": "neu",
     "tts": "بَعضی وَقت‌ها دیر می‌آیَم."
    },
    {
     "fa": "بعضی وقت‌ها پیاده می‌روم.",
-    "fin": "ba'zi vaght-hā piyāde miravam.",
+    "fin": "ba'zi vaght-hā piyāde mi-ravam.",
     "de": "Manchmal gehe ich zu Fuß.",
     "quelle": "neu",
     "tts": "بَعضی وَقت‌ها پِیاده می‌رَوَم."
@@ -22274,14 +22274,14 @@
   "bsp": [
    {
     "fa": "به ندرت تلویزیون می‌بینم.",
-    "fin": "be nodrat televiziyon mibinam.",
+    "fin": "be nodrat televiziyon mi-binam.",
     "de": "Ich sehe selten fern.",
     "quelle": "neu",
     "tts": "به نُدرَت تِلِویزِیون می‌بینَم."
    },
    {
     "fa": "او به ندرت می‌خندد.",
-    "fin": "u be nodrat mikhandad.",
+    "fin": "u be nodrat mi-khandad.",
     "de": "Er/Sie lacht selten.",
     "quelle": "neu",
     "tts": "او به نُدرَت می‌خَندَد."
@@ -22306,7 +22306,7 @@
    },
    {
     "fa": "شنبه‌ها ساعت ده بیدار می‌شوم.",
-    "fin": "shanbe-hā sā'at-e dah bidār mishavam.",
+    "fin": "shanbe-hā sā'at-e dah bidār mi-shavam.",
     "de": "Samstags stehe ich um zehn auf.",
     "quelle": "neu",
     "tts": "شَنبه‌ها ساعَتِ دَه بیدار می‌شَوَم."
@@ -22324,14 +22324,14 @@
   "bsp": [
    {
     "fa": "یک‌شنبه‌ها استراحت می‌کنم.",
-    "fin": "yekshanbe-hā esterāhat mikonam.",
+    "fin": "yekshanbe-hā esterāhat mi-konam.",
     "de": "Sonntags ruhe ich mich aus.",
     "quelle": "neu",
     "tts": "یِک‌شَنبه‌ها اِستِراحَت می‌کُنَم."
    },
    {
     "fa": "یک‌شنبه‌ها به پارک می‌رویم.",
-    "fin": "yekshanbe-hā be pārk miravim.",
+    "fin": "yekshanbe-hā be pārk mi-ravim.",
     "de": "Sonntags gehen wir in den Park.",
     "quelle": "neu",
     "tts": "یِک‌شَنبه‌ها به پارک می‌رَویم."
@@ -22424,7 +22424,7 @@
   "bsp": [
    {
     "fa": "از شنبه تا چهارشنبه کار می‌کنم.",
-    "fin": "az shanbe tā chahārshanbe kār mikonam.",
+    "fin": "az shanbe tā chahārshanbe kār mi-konam.",
     "de": "Von Samstag bis Mittwoch arbeite ich.",
     "quelle": "neu",
     "tts": "اَز شَنبه تا چَهارشَنبه کار می‌کُنَم."
@@ -22503,7 +22503,7 @@
   "bsp": [
    {
     "fa": "ساعت چهار می‌آیم.",
-    "fin": "sā'at-e chahār miāyam.",
+    "fin": "sā'at-e chahār mi-āyam.",
     "de": "Ich komme um vier.",
     "quelle": "neu",
     "tts": "ساعَتِ چَهار می‌آیَم."
@@ -22575,7 +22575,7 @@
   "bsp": [
    {
     "fa": "ساعت هشت بیدار می‌شوم.",
-    "fin": "sā'at-e hasht bidār mishavam.",
+    "fin": "sā'at-e hasht bidār mi-shavam.",
     "de": "Um acht stehe ich auf.",
     "quelle": "neu",
     "tts": "ساعَتِ هَشت بیدار می‌شَوَم."
@@ -22611,7 +22611,7 @@
   "bsp": [
    {
     "fa": "ساعت یازده می‌خوابم.",
-    "fin": "sā'at-e yāzdah mikhābam.",
+    "fin": "sā'at-e yāzdah mi-khābam.",
     "de": "Um elf gehe ich schlafen.",
     "quelle": "neu",
     "tts": "ساعَتِ یازدَه می‌خوابَم."
@@ -22683,7 +22683,7 @@
   "bsp": [
    {
     "fa": "پانزده دقیقه طول می‌کشد.",
-    "fin": "pānzdah daghighe tul mikeshad.",
+    "fin": "pānzdah daghighe tul mi-keshad.",
     "de": "Es dauert fünfzehn Minuten.",
     "quelle": "neu",
     "tts": "پانزدَه دَقیقه طول می‌کِشَد."
@@ -22935,7 +22935,7 @@
   "bsp": [
    {
     "fa": "دویست گرم پنیر می‌خواهم.",
-    "fin": "divist geram panir mikhāham.",
+    "fin": "divist geram panir mi-khāham.",
     "de": "Ich möchte zweihundert Gramm Käse.",
     "quelle": "neu",
     "tts": "دِویست گِرَم پَنیر می‌خواهَم."
@@ -23111,7 +23111,7 @@
    },
    {
     "fa": "او گیتار می‌زند.",
-    "fin": "u gitār mizanad.",
+    "fin": "u gitār mi-zanad.",
     "de": "Er/Sie spielt Gitarre.",
     "quelle": "neu",
     "tts": "او گیتار می‌زَنَد."
@@ -23136,7 +23136,7 @@
   "bsp": [
    {
     "fa": "فارسی می‌آموزم.",
-    "fin": "fārsi miāmuzam.",
+    "fin": "fārsi mi-āmuzam.",
     "de": "Ich lerne Persisch (gehoben).",
     "quelle": "neu",
     "tts": "فارسی می‌آموزَم."
@@ -23161,7 +23161,7 @@
   "bsp": [
    {
     "fa": "به موسیقی گوش می‌دهم.",
-    "fin": "be musighi gush midaham.",
+    "fin": "be musighi gush mi-daham.",
     "de": "Ich höre Musik.",
     "quelle": "neu",
     "tts": "به موسیقی گوش می‌دَهَم."
@@ -23243,7 +23243,7 @@
    },
    {
     "fa": "یک سؤال می‌پرسم.",
-    "fin": "yek so'āl miporsam.",
+    "fin": "yek so'āl mi-porsam.",
     "de": "Ich stelle eine Frage.",
     "quelle": "neu",
     "tts": "یِک سُؤال می‌پُرسَم."
@@ -23318,7 +23318,7 @@
    },
    {
     "fa": "امروز چه می‌پوشی؟",
-    "fin": "emruz che mipushi?",
+    "fin": "emruz che mi-pushi?",
     "de": "Was ziehst du heute an?",
     "quelle": "neu",
     "tts": "اِمروز چه می‌پوشی؟"
@@ -23368,7 +23368,7 @@
    },
    {
     "fa": "او خوب می‌رقصد.",
-    "fin": "u khub miraghsad.",
+    "fin": "u khub mi-raghsad.",
     "de": "Er/Sie tanzt gut.",
     "quelle": "neu",
     "tts": "او خوب می‌رَقصَد."
@@ -23461,7 +23461,7 @@
   "bsp": [
    {
     "fa": "هر صبح می‌دوم.",
-    "fin": "har sobh midavam.",
+    "fin": "har sobh mi-davam.",
     "de": "Jeden Morgen laufe ich.",
     "quelle": "neu",
     "tts": "هَر صُبح می‌دَوَم."

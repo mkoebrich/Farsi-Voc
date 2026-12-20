@@ -32,7 +32,7 @@
   "bsp": [
    {
     "fa": "در عطاری چای گیاهی پیدا می‌شود.",
-    "fin": "dar attāri chāy-e giyāhi peydā mishavad.",
+    "fin": "dar attāri chāy-e giyāhi peydā mi-shavad.",
     "de": "Im Kräuterladen findet man Kräutertee.",
     "quelle": "neu",
     "tts": "دَر عَطاری چای گِیاهی پَیدا می‌شَوَد."
@@ -64,7 +64,7 @@
    },
    {
     "fa": "برنج و روغن را از خواربارفروشی می‌خرم.",
-    "fin": "berenj va roghan rā az khārbār-forushi mikharam.",
+    "fin": "berenj va roghan rā az khārbār-forushi mi-kharam.",
     "de": "Reis und Öl kaufe ich im Lebensmittelgeschäft.",
     "quelle": "neu",
     "tts": "بِرِنج وَ روغَن را اَز خواربارفُروشی می‌خَرَم."
@@ -114,7 +114,7 @@
    },
    {
     "fa": "جمعه‌ها به ماهی‌فروشی می‌روم.",
-    "fin": "jom'e-hā be māhi-forushi miravam.",
+    "fin": "jom'e-hā be māhi-forushi mi-ravam.",
     "de": "Freitags gehe ich zum Fischgeschäft.",
     "quelle": "neu",
     "tts": "جُمعه‌ها به ماهی‌فُروشی می‌رَوَم."
@@ -207,7 +207,7 @@
   "bsp": [
    {
     "fa": "در آب‌میوه‌فروشی آب انار می‌خورم.",
-    "fin": "dar āb-mive-forushi āb-e anār mikhoram.",
+    "fin": "dar āb-mive-forushi āb-e anār mi-khoram.",
     "de": "Im Saftladen trinke ich Granatapfelsaft.",
     "quelle": "neu",
     "tts": "دَر آب‌میوه‌فُروشی آبِ اَنار می‌خورَم."
@@ -257,7 +257,7 @@
   "bsp": [
    {
     "fa": "مرغ تازه را از مرغ‌فروشی می‌خریم.",
-    "fin": "morgh-e tāze rā az morgh-forushi mikharim.",
+    "fin": "morgh-e tāze rā az morgh-forushi mi-kharim.",
     "de": "Frisches Hähnchen kaufen wir im Geflügelladen.",
     "quelle": "neu",
     "tts": "مُرغِ تازه را اَز مُرغ‌فُروشی می‌خَریم."
@@ -314,7 +314,7 @@
    },
    {
     "fa": "عینک‌سازی بعد از ظهر باز می‌شود.",
-    "fin": "eynak-sāzi ba'd az zohr bāz mishavad.",
+    "fin": "eynak-sāzi ba'd az zohr bāz mi-shavad.",
     "de": "Der Optiker öffnet am Nachmittag.",
     "quelle": "neu",
     "tts": "عِینَک‌سازی بَعد اَز ظُهر باز می‌شَوَد."
@@ -357,7 +357,7 @@
   "bsp": [
    {
     "fa": "پدرم هر ماه به سلمانی می‌رود.",
-    "fin": "pedaram har māh be salmāni miravad.",
+    "fin": "pedaram har māh be salmāni mi-ravad.",
     "de": "Mein Vater geht jeden Monat zum Herrenfriseur.",
     "quelle": "neu",
     "tts": "پِدَرَم هَر ماه به سَلمانی می‌رَوَد."
@@ -439,7 +439,7 @@
    },
    {
     "fa": "خیاطی لباس را کوتاه می‌کند.",
-    "fin": "khayyāti lebās rā kutāh mikonad.",
+    "fin": "khayyāti lebās rā kutāh mi-konad.",
     "de": "Die Schneiderei kürzt das Kleid.",
     "quelle": "neu",
     "tts": "خَیاطی لِباس را کوتاه می‌کُنَد."
@@ -489,7 +489,7 @@
    },
    {
     "fa": "قفل‌سازی کلید یدکی می‌سازد.",
-    "fin": "ghofl-sāzi kelid-e yadaki misāzad.",
+    "fin": "ghofl-sāzi kelid-e yadaki mi-sāzad.",
     "de": "Der Schlüsseldienst macht Ersatzschlüssel.",
     "quelle": "neu",
     "tts": "قُفل‌سازی کِلیدِ یَدَکی می‌سازَد."
@@ -557,7 +557,7 @@
   "bsp": [
    {
     "fa": "روزنامه را از روزنامه‌فروشی می‌خرم.",
-    "fin": "ruznāme rā az ruznāme-forushi mikharam.",
+    "fin": "ruznāme rā az ruznāme-forushi mi-kharam.",
     "de": "Ich kaufe die Zeitung am Zeitungsstand.",
     "quelle": "neu",
     "tts": "روزنامه را اَز روزنامه‌فُروشی می‌خَرَم."
@@ -582,7 +582,7 @@
   "bsp": [
    {
     "fa": "در کیوسک بلیت می‌فروشند.",
-    "fin": "dar kiosk belit mifurushand.",
+    "fin": "dar kiosk belit mi-furushand.",
     "de": "Am Kiosk verkaufen sie Fahrkarten.",
     "quelle": "neu",
     "tts": "دَر کیوسک بِلیت می‌فُروشَند."
@@ -689,7 +689,7 @@
    },
    {
     "fa": "لباس‌فروشی ساعت ده باز می‌شود.",
-    "fin": "lebās-forushi sā'at-e dah bāz mishavad.",
+    "fin": "lebās-forushi sā'at-e dah bāz mi-shavad.",
     "de": "Das Bekleidungsgeschäft öffnet um zehn Uhr.",
     "quelle": "neu",
     "tts": "لِباس‌فُروشی ساعَتِ دَه باز می‌شَوَد."
@@ -732,14 +732,14 @@
   "bsp": [
    {
     "fa": "او در زرگری کار می‌کند.",
-    "fin": "u dar zargari kār mikonad.",
+    "fin": "u dar zargari kār mi-konad.",
     "de": "Er/Sie arbeitet in einer Goldschmiede.",
     "quelle": "neu",
     "tts": "او دَر زَرگَری کار می‌کُنَد."
    },
    {
     "fa": "زرگری گردنبند طلا می‌سازد.",
-    "fin": "zargari gardan-band-e talā misāzad.",
+    "fin": "zargari gardan-band-e talā mi-sāzad.",
     "de": "Die Goldschmiede fertigt Goldketten.",
     "quelle": "neu",
     "tts": "زَرگَری گَردَنبَندِ طَلا می‌سازَد."
@@ -807,14 +807,14 @@
   "bsp": [
    {
     "fa": "هر جمعه به بازارچه می‌رویم.",
-    "fin": "har jom'e be bāzārche miravim.",
+    "fin": "har jom'e be bāzārche mi-ravim.",
     "de": "Jeden Freitag gehen wir zum kleinen Basar.",
     "quelle": "neu",
     "tts": "هَر جُمعه به بازارچه می‌رَویم."
    },
    {
     "fa": "در بازارچه صنایع دستی می‌فروشند.",
-    "fin": "dar bāzārche sanāye'-e dasti mifurushand.",
+    "fin": "dar bāzārche sanāye'-e dasti mi-furushand.",
     "de": "Auf dem kleinen Basar verkaufen sie Kunsthandwerk.",
     "quelle": "neu",
     "tts": "دَر بازارچه صَنایِع دَستی می‌فُروشَند."
@@ -839,7 +839,7 @@
    },
    {
     "fa": "آخر هفته به هایپرمارکت می‌رویم.",
-    "fin": "ākhar-e hafte be hāyper-mārket miravim.",
+    "fin": "ākhar-e hafte be hāyper-mārket mi-ravim.",
     "de": "Am Wochenende fahren wir zum Hypermarkt.",
     "quelle": "neu",
     "tts": "آخَرِ هَفته به هایپِرمارکِت می‌رَویم."
@@ -857,7 +857,7 @@
   "bsp": [
    {
     "fa": "این مغازه ساعت نه باز می‌شود.",
-    "fin": "in maghāze sā'at-e noh bāz mishavad.",
+    "fin": "in maghāze sā'at-e noh bāz mi-shavad.",
     "de": "Dieser Laden öffnet um neun Uhr.",
     "quelle": "neu",
     "tts": "این مَغازه ساعَتِ نُه باز می‌شَوَد."
@@ -889,7 +889,7 @@
    },
    {
     "fa": "در این فروشگاه همه‌چیز پیدا می‌شود.",
-    "fin": "dar in forushgāh hame-chiz peydā mishavad.",
+    "fin": "dar in forushgāh hame-chiz peydā mi-shavad.",
     "de": "In diesem Geschäft findet man alles.",
     "quelle": "neu",
     "tts": "دَر این فُروشگاه هَمه‌چیز پَیدا می‌شَوَد."
@@ -1082,7 +1082,7 @@
   "bsp": [
    {
     "fa": "غذای گربه را از پت‌شاپ می‌خرم.",
-    "fin": "ghazā-ye gorbe rā az pet-shāp mikharam.",
+    "fin": "ghazā-ye gorbe rā az pet-shāp mi-kharam.",
     "de": "Das Katzenfutter kaufe ich in der Zoohandlung.",
     "quelle": "neu",
     "tts": "غَذای گُربه را اَز پِت‌شاپ می‌خَرَم."

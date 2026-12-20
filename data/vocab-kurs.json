@@ -7,7 +7,7 @@
   "bsp": [
    {
     "fa": "تو امشب شام چی می‌خوری؟",
-    "fin": "to emshab shām chi mikhori?",
+    "fin": "to emshab shām chi mi-khori?",
     "de": "Was isst du heute Abend zum Abendessen?",
     "quelle": "Kurs",
     "tts": "تو اِمشَب شام چی می‌خوری؟"
@@ -32,14 +32,14 @@
   "bsp": [
    {
     "fa": "من می‌خواهم چیزی بخورم.",
-    "fin": "man mikhāham chizi bekhoram.",
+    "fin": "man mi-khāham chizi bekhoram.",
     "de": "Ich möchte etwas essen.",
     "quelle": "Kurs",
     "tts": "مَن می‌خواهَم چیزی بِخورَم."
    },
    {
     "fa": "چیزی نمی‌خواهم.",
-    "fin": "chizi nemikhāham.",
+    "fin": "chizi nemi-khāham.",
     "de": "Ich möchte nichts.",
     "quelle": "Kurs",
     "tts": "چیزی نِمی‌خواهَم."
@@ -57,14 +57,14 @@
   "bsp": [
    {
     "fa": "من فکر می‌کنم شغل مترجم خیلی سخت است.",
-    "fin": "man fekr mikonam shoghl-e motarjem kheili sakht ast.",
+    "fin": "man fekr mi-konam shoghl-e motarjem kheili sakht ast.",
     "de": "Ich glaube, der Beruf Übersetzer/in ist sehr schwer.",
     "quelle": "Kurs",
     "tts": "مَن فِکر می‌کُنَم شُغلِ مُتَرجِم خَیلی سَخت اَست."
    },
    {
     "fa": "به چی فکر می‌کنی؟",
-    "fin": "be chi fekr mikoni?",
+    "fin": "be chi fekr mi-koni?",
     "de": "Woran denkst du?",
     "quelle": "Kurs",
     "tts": "به چی فِکر می‌کُنی؟"
@@ -157,14 +157,14 @@
   "bsp": [
    {
     "fa": "من از شهر عکس می‌گیرم.",
-    "fin": "man az shahr aks migiram.",
+    "fin": "man az shahr aks mi-giram.",
     "de": "Ich fotografiere die Stadt.",
     "quelle": "Kurs",
     "tts": "مَن اَز شَهر عَکس می‌گیرَم."
    },
    {
     "fa": "آیا می‌خواهیم آخر هفته عکس بگیریم؟",
-    "fin": "āyā mikhāhim ākhar-e hafte aks begirim?",
+    "fin": "āyā mi-khāhim ākhar-e hafte aks begirim?",
     "de": "Wollen wir am Wochenende Fotos machen?",
     "quelle": "Kurs",
     "tts": "آیا می‌خواهیم آخَرِ هَفته عَکس بِگیریم؟"
@@ -364,7 +364,7 @@
    },
    {
     "fa": "بچه‌ها بیرون بازی می‌کنند.",
-    "fin": "bache-hā birun bāzi mikonand.",
+    "fin": "bache-hā birun bāzi mi-konand.",
     "de": "Die Kinder spielen draußen.",
     "quelle": "Kurs",
     "tts": "بَچه‌ها بیرون بازی می‌کُنَند."
@@ -464,7 +464,7 @@
    },
    {
     "fa": "او بیشتر اوقات کتاب می‌خواند.",
-    "fin": "u bishtar oghāt ketāb mikhānad.",
+    "fin": "u bishtar oghāt ketāb mi-khānad.",
     "de": "Er/Sie liest meistens Bücher.",
     "quelle": "Kurs",
     "tts": "او بیشتَر اوقات کِتاب می‌خوانَد."
@@ -514,7 +514,7 @@
    },
    {
     "fa": "در زمستان برف می‌بارد.",
-    "fin": "dar zemestān barf mibārad.",
+    "fin": "dar zemestān barf mi-bārad.",
     "de": "Im Winter schneit es.",
     "quelle": "Kurs",
     "tts": "دَر زِمِستان بَرف می‌بارَد."
@@ -539,7 +539,7 @@
    },
    {
     "fa": "تابستان به دریا می‌رویم.",
-    "fin": "tābestān be daryā miravim.",
+    "fin": "tābestān be daryā mi-ravim.",
     "de": "Im Sommer fahren wir ans Meer.",
     "quelle": "Kurs",
     "tts": "تابِستان به دَریا می‌رَویم."
@@ -564,7 +564,7 @@
    },
    {
     "fa": "در بهار گل‌ها باز می‌شوند.",
-    "fin": "dar bahār gol-hā bāz mishavand.",
+    "fin": "dar bahār gol-hā bāz mi-shavand.",
     "de": "Im Frühling blühen die Blumen auf.",
     "quelle": "Kurs",
     "tts": "دَر بَهار گُل‌ها باز می‌شَوَند."
@@ -582,7 +582,7 @@
   "bsp": [
    {
     "fa": "پاییز باران می‌بارد.",
-    "fin": "pāyiz bārān mibārad.",
+    "fin": "pāyiz bārān mi-bārad.",
     "de": "Im Herbst regnet es.",
     "quelle": "Kurs",
     "tts": "پاییز باران می‌بارَد."
@@ -607,7 +607,7 @@
   "bsp": [
    {
     "fa": "دوشنبه‌ها به کلاس فارسی می‌روم.",
-    "fin": "doshanbe-hā be kelās-e fārsi miravam.",
+    "fin": "doshanbe-hā be kelās-e fārsi mi-ravam.",
     "de": "Montags gehe ich zum Persischkurs.",
     "quelle": "Kurs",
     "tts": "دوشَنبه‌ها به کِلاسِ فارسی می‌رَوَم."
@@ -632,14 +632,14 @@
   "bsp": [
    {
     "fa": "سه‌شنبه کار می‌کنم.",
-    "fin": "seshanbe kār mikonam.",
+    "fin": "seshanbe kār mi-konam.",
     "de": "Am Dienstag arbeite ich.",
     "quelle": "Kurs",
     "tts": "سه‌شَنبه کار می‌کُنَم."
    },
    {
     "fa": "سه‌شنبه‌ها ورزش می‌کنم.",
-    "fin": "seshanbe-hā varzesh mikonam.",
+    "fin": "seshanbe-hā varzesh mi-konam.",
     "de": "Dienstags treibe ich Sport.",
     "quelle": "Kurs",
     "tts": "سه‌شَنبه‌ها وَرزِش می‌کُنَم."
@@ -657,7 +657,7 @@
   "bsp": [
    {
     "fa": "چهارشنبه به بازار می‌روم.",
-    "fin": "chahārshanbe be bāzār miravam.",
+    "fin": "chahārshanbe be bāzār mi-ravam.",
     "de": "Am Mittwoch gehe ich zum Basar.",
     "quelle": "Kurs",
     "tts": "چَهارشَنبه به بازار می‌رَوَم."
@@ -682,7 +682,7 @@
   "bsp": [
    {
     "fa": "پنج‌شنبه به دانشگاه نمی‌روم.",
-    "fin": "panjshanbe be dāneshgāh nemiravam.",
+    "fin": "panjshanbe be dāneshgāh nemi-ravam.",
     "de": "Am Donnerstag gehe ich nicht zur Universität.",
     "quelle": "Kurs",
     "tts": "پَنج‌شَنبه به دانِشگاه نِمی‌رَوَم."
@@ -714,7 +714,7 @@
    },
    {
     "fa": "جمعه‌ها به بازارچه می‌رویم.",
-    "fin": "jom'e-hā be bāzārche miravim.",
+    "fin": "jom'e-hā be bāzārche mi-ravim.",
     "de": "Freitags gehen wir zum kleinen Basar.",
     "quelle": "Kurs",
     "tts": "جُمعه‌ها به بازارچه می‌رَویم."
@@ -757,7 +757,7 @@
   "bsp": [
    {
     "fa": "آخر هفته پیک‌نیک می‌رویم.",
-    "fin": "ākhar-e hafte pik-nik miravim.",
+    "fin": "ākhar-e hafte pik-nik mi-ravim.",
     "de": "Am Wochenende machen wir ein Picknick.",
     "quelle": "Kurs",
     "tts": "آخَرِ هَفته پیک‌نیک می‌رَویم."
@@ -782,14 +782,14 @@
   "bsp": [
    {
     "fa": "تو دوشنبه‌ها به کلاس فارسی می‌روی؟",
-    "fin": "to doshanbe-hā be kelās-e fārsi miravi?",
+    "fin": "to doshanbe-hā be kelās-e fārsi mi-ravi?",
     "de": "Gehst du montags zum Persischkurs?",
     "quelle": "Kurs",
     "tts": "تو دوشَنبه‌ها به کِلاسِ فارسی می‌رَوی؟"
    },
    {
     "fa": "ما در کلاس فارسی یاد می‌گیریم.",
-    "fin": "mā dar kelās fārsi yād migirim.",
+    "fin": "mā dar kelās fārsi yād mi-girim.",
     "de": "Wir lernen im Kurs Persisch.",
     "quelle": "Kurs",
     "tts": "ما دَر کِلاس فارسی یاد می‌گیریم."
@@ -807,14 +807,14 @@
   "bsp": [
    {
     "fa": "مادرم هیچ روزی کار نمی‌کند!",
-    "fin": "mādaram hich ruzi kār nemikonad!",
+    "fin": "mādaram hich ruzi kār nemi-konad!",
     "de": "Meine Mutter arbeitet an keinem Tag!",
     "quelle": "Kurs",
     "tts": "مادَرَم هیچ روزی کار نِمی‌کُنَد!"
    },
    {
     "fa": "من هیچ وقت دیر نمی‌آیم.",
-    "fin": "man hich vaght dir nemiāyam.",
+    "fin": "man hich vaght dir nemi-āyam.",
     "de": "Ich komme nie zu spät.",
     "quelle": "Kurs",
     "tts": "مَن هیچ وَقت دیر نِمی‌آیَم."
@@ -832,7 +832,7 @@
   "bsp": [
    {
     "fa": "چند روز در هفته کار می‌کنی؟",
-    "fin": "chand ruz dar hafte kār mikoni?",
+    "fin": "chand ruz dar hafte kār mi-koni?",
     "de": "An wie vielen Tagen pro Woche arbeitest du?",
     "quelle": "Kurs",
     "tts": "چَند روز دَر هَفته کار می‌کُنی؟"
@@ -857,14 +857,14 @@
   "bsp": [
    {
     "fa": "بعضی وقت‌ها کار می‌کنم.",
-    "fin": "ba'zi vaght-hā kār mikonam.",
+    "fin": "ba'zi vaght-hā kār mi-konam.",
     "de": "Manchmal arbeite ich.",
     "quelle": "Kurs",
     "tts": "بَعضی وَقت‌ها کار می‌کُنَم."
    },
    {
     "fa": "بعضی از دوستانم در برلین زندگی می‌کنند.",
-    "fin": "ba'zi az dustānam dar berlin zendegi mikonand.",
+    "fin": "ba'zi az dustānam dar berlin zendegi mi-konand.",
     "de": "Manche meiner Freunde leben in Berlin.",
     "quelle": "Kurs",
     "tts": "بَعضی اَز دوستانَم دَر بِرلین زِندِگی می‌کُنَند."
@@ -907,14 +907,14 @@
   "bsp": [
    {
     "fa": "برای اینکه خسته‌ام زود می‌خوابم.",
-    "fin": "barāye inke khasteam zud mikhābam.",
+    "fin": "barāye inke khasteam zud mi-khābam.",
     "de": "Weil ich müde bin, schlafe ich früh.",
     "quelle": "Kurs",
     "tts": "بَرایِ اینکه خَسته‌اَم زود می‌خوابَم."
    },
    {
     "fa": "فارسی یاد می‌گیرم برای اینکه به ایران سفر کنم.",
-    "fin": "fārsi yād migiram barāye inke be irān safar konam.",
+    "fin": "fārsi yād mi-giram barāye inke be irān safar konam.",
     "de": "Ich lerne Persisch, damit ich nach Iran reisen kann.",
     "quelle": "Kurs",
     "tts": "فارسی یاد می‌گیرَم بَرایِ اینکه به ایران سَفَر کُنَم."
@@ -939,7 +939,7 @@
    },
    {
     "fa": "امروز کت می‌پوشم، زیرا هوا سرد است.",
-    "fin": "emruz kot mipusham, zirā havā sard ast.",
+    "fin": "emruz kot mi-pusham, zirā havā sard ast.",
     "de": "Heute ziehe ich ein Jackett an, denn es ist kalt.",
     "quelle": "Kurs",
     "tts": "امروز کُت می‌پوشَم، زیرا هَوا سَرد اَست."
@@ -957,14 +957,14 @@
   "bsp": [
    {
     "fa": "تو امشب سالاد شیرازی می‌خوری؟",
-    "fin": "to emshab sālād-e shirāzi mikhori?",
+    "fin": "to emshab sālād-e shirāzi mi-khori?",
     "de": "Isst du heute Abend Shirazi-Salat?",
     "quelle": "Kurs",
     "tts": "تو اِمشَب سالادِ شیرازی می‌خوری؟"
    },
    {
     "fa": "مادرم سالاد شیرازی درست می‌کند.",
-    "fin": "mādaram sālād-e shirāzi dorost mikonad.",
+    "fin": "mādaram sālād-e shirāzi dorost mi-konad.",
     "de": "Meine Mutter macht Shirazi-Salat.",
     "quelle": "Kurs",
     "tts": "مادَرَم سالادِ شیرازی دُرُست می‌کُنَد."
@@ -989,7 +989,7 @@
    },
    {
     "fa": "فعل در آخر جمله می‌آید.",
-    "fin": "fe'l dar ākhar-e jomle miāyad.",
+    "fin": "fe'l dar ākhar-e jomle mi-āyad.",
     "de": "Das Verb steht am Ende des Satzes.",
     "quelle": "Kurs",
     "tts": "فِعل دَر آخَرِ جُمله می‌آیَد."
@@ -1014,7 +1014,7 @@
    },
    {
     "fa": "او در گذشته در تهران زندگی می‌کرد.",
-    "fin": "u dar gozashte dar tehrān zendegi mikard.",
+    "fin": "u dar gozashte dar tehrān zendegi mi-kard.",
     "de": "Früher lebte er/sie in Teheran.",
     "quelle": "Kurs",
     "tts": "او دَر گُذَشته دَر تِهران زِندِگی می‌کَرد."
@@ -1064,7 +1064,7 @@
    },
    {
     "fa": "پرنده می‌پرد.",
-    "fin": "parande mipared.",
+    "fin": "parande mi-pared.",
     "de": "Der Vogel fliegt.",
     "quelle": "Kurs",
     "tts": "پَرَنده می‌پَرِد."
@@ -1089,7 +1089,7 @@
    },
    {
     "fa": "تو کی به خانه می‌آیی؟",
-    "fin": "to ki be khāne miāyi?",
+    "fin": "to ki be khāne mi-āyi?",
     "de": "Wann kommst du nach Hause?",
     "quelle": "Kurs",
     "tts": "تو کی به خانه می‌آیی؟"
@@ -1139,7 +1139,7 @@
    },
    {
     "fa": "فارسی یاد می‌گیرم به این دلیل که به ایران علاقه دارم.",
-    "fin": "fārsi yād migiram be in dalil ke be irān alāghe dāram.",
+    "fin": "fārsi yād mi-giram be in dalil ke be irān alāghe dāram.",
     "de": "Ich lerne Persisch, weil ich mich für den Iran interessiere.",
     "quelle": "Kurs",
     "tts": "فارسی یاد می‌گیرَم به این دَلیل که به ایران عَلاقه دارَم."
@@ -1157,7 +1157,7 @@
   "bsp": [
    {
     "fa": "امروز باران می‌بارد.",
-    "fin": "emruz bārān mibārad.",
+    "fin": "emruz bārān mi-bārad.",
     "de": "Heute regnet es.",
     "quelle": "Kurs",
     "tts": "اِمروز باران می‌بارَد."
@@ -1189,7 +1189,7 @@
    },
    {
     "fa": "من هر صبح قهوه می‌خورم.",
-    "fin": "man har sobh ghahve mikhoram.",
+    "fin": "man har sobh ghahve mi-khoram.",
     "de": "Ich trinke jeden Morgen Kaffee.",
     "quelle": "Kurs",
     "tts": "مَن هَر صُبح قَهوه می‌خورَم."
@@ -1207,7 +1207,7 @@
   "bsp": [
    {
     "fa": "وقتی که بچه بودم، هر روز فوتبال بازی می‌کردم.",
-    "fin": "vaghti ke bache budam, har ruz futbāl bāzi mikardam.",
+    "fin": "vaghti ke bache budam, har ruz futbāl bāzi mi-kardam.",
     "de": "Als ich Kind war, habe ich jeden Tag Fußball gespielt.",
     "quelle": "Kurs",
     "tts": "وَقتی که بَچه بودَم، هَر روز فوتبال بازی می‌کَردَم."
@@ -1232,7 +1232,7 @@
   "bsp": [
    {
     "fa": "وقتی که بچه بودم، هر روز فیلم می‌دیدم.",
-    "fin": "vaghti ke bache budam, har ruz film mididam.",
+    "fin": "vaghti ke bache budam, har ruz film mi-didam.",
     "de": "Als ich Kind war, habe ich jeden Tag Filme gesehen.",
     "quelle": "Kurs",
     "tts": "وَقتی که بَچه بودَم، هَر روز فیلم می‌دیدَم."
@@ -1257,7 +1257,7 @@
   "bsp": [
    {
     "fa": "وقتی که بچه بودم، هر روز پلو و ماست می‌خوردم.",
-    "fin": "vaghti ke bache budam, har ruz polo va māst mikhordam.",
+    "fin": "vaghti ke bache budam, har ruz polo va māst mi-khordam.",
     "de": "Als ich Kind war, habe ich jeden Tag Reis und Joghurt gegessen.",
     "quelle": "Kurs",
     "tts": "وَقتی که بَچه بودَم، هَر روز پُلو وَ ماست می‌خوردَم."
@@ -1432,7 +1432,7 @@
   "bsp": [
    {
     "fa": "دندان‌هایم را مسواک می‌زنم.",
-    "fin": "dandān-hāyam rā mesvāk mizanam.",
+    "fin": "dandān-hāyam rā mesvāk mi-zanam.",
     "de": "Ich putze mir die Zähne.",
     "quelle": "Kurs",
     "tts": "دَندان‌هایَم را مِسواک می‌زَنَم."
@@ -1482,7 +1482,7 @@
   "bsp": [
    {
     "fa": "ماست با میوه‌ی تازه می‌خورم.",
-    "fin": "māst bā mive-ye tāze mikhoram.",
+    "fin": "māst bā mive-ye tāze mi-khoram.",
     "de": "Ich esse Joghurt mit frischem Obst.",
     "quelle": "Kurs",
     "tts": "ماست با میوه‌ی تازه می‌خورَم."
@@ -1507,7 +1507,7 @@
   "bsp": [
    {
     "fa": "هندی‌ها در هند چه زبانی صحبت می‌کنند؟",
-    "fin": "hendi-hā dar hend che zabāni sohbat mikonand?",
+    "fin": "hendi-hā dar hend che zabāni sohbat mi-konand?",
     "de": "Welche Sprache sprechen Inder in Indien?",
     "quelle": "Kurs",
     "tts": "هِندی‌ها دَر هِند چه زَبانی صُحبَت می‌کُنَند؟"
@@ -1532,7 +1532,7 @@
   "bsp": [
    {
     "fa": "نروژی‌ها در نروژ به چه زبانی صحبت می‌کنند؟",
-    "fin": "norvezhi-hā dar norvezh be che zabāni sohbat mikonand?",
+    "fin": "norvezhi-hā dar norvezh be che zabāni sohbat mi-konand?",
     "de": "In welcher Sprache sprechen Norweger in Norwegen?",
     "quelle": "Kurs",
     "tts": "نُروِژی‌ها دَر نُروِژ به چه زَبانی صُحبَت می‌کُنَند؟"
@@ -1557,14 +1557,14 @@
   "bsp": [
    {
     "fa": "۵ سال در برلین زندگی کردم و حالا در زوریخ زندگی می‌کنم.",
-    "fin": "panj sāl dar berlin zendegi kardam va hālā dar zurikh zendegi mikonam.",
+    "fin": "panj sāl dar berlin zendegi kardam va hālā dar zurikh zendegi mi-konam.",
     "de": "Ich habe 5 Jahre in Berlin gelebt und lebe jetzt in Zürich.",
     "quelle": "Kurs",
     "tts": "۵ سال دَر بِرلین زِندِگی کَردَم وَ حالا دَر زوریخ زِندِگی می‌کُنَم."
    },
    {
     "fa": "حالا چه کار می‌کنی؟",
-    "fin": "hālā che kār mikoni?",
+    "fin": "hālā che kār mi-koni?",
     "de": "Was machst du jetzt?",
     "quelle": "Kurs",
     "tts": "حالا چه کار می‌کُنی؟"
@@ -1782,7 +1782,7 @@
   "bsp": [
    {
     "fa": "او در مونیخ زندگی می‌کند.",
-    "fin": "u dar munikh zendegi mikonad.",
+    "fin": "u dar munikh zendegi mi-konad.",
     "de": "Er/Sie lebt in München.",
     "quelle": "Kurs",
     "tts": "او دَر مونیخ زِندِگی می‌کُنَد."
@@ -1932,7 +1932,7 @@
   "bsp": [
    {
     "fa": "داداشم در برلین زندگی می‌کند.",
-    "fin": "dādāsham dar berlin zendegi mikonad.",
+    "fin": "dādāsham dar berlin zendegi mi-konad.",
     "de": "Mein Bruder lebt in Berlin.",
     "quelle": "Kurs",
     "tts": "داداشَم دَر بِرلین زِندِگی می‌کُنَد."
@@ -1964,7 +1964,7 @@
    },
    {
     "fa": "زن عمو در شیراز زندگی می‌کند.",
-    "fin": "zan-amu dar shirāz zendegi mikonad.",
+    "fin": "zan-amu dar shirāz zendegi mi-konad.",
     "de": "Die Frau des Onkels lebt in Schiras.",
     "quelle": "Kurs",
     "tts": "زَن عَمو دَر شیراز زِندِگی می‌کُنَد."
@@ -2057,7 +2057,7 @@
   "bsp": [
    {
     "fa": "خواهر بزرگ‌ترم در برلین زندگی می‌کند.",
-    "fin": "khāhar-e bozorg-taram dar berlin zendegi mikonad.",
+    "fin": "khāhar-e bozorg-taram dar berlin zendegi mi-konad.",
     "de": "Meine ältere Schwester lebt in Berlin.",
     "quelle": "Kurs",
     "tts": "خواهَرِ بُزُرگ‌تَرَم دَر بِرلین زِندِگی می‌کُنَد."
@@ -2102,12 +2102,12 @@
  {
   "id": 4185,
   "fa": "چه کار می‌کنی؟",
-  "fin": "che kār mikoni?",
+  "fin": "che kār mi-koni?",
   "de": "Was machst du (gerade)? Was hast du vor?",
   "bsp": [
    {
     "fa": "تو چه کار می‌کنی؟",
-    "fin": "to che kār mikoni?",
+    "fin": "to che kār mi-koni?",
     "de": "Was machst du gerade?",
     "quelle": "Kurs",
     "tts": "تو چه کار می‌کُنی؟"
@@ -2139,7 +2139,7 @@
    },
    {
     "fa": "مشاور اقتصادی در یک شرکت کار می‌کند.",
-    "fin": "moshāver-e eghtesādi dar yek sherkat kār mikonad.",
+    "fin": "moshāver-e eghtesādi dar yek sherkat kār mi-konad.",
     "de": "Der Wirtschaftsberater arbeitet in einer Firma.",
     "quelle": "Kurs",
     "tts": "مُشاوِرِ اِقتِصادی دَر یِک شِرکَت کار می‌کُنَد."
@@ -2189,7 +2189,7 @@
    },
    {
     "fa": "او بیشتر از من کار می‌کند.",
-    "fin": "u bishtar az man kār mikonad.",
+    "fin": "u bishtar az man kār mi-konad.",
     "de": "Er/Sie arbeitet mehr als ich.",
     "quelle": "Kurs",
     "tts": "او بیشتَر اَز مَن کار می‌کُنَد."
@@ -2232,14 +2232,14 @@
   "bsp": [
    {
     "fa": "تو امسال کریسمس سفر می‌کنی؟",
-    "fin": "to emsāl kerismas safar mikoni?",
+    "fin": "to emsāl kerismas safar mi-koni?",
     "de": "Reist du dieses Jahr zu Weihnachten?",
     "quelle": "Kurs",
     "tts": "تو اِمسال کِریسمَس سَفَر می‌کُنی؟"
    },
    {
     "fa": "من زیاد سفر می‌کنم.",
-    "fin": "man ziyād safar mikonam.",
+    "fin": "man ziyād safar mi-konam.",
     "de": "Ich reise viel.",
     "quelle": "Kurs",
     "tts": "مَن زِیاد سَفَر می‌کُنَم."
@@ -2257,7 +2257,7 @@
   "bsp": [
    {
     "fa": "تو امسال کریسمس به سفر خارجی می‌روی؟",
-    "fin": "to emsāl kerismas be safar-e khāreji miravi?",
+    "fin": "to emsāl kerismas be safar-e khāreji mi-ravi?",
     "de": "Machst du dieses Jahr zu Weihnachten eine Auslandsreise?",
     "quelle": "Kurs",
     "tts": "تو اِمسال کِریسمَس به سَفَرِ خارِجی می‌رَوی؟"
@@ -2282,14 +2282,14 @@
   "bsp": [
    {
     "fa": "تو امسال کریسمس به تعطیلات می‌روی؟",
-    "fin": "to emsāl kerismas be ta'tilāt miravi?",
+    "fin": "to emsāl kerismas be ta'tilāt mi-ravi?",
     "de": "Fährst du dieses Jahr zu Weihnachten in den Urlaub?",
     "quelle": "Kurs",
     "tts": "تو اِمسال کِریسمَس به تَعطیلات می‌رَوی؟"
    },
    {
     "fa": "ما در تابستان به تعطیلات می‌رویم.",
-    "fin": "mā dar tābestān be ta'tilāt miravim.",
+    "fin": "mā dar tābestān be ta'tilāt mi-ravim.",
     "de": "Im Sommer fahren wir in den Urlaub.",
     "quelle": "Kurs",
     "tts": "ما دَر تابِستان به تَعطیلات می‌رَویم."
@@ -2314,7 +2314,7 @@
    },
    {
     "fa": "شما کجا زندگی می‌کنید؟",
-    "fin": "shomā kojā zendegi mikonid?",
+    "fin": "shomā kojā zendegi mi-konid?",
     "de": "Wo wohnen Sie?",
     "quelle": "Kurs",
     "tts": "شُما کُجا زِندِگی می‌کُنید؟"
@@ -2332,14 +2332,14 @@
   "bsp": [
    {
     "fa": "تو به کجا می‌روی؟",
-    "fin": "to be kojā miravi?",
+    "fin": "to be kojā mi-ravi?",
     "de": "Wohin gehst du?",
     "quelle": "Kurs",
     "tts": "تو به کُجا می‌رَوی؟"
    },
    {
     "fa": "امروز به کجا می‌رویم؟",
-    "fin": "emruz be kojā miravim?",
+    "fin": "emruz be kojā mi-ravim?",
     "de": "Wohin gehen wir heute?",
     "quelle": "Kurs",
     "tts": "اِمروز به کُجا می‌رَویم؟"
@@ -2382,7 +2382,7 @@
   "bsp": [
    {
     "fa": "تو چطور فارسی یاد می‌گیری؟",
-    "fin": "to chetor fārsi yād migiri?",
+    "fin": "to chetor fārsi yād mi-giri?",
     "de": "Wie lernst du Persisch?",
     "quelle": "Kurs",
     "tts": "تو چِطور فارسی یاد می‌گیری؟"
@@ -2414,7 +2414,7 @@
    },
    {
     "fa": "این کار چگونه انجام می‌شود؟",
-    "fin": "in kār chegune anjām mishavad?",
+    "fin": "in kār chegune anjām mi-shavad?",
     "de": "Wie wird diese Arbeit erledigt?",
     "quelle": "Kurs",
     "tts": "این کار چِگونه اَنجام می‌شَوَد؟"
@@ -2557,7 +2557,7 @@
   "bsp": [
    {
     "fa": "برای صبحانه املت گوجه می‌خورم.",
-    "fin": "barāye sobhāne omlet-e gowje mikhoram.",
+    "fin": "barāye sobhāne omlet-e gowje mi-khoram.",
     "de": "Zum Frühstück esse ich Tomaten-Omelett.",
     "quelle": "Kurs",
     "tts": "بَرایِ صُبحانه اُملِتِ گَوجه می‌خورَم."
@@ -2739,7 +2739,7 @@
    },
    {
     "fa": "ساعت نه باز می‌شود.",
-    "fin": "sā'at-e noh bāz mishavad.",
+    "fin": "sā'at-e noh bāz mi-shavad.",
     "de": "Um neun Uhr öffnet es.",
     "quelle": "Kurs",
     "tts": "ساعَتِ نُه باز می‌شَوَد."
@@ -2782,14 +2782,14 @@
   "bsp": [
    {
     "fa": "او در دانشگاه درس می‌دهد.",
-    "fin": "u dar dāneshgāh dars midahad.",
+    "fin": "u dar dāneshgāh dars mi-dahad.",
     "de": "Er/Sie unterrichtet an der Universität.",
     "quelle": "Kurs",
     "tts": "او دَر دانِشگاه دَرس می‌دَهَد."
    },
    {
     "fa": "من فارسی تدریس می‌کنم.",
-    "fin": "man fārsi tadris mikonam.",
+    "fin": "man fārsi tadris mi-konam.",
     "de": "Ich unterrichte Persisch.",
     "quelle": "Kurs",
     "tts": "مَن فارسی تَدریس می‌کُنَم."
@@ -2814,7 +2814,7 @@
    },
    {
     "fa": "او به کلاس رقص می‌رود.",
-    "fin": "u be kelās-e raghs miravad.",
+    "fin": "u be kelās-e raghs mi-ravad.",
     "de": "Er/Sie geht zum Tanzkurs.",
     "quelle": "Kurs",
     "tts": "او به کِلاسِ رَقص می‌رَوَد."
@@ -2832,14 +2832,14 @@
   "bsp": [
    {
     "fa": "اگر در برلین بودم، به کلاس تو می‌آمدم.",
-    "fin": "agar dar berlin budam, be kelās-e to miāmadam.",
+    "fin": "agar dar berlin budam, be kelās-e to mi-āmadam.",
     "de": "Wenn ich in Berlin wäre, würde ich in deinen Kurs kommen.",
     "quelle": "Kurs",
     "tts": "اَگَر دَر بِرلین بودَم، به کِلاسِ تو می‌آمَدَم."
    },
    {
     "fa": "اگر وقت داشته باشم، می‌آیم.",
-    "fin": "agar vaght dāshte bāsham, miāyam.",
+    "fin": "agar vaght dāshte bāsham, mi-āyam.",
     "de": "Wenn ich Zeit habe, komme ich.",
     "quelle": "Kurs",
     "tts": "اَگَر وَقت داشته باشَم، می‌آیَم."
@@ -2864,7 +2864,7 @@
    },
    {
     "fa": "یک کیلو سیب می‌خواهم.",
-    "fin": "yek kilo sib mikhāham.",
+    "fin": "yek kilo sib mi-khāham.",
     "de": "Ich möchte ein Kilo Äpfel.",
     "quelle": "Kurs",
     "tts": "یِک کیلو سیب می‌خواهَم."
@@ -2882,7 +2882,7 @@
   "bsp": [
    {
     "fa": "من آخر هفته خرید می‌کنم.",
-    "fin": "man ākhar-e hafte kharid mikonam.",
+    "fin": "man ākhar-e hafte kharid mi-konam.",
     "de": "Am Wochenende gehe ich einkaufen.",
     "quelle": "Kurs",
     "tts": "مَن آخَرِ هَفته خَرید می‌کُنَم."
@@ -2932,7 +2932,7 @@
   "bsp": [
    {
     "fa": "مواد غذایی را از سوپرمارکت می‌خرم.",
-    "fin": "mavād-e ghazāyi rā az supermārket mikharam.",
+    "fin": "mavād-e ghazāyi rā az supermārket mi-kharam.",
     "de": "Lebensmittel kaufe ich im Supermarkt.",
     "quelle": "Kurs",
     "tts": "مَوادِ غَذایی را اَز سوپِرمارکِت می‌خَرَم."
@@ -3082,7 +3082,7 @@
   "bsp": [
    {
     "fa": "قبلاً در تهران زندگی می‌کردم.",
-    "fin": "ghablan dar tehrān zendegi mikardam.",
+    "fin": "ghablan dar tehrān zendegi mi-kardam.",
     "de": "Früher habe ich in Teheran gewohnt.",
     "quelle": "Kurs",
     "tts": "قَبلاً دَر تِهران زِندِگی می‌کَردَم."
@@ -3132,7 +3132,7 @@
   "bsp": [
    {
     "fa": "او خوب آواز می‌خواند.",
-    "fin": "u khub āvāz mikhānad.",
+    "fin": "u khub āvāz mi-khānad.",
     "de": "Er/Sie singt gut.",
     "quelle": "Kurs",
     "tts": "او خوب آواز می‌خوانَد."
@@ -3189,7 +3189,7 @@
    },
    {
     "fa": "چه شکلاتی می‌خواهید؟",
-    "fin": "che shokolāti mikhāhid?",
+    "fin": "che shokolāti mi-khāhid?",
     "de": "Welche Schokolade möchten Sie?",
     "quelle": "Kurs",
     "tts": "چه شُکُلاتی می‌خواهید؟"
@@ -3239,7 +3239,7 @@
    },
    {
     "fa": "یک شکلات پسته‌ای می‌خواهم.",
-    "fin": "yek shokolāt-e peste'i mikhāham.",
+    "fin": "yek shokolāt-e peste'i mi-khāham.",
     "de": "Ich möchte eine Pistazienschokolade.",
     "quelle": "Kurs",
     "tts": "یِک شُکُلاتِ پِسته‌ای می‌خواهَم."
@@ -3789,7 +3789,7 @@
    },
    {
     "fa": "نمی‌دانم چه بکنم.",
-    "fin": "nemidānam che bokonam.",
+    "fin": "nemi-dānam che bokonam.",
     "de": "Ich weiß nicht, was ich tun soll.",
     "quelle": "Kurs",
     "tts": "نَمی‌دانَم چِه بِکُنَم."
@@ -3839,7 +3839,7 @@
    },
    {
     "fa": "می‌خواهیم با هم بخوانیم.",
-    "fin": "mikhāhim bā ham bekhānim.",
+    "fin": "mi-khāhim bā ham bekhānim.",
     "de": "Wir möchten zusammen singen.",
     "quelle": "Kurs",
     "tts": "می‌خواهیم با هَم بِخوانیم."
@@ -3902,19 +3902,19 @@
  {
   "id": 4257,
   "fa": "می‌خوردم",
-  "fin": "mikhordam",
+  "fin": "mi-khordam",
   "de": "ich aß (immer) (Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که من بچه بودم، هر روز بستنی می‌خوردم.",
-    "fin": "vaghti ke man bache budam, har ruz bastani mikhordam.",
+    "fin": "vaghti ke man bache budam, har ruz bastani mi-khordam.",
     "de": "Als ich Kind war, habe ich jeden Tag Eis gegessen.",
     "quelle": "Kurs",
     "tts": "وَقتی که مَن بَچه بودَم، هَر روز بَستَنی می‌خوردَم."
    },
    {
     "fa": "وقتی که بچه بودم، هر روز پلو و ماست می‌خوردم.",
-    "fin": "vaghti ke bache budam, har ruz polo va māst mikhordam.",
+    "fin": "vaghti ke bache budam, har ruz polo va māst mi-khordam.",
     "de": "Als ich Kind war, habe ich jeden Tag Reis und Joghurt gegessen.",
     "quelle": "Kurs",
     "tts": "وَقتی که بَچه بودَم، هَر روز پُلو وَ ماست می‌خوردَم."
@@ -3927,19 +3927,19 @@
  {
   "id": 4258,
   "fa": "می‌کردم",
-  "fin": "mikardam",
+  "fin": "mi-kardam",
   "de": "ich machte (immer) (Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که من بچه بودم، هر آخر هفته فوتبال بازی می‌کردم.",
-    "fin": "vaghti ke man bache budam, har ākhar-e hafte futbāl bāzi mikardam.",
+    "fin": "vaghti ke man bache budam, har ākhar-e hafte futbāl bāzi mi-kardam.",
     "de": "Als ich Kind war, habe ich jedes Wochenende Fußball gespielt.",
     "quelle": "Kurs",
     "tts": "وَقتی که مَن بَچه بودَم، هَر آخَرِ هَفته فوتبال بازی می‌کَردَم."
    },
    {
     "fa": "وقتی که من بچه بودم، دوچرخه‌سواری می‌کردم.",
-    "fin": "vaghti ke man bache budam, docharkhe-savāri mikardam.",
+    "fin": "vaghti ke man bache budam, docharkhe-savāri mi-kardam.",
     "de": "Als ich Kind war, bin ich Rad gefahren.",
     "quelle": "Kurs",
     "tts": "وَقتی که مَن بَچه بودَم، دوچَرخه‌سَواری می‌کَردَم."
@@ -3952,19 +3952,19 @@
  {
   "id": 4259,
   "fa": "می‌دیدم",
-  "fin": "mididam",
+  "fin": "mi-didam",
   "de": "ich sah (immer) (Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که من بچه بودم، هر روز مادربزرگم را می‌دیدم.",
-    "fin": "vaghti ke man bache budam, har ruz mādarbozorgam rā mididam.",
+    "fin": "vaghti ke man bache budam, har ruz mādarbozorgam rā mi-didam.",
     "de": "Als ich Kind war, habe ich jeden Tag meine Großmutter gesehen.",
     "quelle": "Kurs",
     "tts": "وَقتی که مَن بَچه بودَم، هَر روز مادَربُزُرگَم را می‌دیدَم."
    },
    {
     "fa": "هر روز فیلم می‌دیدم.",
-    "fin": "har ruz film mididam.",
+    "fin": "har ruz film mi-didam.",
     "de": "Jeden Tag habe ich Filme gesehen.",
     "quelle": "Kurs",
     "tts": "هَر روز فیلم می‌دیدَم."
@@ -3977,19 +3977,19 @@
  {
   "id": 4260,
   "fa": "می‌رفتم",
-  "fin": "miraftam",
+  "fin": "mi-raftam",
   "de": "ich ging (immer) (Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که بچه بودم، همیشه از درخت بالا می‌رفتم.",
-    "fin": "vaghti ke bache budam, hamishe az derakht bālā miraftam.",
+    "fin": "vaghti ke bache budam, hamishe az derakht bālā mi-raftam.",
     "de": "Als ich Kind war, bin ich immer auf Bäume geklettert.",
     "quelle": "Kurs",
     "tts": "وَقتی که بَچه بودَم، هَمیشه اَز دِرَخت بالا می‌رَفتَم."
    },
    {
     "fa": "هر روز بعد از مدرسه به مغازه‌مان می‌رفتم.",
-    "fin": "har ruz ba'd az madrese be maghāze-mān miraftam.",
+    "fin": "har ruz ba'd az madrese be maghāze-mān mi-raftam.",
     "de": "Jeden Tag nach der Schule ging ich in unseren Laden.",
     "quelle": "Kurs",
     "tts": "هَر روز بَعد اَز مَدرِسه به مَغازه‌مان می‌رَفتَم."
@@ -4014,7 +4014,7 @@
    },
    {
     "fa": "کلاس ساعت سه و ربع شروع می‌شود.",
-    "fin": "kelās sā'at-e se-o rob' shoru' mishavad.",
+    "fin": "kelās sā'at-e se-o rob' shoru' mi-shavad.",
     "de": "Der Kurs beginnt um Viertel nach drei.",
     "quelle": "Kurs",
     "tts": "کِلاس ساعَتِ سه و رُبع شُروع می‌شَوَد."
@@ -4039,7 +4039,7 @@
    },
    {
     "fa": "ساعت دو و نیم ناهار می‌خورم.",
-    "fin": "sā'at-e do-o nim nāhār mikhoram.",
+    "fin": "sā'at-e do-o nim nāhār mi-khoram.",
     "de": "Um halb drei esse ich zu Mittag.",
     "quelle": "Kurs",
     "tts": "ساعَتِ دو و نیم ناهار می‌خورَم."
@@ -4064,7 +4064,7 @@
    },
    {
     "fa": "ربع به چهار به خانه می‌روم.",
-    "fin": "rob' be chahār be khāne miravam.",
+    "fin": "rob' be chahār be khāne mi-ravam.",
     "de": "Um Viertel vor vier gehe ich nach Hause.",
     "quelle": "Kurs",
     "tts": "رُبع به چَهار به خانه می‌رَوَم."
@@ -4089,7 +4089,7 @@
    },
    {
     "fa": "قطار ده دقیقه به پنج می‌رسد.",
-    "fin": "ghatār dah daghighe be panj miresad.",
+    "fin": "ghatār dah daghighe be panj mi-resad.",
     "de": "Der Zug kommt um zehn vor fünf an.",
     "quelle": "Kurs",
     "tts": "قَطار دَه دَقیقه به پَنج می‌رِسَد."
@@ -4107,7 +4107,7 @@
   "bsp": [
    {
     "fa": "قابلی ندارد، خواهش می‌کنم.",
-    "fin": "ghābeli nadārad, khāhesh mikonam.",
+    "fin": "ghābeli nadārad, khāhesh mi-konam.",
     "de": "Nichts zu danken.",
     "quelle": "neu",
     "tts": "قابِلی نَدارَد، خواهِش می‌کُنَم."
@@ -4162,7 +4162,7 @@
    },
    {
     "fa": "کودکان بازی می‌کنند.",
-    "fin": "kudakān bāzi mikonand.",
+    "fin": "kudakān bāzi mi-konand.",
     "de": "Die Kinder spielen.",
     "quelle": "neu",
     "tts": "کودَکان بازی می‌کُنَند."
@@ -4210,7 +4210,7 @@
    },
    {
     "fa": "مادرش در تهران زندگی می‌کند.",
-    "fin": "mādarash dar tehrān zendegi mikonad.",
+    "fin": "mādarash dar tehrān zendegi mi-konad.",
     "de": "Seine Mutter lebt in Teheran.",
     "quelle": "neu",
     "tts": "مادَرَش دَر تِهران زِندِگی می‌کُنَد."

@@ -287,6 +287,16 @@
       if (v.k === 'shekastan') h.push('Im Alltag sagt man meist شکست [[shekast]] = ging kaputt, statt شکسته شد.');
       if (v.k === 'kardan') h.push('Komplexverben mit kardan bilden kein Passiv mit karde shodan. Stattdessen ersetzt shodan das kardan: [[tamiz kardan]] → [[tamiz shodan]]. Für „etwas wurde gemacht“ sagt man [[anjām shod]] (انجام شد).');
     }
+    if ((tk === 'pst' || tk === 'imperf') && reg === 'alltag') {
+      const u = UNUM[v.k];
+      h.push('Gesprochen enden die 2. und 3. Person Plural auf -in und -an statt -id und -and.' + (u ? ' Bei diesem Verb wird ā vor n zu u: [[' + v.fin + ']] → [[' + u[1] + 'am]].' : ''));
+    }
+    if (tk === 'perf' && reg === 'alltag') {
+      const part = participle(v, false), pf = v.pst.fin;
+      const acc = pf.replace(/^([^aeiouā]*)([aeiouā])/, '$1$2\u0301');
+      h.push('Gesprochen klingt das Perfekt fast wie das Präteritum: [[' + pf + 'am]]. Der Unterschied liegt vor allem in der Betonung: Perfekt am Ende ([[' + pf + 'ám]]), Präteritum am Wortanfang ([[' + acc + 'am]]). In der 3. Sg. unterscheiden sich beide auch in der Form: Perfekt [[' + part.fin + ']], Präteritum [[' + pf + ']].');
+    }
+    if (tk === 'fut' && reg === 'alltag') h.push('Im Gespräch ist das Futur mit khāh- kaum üblich: Man nimmt das Präsens mit einer Zeitangabe, z. B. فردا می‌رم [[fardā mi-ram]] (morgen gehe ich).');
     if (tk === 'perf') {
       const part = participle(v, false);
       h.push('3. Person Singular: «' + part.fa + ' است» wird getrennt geschrieben. Umgangssprachlich fällt است weg: «' + part.fa + '» [[' + part.fin + ']].');
@@ -343,7 +353,7 @@
       out = B.map(a => P(a[0], a[1], a[0]));
     } else if (v.colf) {
       // Verneinung steht nach dem Präverb: vā-ne-mistam
-      out = v.colf.map(a => neg ? P(a[0].replace(/^وایمی/, 'وانمی'), a[1].replace(/^vāmi/, 'vānemi'), a[0].replace(/^وایمی/, 'وانِمی')) : P(a[0], a[1], a[0]));
+      out = v.colf.map(a => neg ? P(a[0].replace(/^وامی/, 'وانمی'), a[1].replace(/^vāmi/, 'vānemi'), a[0].replace(/^وامی/, 'وانِمی')) : P(a[0], a[1], a[0]));
     } else {
       const base = v.col ? P(v.col.fa, v.col.fin, v.col.tts) : v.prs;
       const mi = v.noMi ? null : (neg ? 'nemi' : 'mi');
@@ -373,6 +383,61 @@
     }
     return S.map(e => P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
   }
+  // Gesprochene Vergangenheit: 2./3. Pl. auf -in/-an; bei einigen Verben wird ā vor n zu u (khundam, mundam, dunestam, tunestam, umadam)
+  const UNUM = {
+    'khāndan': ['خوند', 'khund', 'خوند'], 'māndan': ['موند', 'mund', 'موند'],
+    'dānestan': ['دونست', 'dunest', 'دونِست'], 'tavānestan': ['تونست', 'tunest', 'تونِست'], 'āmadan': ['اومد', 'umad', 'اومَد']
+  };
+  function ugsStem(v, f) {
+    const u = UNUM[v.k];
+    if (!u || !f) return f;
+    return P(f.fa.split(v.pst.fa).join(u[0]), f.fin.split(v.pst.fin).join(u[1]), f.tts.split(v.pst.tts).join(u[2]));
+  }
+  function ugsEnd(f, i) {
+    if (i === 4) return P(f.fa.replace(/ید$/, 'ین'), f.fin.replace(/id$/, 'in'), f.tts.replace(/ید$/, 'ین'));
+    if (i === 5) return P(f.fa.replace(/ند$/, 'ن'), f.fin.replace(/and$/, 'an'), f.tts.replace(/ند$/, 'ن'));
+    return f;
+  }
+  // Perfekt gesprochen: wie das Präteritum (raftam, rafti, raftim, raftin, raftan), nur die 3. Sg. ist das Partizip (rafte)
+  function pastAlltag(v, tk, neg, nom) {
+    if (tk === 'pst' || tk === 'imperf') {
+      const b = forms(v, tk, neg, nom);
+      return b && b.map((f, i) => ugsEnd(ugsStem(v, f), i));
+    }
+    const b = forms(v, 'pst', neg, nom);
+    if (!b) return null;
+    const part = participle(v, neg);
+    return b.map((f, i) => i === 2 ? ugsStem(v, nom ? joinNom(nom, part) : part) : ugsEnd(ugsStem(v, f), i));
+  }
+  // Passiv gesprochen: shodan mit Alltagsformen (mi-she, mi-shan); nur 3. Person
+  function passAlltag(v, tk, neg) {
+    const sh = SH();
+    if (!sh) return null;
+    const M = neg ? ['نمی‌شه', 'nemi-she', 'نِمی‌شِه', 'نمی‌شن', 'nemi-shan', 'نِمی‌شَن'] : ['می‌شه', 'mi-she', 'می‌شِه', 'می‌شن', 'mi-shan', 'می‌شَن'];
+    const A = {
+      pa_prs: M,
+      pa_imperf: neg ? ['نمی‌شد', 'nemi-shod', 'نِمی‌شُد', 'نمی‌شدن', 'nemi-shodan', 'نِمی‌شُدَن'] : ['می‌شد', 'mi-shod', 'می‌شُد', 'می‌شدن', 'mi-shodan', 'می‌شُدَن'],
+      pa_pst: neg ? ['نشد', 'nashod', 'نَشُد', 'نشدن', 'nashodan', 'نَشُدَن'] : ['شد', 'shod', 'شُد', 'شدن', 'shodan', 'شُدَن'],
+      pa_subj: neg ? ['نشه', 'nashe', 'نَشِه', 'نشن', 'nashan', 'نَشَن'] : ['شه', 'she', 'شِه', 'شن', 'shan', 'شَن']
+    }[tk];
+    if (!A) return null;
+    const part = participle(v, false);
+    return [null, null, cat(part, P(A[0], A[1], A[2]), ' '), null, null, cat(part, P(A[3], A[4], A[5]), ' ')];
+  }
+  // Kopula-Alltagsformen nach Vokal (3. Sg. -s / -e, 2./3. Pl. -in / -an)
+  function copAlltag(nom) {
+    const last = nom.fa.slice(-1), Z = ZW, F = FATHA;
+    let S;
+    if (last === 'ه' || last === 'ی') {
+      S = [[Z + 'ام', '-am', Z + 'ا' + F + 'م'], [Z + 'ای', '-i', Z + 'ای'], last === 'ه' ? [Z + 'س', '-s', Z + 'س'] : ['ه', 'e', KASRA + 'ه'],
+        [Z + 'ایم', '-im', Z + 'ایم'], [Z + 'این', '-in', Z + 'این'], [Z + 'ان', '-an', Z + 'ا' + F + 'ن']];
+    } else if (last === 'ا') {
+      S = [['م', 'm', 'م'], ['یی', '-yi', 'یی'], ['س', 's', 'س'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], ['ن', 'n', 'ن']];
+    } else {   // -u
+      S = [[Z + 'ام', '-am', Z + 'ا' + F + 'م'], ['یی', '-yi', 'یی'], ['ئه', '-e', 'ئِه'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], [Z + 'ان', '-an', Z + 'ا' + F + 'ن']];
+    }
+    return S.map(e => P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
+  }
   function extras(v, tk, neg, nom) {
     const res = [];
     if (v.k === 'istādan' && tk === 'impv' && !neg) {
@@ -380,11 +445,19 @@
     }
     if (tk === 'prs') {
       const c = colloquialPrs(v, neg, nom);
-      if (c) c.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
+      if (c) c.forEach((f, i) => { if (v.k === 'bāridan' && i !== 2) return; res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }); });   // bāridan: im Alltag nur 3. Sg.
+    }
+    if (tk === 'pst' || tk === 'imperf' || tk === 'perf') {
+      const a = pastAlltag(v, tk, neg, nom);
+      if (a) a.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
+    }
+    if (tk.slice(0, 3) === 'pa_' && available(v, tk, nom)) {
+      const a = passAlltag(v, tk, neg);
+      if (a) a.forEach((f, i) => f && res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
       copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', p: i, label: 'kurz ' + UGS[i].slice(5), ...f }));
-      if (!/[اوهی]$/.test(nom.fa)) copShort(nom, true).forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
+      (/[اوهی]$/.test(nom.fa) ? copAlltag(nom) : copShort(nom, true)).forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     return res;
   }
