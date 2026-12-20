@@ -3903,7 +3903,7 @@
   "id": 4257,
   "fa": "می‌خوردم",
   "fin": "mi-khordam",
-  "de": "ich aß (immer) (Verlaufsform der Vergangenheit)",
+  "de": "ich aß (immer) (Imperfekt, Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که من بچه بودم، هر روز بستنی می‌خوردم.",
@@ -3928,7 +3928,7 @@
   "id": 4258,
   "fa": "می‌کردم",
   "fin": "mi-kardam",
-  "de": "ich machte (immer) (Verlaufsform der Vergangenheit)",
+  "de": "ich machte (immer) (Imperfekt, Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که من بچه بودم، هر آخر هفته فوتبال بازی می‌کردم.",
@@ -3953,7 +3953,7 @@
   "id": 4259,
   "fa": "می‌دیدم",
   "fin": "mi-didam",
-  "de": "ich sah (immer) (Verlaufsform der Vergangenheit)",
+  "de": "ich sah (immer) (Imperfekt, Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که من بچه بودم، هر روز مادربزرگم را می‌دیدم.",
@@ -3978,7 +3978,7 @@
   "id": 4260,
   "fa": "می‌رفتم",
   "fin": "mi-raftam",
-  "de": "ich ging (immer) (Verlaufsform der Vergangenheit)",
+  "de": "ich ging (immer) (Imperfekt, Verlaufsform der Vergangenheit)",
   "bsp": [
    {
     "fa": "وقتی که بچه بودم، همیشه از درخت بالا می‌رفتم.",
