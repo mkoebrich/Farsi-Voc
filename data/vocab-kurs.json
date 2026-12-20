@@ -938,11 +938,11 @@
     "tts": "نَیامَد، زیرا مَریض بود."
    },
    {
-    "fa": "چون هوا سرد است، کت می‌پوشم.",
-    "fin": "chon havā sard ast, kot mipusham.",
-    "de": "Weil es kalt ist, ziehe ich ein Jackett an.",
+    "fa": "امروز کت می‌پوشم، زیرا هوا سرد است.",
+    "fin": "emruz kot mipusham, zirā havā sard ast.",
+    "de": "Heute ziehe ich ein Jackett an, denn es ist kalt.",
     "quelle": "Kurs",
-    "tts": "چون هَوا سَرد اَست، کُت می‌پوشَم."
+    "tts": "امروز کُت می‌پوشَم، زیرا هَوا سَرد اَست."
    }
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
@@ -3353,7 +3353,7 @@
   "id": 4235,
   "fa": "بکن / کن / بکنید",
   "fin": "bokon / kon / bokonid",
-  "de": "mach! / macht! (Imperativ von کردن)",
+  "de": "mach! / macht! (Imperativ von کردن). kon: Kurzform in Komplexverben, z. B. komak kon!",
   "bsp": [
    {
     "fa": "لطفاً کمک کن!",
@@ -3539,7 +3539,7 @@
    },
    {
     "fa": "چیزی نخواه!",
-    "fin": "chizi nakhāh!",
+    "fin": "chizi nakhā!",
     "de": "Verlange nichts!",
     "quelle": "Kurs",
     "tts": "چیزی نَخواه!"
@@ -3788,11 +3788,11 @@
     "tts": "شایَد ۳ کیلو اِضافه بُکُنَم."
    },
    {
-    "fa": "می‌خواهم کار بکنم.",
-    "fin": "mikhāham kār bokonam.",
-    "de": "Ich möchte arbeiten.",
+    "fa": "نمی‌دانم چه بکنم.",
+    "fin": "nemidānam che bokonam.",
+    "de": "Ich weiß nicht, was ich tun soll.",
     "quelle": "Kurs",
-    "tts": "می‌خواهَم کار بُکُنَم."
+    "tts": "نَمی‌دانَم چِه بِکُنَم."
    }
   ],
   "quelle": "Kurs (Tafelbilder, Sep.–Nov. 2026)",
@@ -4120,7 +4120,7 @@
   "id": 4266,
   "fa": "اضافه",
   "fin": "ezāfe",
-  "de": "Ezafe (-e, nach Vokal -ye): verbindet ein Nomen mit Besitzer oder Adjektiv Die Ezafe wird meist nicht geschrieben (کتاب من = ketāb-e man). Sichtbar ist sie nach -e (خانه‌ی) und nach ā/u (دانشجوی).",
+  "de": "Ezafe (-e, nach Vokal -ye): verbindet ein Nomen mit Besitzer oder Adjektiv. Die Ezafe wird meist nicht geschrieben (کتاب من = ketāb-e man). Sichtbar ist sie nach -e (خانه‌ی) und nach ā/u (دانشجوی).",
   "bsp": [
    {
     "fa": "کتاب من",
@@ -4132,7 +4132,7 @@
    {
     "fa": "خانه‌ی بزرگ",
     "fin": "khāne-ye bozorg",
-    "de": "ein großes Haus",
+    "de": "das große Haus",
     "quelle": "neu",
     "tts": "خانه‌ی بُزُرگ"
    },
@@ -4151,7 +4151,7 @@
   "id": 4267,
   "fa": "ـها / ـان",
   "fin": "-hā / -ān",
-  "de": "Pluralendungen: -hā (Dinge, heute auch Personen), -ān (vor allem Personen) Nach -e wird -ān zu -gān (بچگان = bachegān), nach ā/u zu -yān (دانشجویان = dāneshjuyān). -ān gibt es auch bei Bäumen und Tieren (درختان = derakhtān).",
+  "de": "Pluralendungen: -hā (Dinge, heute auch Personen), -ān (vor allem Personen). Nach -e wird -ān zu -gān (بچگان = bachegān), nach ā/u zu -yān (دانشجویان = dāneshjuyān). -ān gibt es auch bei Bäumen und Tieren (درختان = derakhtān).",
   "bsp": [
    {
     "fa": "این کتاب‌ها خوب هستند.",
@@ -4175,7 +4175,7 @@
   "id": 4268,
   "fa": "ـترین",
   "fin": "-tarin",
-  "de": "Superlativ: das Adjektiv + -tarin (-ste) Der Superlativ steht vor dem Nomen, ohne Ezafe (بهترین دوست = behtarin dust); der Komparativ steht danach, mit Ezafe (دوست بهتر = dust-e behtar).",
+  "de": "Superlativ: das Adjektiv + -tarin (-ste). Der Superlativ steht vor dem Nomen, ohne Ezafe (بهترین دوست = behtarin dust); der Komparativ steht danach, mit Ezafe (دوست بهتر = dust-e behtar).",
   "bsp": [
    {
     "fa": "بهترین دوست من علی است.",
@@ -4199,7 +4199,7 @@
   "id": 4269,
   "fa": "ـم / ـت / ـش",
   "fin": "-am / -at / -ash",
-  "de": "Possessivsuffixe: mein / dein / sein, ihr (am Nomen); Plural -emān, -etān, -eshān Nach -e: خانه‌ام = khāne-am, خانه‌ات = khāne-at, خانه‌اش = khāne-ash. Im Gespräch: -et, -esh, -emun, -etun, -eshun.",
+  "de": "Possessivsuffixe: mein / dein / sein, ihr (am Nomen); Plural -emān, -etān, -eshān. Nach -e: خانه‌ام = khāne-am, خانه‌ات = khāne-at, خانه‌اش = khāne-ash. Im Gespräch: -et, -esh, -emun, -etun, -eshun.",
   "bsp": [
    {
     "fa": "کتابم روی میز است.",
@@ -4240,11 +4240,11 @@
     "tts": "دیروز فیلمی دیدَم."
    },
    {
-    "fa": "روز خوبی بود",
-    "fin": "ruz-e khubi bud",
+    "fa": "روز خوبی بود.",
+    "fin": "ruz-e khubi bud.",
     "de": "Es war ein schöner Tag.",
     "quelle": "neu",
-    "tts": "روزِ خوبی بود"
+    "tts": "روزِ خوبی بود."
    }
   ],
   "quelle": "neu",

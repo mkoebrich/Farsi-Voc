@@ -280,11 +280,12 @@
     const h = [];
     const first = (t, n) => { const f = forms(v, t, n, nom); return f && f[0]; };
     if (tk.slice(0, 3) === 'pa_') {
-      h.push('Das Passiv mit shodan ist vor allem schriftlich (Nachrichten, Texte). Gesprochen nimmt man oft das Aktiv oder «می‌گن» (man sagt). Verneint wird shodan, das Partizip bleibt bejaht.');
+      h.push('Das Passiv mit shodan ist vor allem schriftlich (Nachrichten, Texte). Verneint wird shodan, das Partizip bleibt bejaht.');
       h.push('Nicht bei allen Verben möglich: nur bei Verben mit Objekt.');
-      h.push('Im Gespräch steht statt des Passivs meist die 3. Person Plural: خونه رو ساختن [[khune ro sākhtan]] = Das Haus wurde gebaut.');
+      h.push('Im Gespräch steht statt des Passivs meist das Aktiv in der 3. Person Plural: خونه رو ساختن [[khune ro sākhtan]] = Das Haus wurde gebaut.');
+      if (v.k === 'goftan') h.push('Gesprochen sagt man «می‌گن» [[mi-gan]] = man sagt.');
       if (v.k === 'shekastan') h.push('Im Alltag sagt man meist شکست [[shekast]] = ging kaputt, statt شکسته شد.');
-      h.push('Komplexverben mit kardan bilden kein Passiv mit karde shodan. Stattdessen ersetzt shodan das kardan: [[tamiz kardan]] → [[tamiz shodan]]. Für „etwas wurde gemacht“ sagt man [[anjām shod]] (انجام شد).');
+      if (v.k === 'kardan') h.push('Komplexverben mit kardan bilden kein Passiv mit karde shodan. Stattdessen ersetzt shodan das kardan: [[tamiz kardan]] → [[tamiz shodan]]. Für „etwas wurde gemacht“ sagt man [[anjām shod]] (انجام شد).');
     }
     if (tk === 'perf') {
       const part = participle(v, false);
@@ -308,11 +309,11 @@
     }
     if (v.k === 'raftan' && tk === 'subj' && !neg) h.push('Umgangssprachlich: [[beram]], [[beri]], [[bere]] …');
     if (v.k === 'raftan' && tk === 'impv' && !neg) h.push('Umgangssprachlich (ihr): [[berin]].');
-    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen: Das Hilfsverb wird an den Nominalteil angehängt. Die geschriebene Kurzform steht unter „Schriftsprache“ („kurz“), die gesprochene unter „Alltagssprache“.');
+    if (v.k === 'budan' && nom && tk === 'prs' && !neg) h.push('Im Alltag üblicher sind die Kurzformen: Das Verb „sein“ wird als Endung an das Wort angehängt. Die geschriebene Kurzform steht unter „Schriftsprache“ („kurz“), die gesprochene unter „Alltagssprache“.');
     if (v.k === 'nushidan' && tk === 'prs') h.push('Im Gespräch sagt man khordan: آب می‌خورم [[āb mi-khoram]].');
     if (v.k === 'āmukhtan' && tk === 'prs') h.push('Im Gespräch sagt man yād gereftan: یاد می‌گیرم [[yād mi-giram]].');
-    if (tk === 'prs' && reg === 'alltag') h.push('Gesprochen wird das Präsens meist verkürzt: Endungen -am, -i, -e, -im, -in, -an, der Stamm wird oft kürzer. In Texten unüblich.');
-    else if (tk === 'prs') h.push('Gesprochen wird das Präsens meist verkürzt. Diese Formen stehen unter „Alltagssprache“.');
+    if (tk === 'prs' && reg === 'alltag' && extras(v, tk, neg, nom).some(x => x.reg === 'alltag')) h.push('Gesprochen wird das Präsens meist verkürzt: Endungen -am, -i, -e, -im, -in, -an, der Stamm wird oft kürzer. In gedruckten Texten unüblich, in Chats und Nachrichten unter Bekannten üblich.');
+    else if (tk === 'prs' && extras(v, tk, neg, nom).some(x => x.reg === 'alltag')) h.push('Gesprochen wird das Präsens meist verkürzt. Diese Formen stehen unter „Alltagssprache“.');
     if (v.k === 'āvardan' && nom && nom.fin === 'dar' && !neg && (tk === 'subj' || tk === 'impv')) h.push('Umgangssprachlich: [[dar biyāram]] · [[dar biyār]].');
     if (nom && (tk === 'subj' || tk === 'impv')) {
       const n = nom.fin;
@@ -332,10 +333,17 @@
   const E_COL = [['م', 'am'], ['ی', 'i'], ['ه', 'e'], ['یم', 'im'], ['ین', 'in'], ['ن', 'an']];
   // Umgangssprachliches Präsens: Endungen -am -i -e -im -in -an, Stamm kontrahiert (rav→r, gu→g, shav→sh, deh→d)
   function colloquialPrs(v, neg, nom) {
-    if (v.cop || v.k === 'nushidan' || v.k === 'āmukhtan' || (v.k === 'istādan' && neg)) return null;
+    if (v.k === 'nushidan' || v.k === 'āmukhtan') return null;
+    if (v.k === 'budan' && nom && !neg) return null;   // bejahte Kopula nach Nominalteil: siehe copShort
     let out;
-    if (v.colf) {
-      out = v.colf.map(a => neg ? P('ن' + a[0], 'ne' + a[1], 'نِ' + a[0]) : P(a[0], a[1], a[0]));
+    if (v.k === 'budan') {
+      // hast (statt ast), Plural -in/-an; verneint nist, nistin, nistan
+      const B = neg ? [['نیستم', 'nistam'], ['نیستی', 'nisti'], ['نیست', 'nist'], ['نیستیم', 'nistim'], ['نیستین', 'nistin'], ['نیستن', 'nistan']]
+                    : [['هستم', 'hastam'], ['هستی', 'hasti'], ['هست', 'hast'], ['هستیم', 'hastim'], ['هستین', 'hastin'], ['هستن', 'hastan']];
+      out = B.map(a => P(a[0], a[1], a[0]));
+    } else if (v.colf) {
+      // Verneinung steht nach dem Präverb: vā-ne-mistam
+      out = v.colf.map(a => neg ? P(a[0].replace(/^وایمی/, 'وانمی'), a[1].replace(/^vāmi/, 'vānemi'), a[0].replace(/^وایمی/, 'وانِمی')) : P(a[0], a[1], a[0]));
     } else {
       const base = v.col ? P(v.col.fa, v.col.fin, v.col.tts) : v.prs;
       const mi = v.noMi ? null : (neg ? 'nemi' : 'mi');
@@ -373,11 +381,6 @@
     if (tk === 'prs') {
       const c = colloquialPrs(v, neg, nom);
       if (c) c.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
-    }
-    if (v.k === 'budan' && nom && tk === 'prs' && neg) {
-      // verneint: Schrift und Alltag gleich bis auf 2. und 3. Pl. (nistid/nistand, gesprochen nistin/nistan)
-      const N = [['نیستم', 'nistam'], ['نیستی', 'nisti'], ['نیست', 'nist'], ['نیستیم', 'nistim'], ['نیستین', 'nistin'], ['نیستن', 'nistan']];
-      N.forEach((e, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...joinNom(nom, P(e[0], e[1], e[0])) }));
     }
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
       copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', p: i, label: 'kurz ' + UGS[i].slice(5), ...f }));
