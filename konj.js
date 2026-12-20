@@ -91,7 +91,7 @@
     { k: 'subjperf', name: 'Konjunktiv Perfekt (Möglichkeitsform Vergangenheit)', how: 'Partizip + bāsham …', use: 'Vermutung oder Möglichkeit über Vergangenes, oft nach shāyad (vielleicht ist er gegangen) oder bei Wünschen und Zweifeln über Abgeschlossenes.' },
     { k: 'pa_prs', name: 'Passiv Präsens', how: 'Partizip + mi-shavad (shodan im Präsens)', use: 'Vorgangspassiv: Die Handlung geschieht, wer sie ausführt, bleibt offen (gofte mi-shavad = es wird gesagt). Meist schriftlich, nur 3. Person.' },
     { k: 'pa_pst', name: 'Passiv Präteritum', how: 'Partizip + shod', use: 'Abgeschlossener Vorgang in der Vergangenheit (gofte shod = es wurde gesagt). Nur 3. Person.' },
-    { k: 'pa_imperf', name: 'Passiv Imperfekt (passiv durative Vergangenheit)', how: 'Partizip + mi-shod', use: 'Wiederholter oder andauernder Vorgang in der Vergangenheit (gofte mi-shod = es wurde (immer) gesagt). Nur 3. Person.' },
+    { k: 'pa_imperf', name: 'Passiv Imperfekt (durative Vergangenheit)', how: 'Partizip + mi-shod', use: 'Wiederholter oder andauernder Vorgang in der Vergangenheit (gofte mi-shod = es wurde (immer) gesagt). Nur 3. Person.' },
     { k: 'pa_perf', name: 'Passiv Perfekt', how: 'Partizip + shode ast', use: 'Vorgang mit Bezug zur Gegenwart (gofte shode ast = es ist gesagt worden). Nur 3. Person.' },
     { k: 'pa_fut', name: 'Passiv Futur', how: 'Partizip + khāhad shod', use: 'Künftiger Vorgang, formell (gofte khāhad shod = es wird gesagt werden). Nur 3. Person.' },
     { k: 'pa_subj', name: 'Passiv Konjunktiv', how: 'Partizip + shavad', use: 'Nach bāyad, shāyad, momken ast usw. (gofte shavad = dass gesagt wird). Nur 3. Person.' },
