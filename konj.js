@@ -368,15 +368,15 @@
   function extras(v, tk, neg, nom) {
     const res = [];
     if (v.k === 'istādan' && tk === 'impv' && !neg) {
-      res.push({ reg: 'alltag', label: 'du', ...P('وایسا', 'vāysā', 'وایسا') }, { reg: 'alltag', label: 'ihr', ...P('وایسین', 'vāysin', 'وایسین') });
+      res.push({ reg: 'alltag', p: 1, label: 'du', ...P('وایسا', 'vāysā', 'وایسا') }, { reg: 'alltag', p: 4, label: 'ihr', ...P('وایسین', 'vāysin', 'وایسین') });
     }
     if (tk === 'prs') {
       const c = colloquialPrs(v, neg, nom);
-      if (c) c.forEach((f, i) => res.push({ reg: 'alltag', label: UGS[i].slice(5), ...f }));
+      if (c) c.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
-      copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', label: 'kurz ' + UGS[i].slice(5), ...f }));
-      if (!/[اوهی]$/.test(nom.fa)) copShort(nom, true).forEach((f, i) => res.push({ reg: 'alltag', label: UGS[i].slice(5), ...f }));
+      copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', p: i, label: 'kurz ' + UGS[i].slice(5), ...f }));
+      if (!/[اوهی]$/.test(nom.fa)) copShort(nom, true).forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
     return res;
   }

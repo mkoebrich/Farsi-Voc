@@ -858,7 +858,7 @@ function renderConj() {
     table.appendChild(bar);
   }
   if (reg === 'alltag') {
-    exA.forEach(x => table.appendChild(conjRow(x.label, '', x)));
+    exA.forEach(x => table.appendChild(extraRow(x)));
   } else {
     if (rows) rows.forEach((f, i) => {
       if (!f) return;
@@ -870,7 +870,7 @@ function renderConj() {
       n.textContent = 'Diese Zeitform gibt es für dieses Verb' + (conjSel.neg ? ' verneint' : '') + ' nicht.';
       table.appendChild(n);
     }
-    exS.forEach(x => table.appendChild(conjRow(x.label, '', x)));
+    exS.forEach(x => table.appendChild(extraRow(x)));
   }
 
   // Hinweise zur Zeitform und zum Verb
@@ -899,6 +899,12 @@ function renderConj() {
     : '';
 }
 
+// Zusatzzeile (Kurzform, gesprochene Form): mit Person und persischem Pronomen
+function extraRow(x) {
+  if (x.p == null) return conjRow(x.label, '', x);
+  const pre = x.reg === 'schrift' ? 'kurz ' : '';
+  return conjRow(pre + PERSONS[x.p][0], T(PERSONS[x.p][2]), x);
+}
 // Eine Zeile der Tabelle: Person links, Form rechts
 function conjRow(pers, persFin, f) {
   const row = document.createElement('div');
@@ -1019,7 +1025,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v35';
+const BUILD = 'v36';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
