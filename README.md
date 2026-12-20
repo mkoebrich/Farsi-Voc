@@ -32,7 +32,7 @@ Auf der Startseite (Knopf „Verben konjugieren“) und auf der aufgedeckten Kar
 - `node tools/check.js` prüft Daten (IDs, Pflichtfelder, extra.json), alle erzeugten Formen und Hinweistexte sowie die PWA-Dateiliste (Cache-Version gleich BUILD). Vor jedem Commit ausführen.
 - Neue Grammatik-Kategorien im Filter: Ezafe, Plural, Superlativ, Possessivsuffixe, Objektmarker rā, Unbestimmtes -i (Zuordnung ist ein Entwurf und noch nicht von einer Lehrkraft geprüft).
 - `vorlesetest.html`: Testseite zum Vergleich des Vorlesens mit und ohne Vokalzeichen.
-- Die Verlaufsformen haben keine Verneinung (verneint wird das einfache Präsens bzw. Durative Vergangenheit). Die Umschrift des Imperativs Singular folgt der gesprochenen Form (besho, bede, bekhā).
+- Die Verlaufsformen haben keine Verneinung (verneint wird das einfache Präsens bzw. das Imperfekt). Die Umschrift des Imperativs Singular folgt der gesprochenen Form (besho, bede, bekhā).
 - Alle Formen sind regelbasiert erzeugt und wurden durch eine KI-Prüfung (Korrekturen vom 19.12.2026) überarbeitet, aber noch nicht von einer Lehrkraft durchgesehen. Besonders prüfen: Konjunktiv/Imperativ von Komplexverben (be- ja oder nein) und unregelmäßige Stämme.
 
 ## Umschrift-Regeln

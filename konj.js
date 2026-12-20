@@ -171,7 +171,7 @@
       case 'pst': out = withEnds(bare(v, neg), E_PST, false); break;
       case 'imperf': out = pastImperf(v, neg); break;
       case 'pprog': {
-        if (neg) return null;   // verneint wird die Durative Vergangenheit
+        if (neg) return null;   // verneint wird das Imperfekt
         const pf = pastImperf(v, neg);
         out = withEnds(DASHT, E_PST, false).map((a, i) => cat(a, nom ? joinNom(nom, pf[i]) : pf[i], ' '));
         nom = null;
@@ -349,7 +349,7 @@
     if (tk === 'pprog') {
       const cn = reg === 'alltag' ? pastAlltag(v, 'imperf', true, nom) : null;
       const x = cn ? cn[0] : first('imperf', true);
-      h.push('Vor allem gesprochene Sprache. Keine Verneinung: Verneint wird die Durative Vergangenheit' + (x ? ' («' + x.fa + '»)' : '') + '.');
+      h.push('Vor allem gesprochene Sprache. Keine Verneinung: Verneint wird das Imperfekt' + (x ? ' («' + x.fa + '»)' : '') + '.');
     }
     if (v.k === 'budan' && tk === 'imperf') h.push('Literarisch, veraltet. Für „war (gewöhnlich)“ steht im Alltag das Präteritum «بودم».');
     if (v.k === 'bāridan') h.push('1. und 2. Person sind grammatisch möglich, im Alltag kommt praktisch nur die 3. Person vor (' + (reg === 'alltag' ? '«می‌باره» [[mi-bāre]]' : '«می‌بارد»') + ' – es regnet / schneit).');
