@@ -374,6 +374,11 @@
       const c = colloquialPrs(v, neg, nom);
       if (c) c.forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
+    if (v.k === 'budan' && nom && tk === 'prs' && neg) {
+      // verneint: Schrift und Alltag gleich bis auf 2. und 3. Pl. (nistid/nistand, gesprochen nistin/nistan)
+      const N = [['نیستم', 'nistam'], ['نیستی', 'nisti'], ['نیست', 'nist'], ['نیستیم', 'nistim'], ['نیستین', 'nistin'], ['نیستن', 'nistan']];
+      N.forEach((e, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...joinNom(nom, P(e[0], e[1], e[0])) }));
+    }
     if (v.k === 'budan' && nom && tk === 'prs' && !neg) {
       copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', p: i, label: 'kurz ' + UGS[i].slice(5), ...f }));
       if (!/[اوهی]$/.test(nom.fa)) copShort(nom, true).forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));

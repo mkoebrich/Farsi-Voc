@@ -840,15 +840,16 @@ function renderConj() {
   const ex = Konj.extras(b, conjSel.tense, conjSel.neg, c.nom);
   const exA = ex.filter(x => x.reg === 'alltag'), exS = ex.filter(x => x.reg !== 'alltag');
   // Schrift/Alltag nur anbieten, wenn es zu dieser Zeitform gesprochene Formen gibt
-  const hasA = exA.length > 0;
+  const hasA = true;   // Die Kacheln stehen immer da, auch wenn beide Fassungen gleich sind
   const reg = hasA && conjSel.reg === 'alltag' ? 'alltag' : 'schrift';
   const regBox = $('conj-reg');
   regBox.classList.toggle('hidden', !hasA);
   if (hasA) {
     regBox.querySelectorAll('button').forEach(x => x.classList.toggle('on', x.dataset.reg === reg));
     const first = (rows && (rows.find(Boolean))) || exS[0];
-    $('reg-s-fa').textContent = first ? first.fa : ''; $('reg-s-fin').textContent = first ? T(first.fin) : '';
-    $('reg-a-fa').textContent = exA[0].fa; $('reg-a-fin').textContent = T(exA[0].fin);
+    $('reg-s-fa').textContent = first ? first.fa : '–'; $('reg-s-fin').textContent = first ? T(first.fin) : '';
+    const firstA = exA[0] || first;
+    $('reg-a-fa').textContent = firstA ? firstA.fa : '–'; $('reg-a-fin').textContent = firstA ? T(firstA.fin) : '';
   }
   table.className = 'conj-table' + (hasA ? ' framed' + (reg === 'alltag' ? ' alltag' : '') : '');
   if (hasA) {
@@ -857,9 +858,16 @@ function renderConj() {
     bar.textContent = (reg === 'alltag' ? 'Alltagssprache' : 'Schriftsprache') + (tn ? ' · ' + tn.name : '');
     table.appendChild(bar);
   }
-  if (reg === 'alltag') {
+  const sameAsSchrift = reg === 'alltag' && !exA.length;
+  if (reg === 'alltag' && exA.length) {
     exA.forEach(x => table.appendChild(extraRow(x)));
   } else {
+    if (sameAsSchrift && rows) {
+      const nt = document.createElement('div');
+      nt.className = 'conj-same';
+      nt.textContent = 'Für diese Zeitform ist keine eigene Alltagsform hinterlegt: Die Formen gelten auch im Gespräch. Gesprochen enden die Pluralformen oft auf -in und -an statt -id und -and.';
+      table.appendChild(nt);
+    }
     if (rows) rows.forEach((f, i) => {
       if (!f) return;
       table.appendChild(conjRow(PERSONS[i][0], T(PERSONS[i][2]), f));
@@ -870,7 +878,7 @@ function renderConj() {
       n.textContent = 'Diese Zeitform gibt es für dieses Verb' + (conjSel.neg ? ' verneint' : '') + ' nicht.';
       table.appendChild(n);
     }
-    exS.forEach(x => table.appendChild(extraRow(x)));
+    if (!sameAsSchrift) exS.forEach(x => table.appendChild(extraRow(x)));
   }
 
   // Hinweise zur Zeitform und zum Verb
@@ -1025,7 +1033,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v36';
+const BUILD = 'v37';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden

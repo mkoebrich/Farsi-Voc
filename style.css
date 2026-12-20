@@ -202,3 +202,4 @@ body{padding:env(safe-area-inset-top,0) 12px env(safe-area-inset-bottom,0)}
 .conj-table.framed .crow{padding:8px 12px}
 .conj-regbar{background:var(--w1);color:var(--acc);padding:8px 12px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
 .conj-table.alltag .conj-regbar{background:var(--nobg);color:var(--no)}
+.conj-same{font-size:13px;color:var(--mut);padding:8px 12px;border-top:1px solid var(--line)}
