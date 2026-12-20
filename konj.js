@@ -78,7 +78,7 @@
 
   // Zeitformen: Schlüssel, Name, Bauformel, Verwendung
   const TENSES = [
-    { k: 'prs', name: 'Präsens', how: 'mi- + Präsensstamm + Endung', use: 'Gegenwart und Gewohnheiten (ich gehe), auch für die nahe Zukunft (morgen gehe ich). Im Alltag ersetzt es oft das Futur.' },
+    { k: 'prs', name: 'Präsens (Gegenwart)', how: 'mi- + Präsensstamm + Endung', use: 'Gegenwart und Gewohnheiten (ich gehe), auch für die nahe Zukunft (morgen gehe ich). Im Alltag ersetzt es oft das Futur.' },
     { k: 'prog', name: 'Verlaufsform Präsens', how: 'dār- + Präsens', use: 'Eine Handlung, die gerade jetzt abläuft (ich bin gerade dabei zu gehen).' },
     { k: 'pst', name: 'Präteritum', how: 'Präteritalstamm + Endung', use: 'Eine abgeschlossene Handlung in der Vergangenheit, zum Erzählen von Ereignissen (ich ging, ich bin gegangen).' },
     { k: 'imperf', name: 'Imperfekt (Durative Vergangenheit)', how: 'mi- + Präteritalstamm + Endung', use: 'Gewohnheit oder Wiederholung in der Vergangenheit (ich ging immer), auch für Hintergrund und Beschreibung. Außerdem für irreale Bedingungen: agar mi-dānestam = wenn ich es wüsste.' },
