@@ -275,6 +275,13 @@
     return res;
   }
 
+  // Gesprochene Präsensformen, bei denen die Quellen uneinig waren: Hinweis mit Vorbehalt
+  const VORBEHALT = {
+    shemordan: 'Unter Vorbehalt: Gesprochen hört man auch [[mi-shmoram]] (Stamm verkürzt). Die Quellen sind sich uneinig. Bitte die Lehrkraft fragen, welche Form im Kurs gilt.',
+    neveshtan: 'Unter Vorbehalt: Im schnellen Gespräch fällt das e oft weg: [[mi-nvisam]], [[mi-nvise]]. Die volle Form gilt als Grundform. Bitte die Lehrkraft fragen.',
+    shekastan: 'Unter Vorbehalt: Im schnellen Gespräch fällt das e oft weg: [[mi-shkanam]], [[mi-shkane]]. Die volle Form gilt als Grundform. Bitte die Lehrkraft fragen.'
+  };
+
   // Liste von Hinweisen (Texte) für eine Zeitform
   function hints(v, tk, neg, nom, reg) {
     const h = [];
@@ -296,6 +303,9 @@
       const acc = pf.replace(/^([^aeiouā]*)([aeiouā])/, '$1$2\u0301');
       h.push('Gesprochen klingt das Perfekt fast wie das Präteritum: [[' + pf + 'am]]. Der Unterschied liegt vor allem in der Betonung: Perfekt am Ende ([[' + pf + 'ám]]), Präteritum am Wortanfang ([[' + acc + 'am]]). In der 3. Sg. unterscheiden sich beide auch in der Form: Perfekt [[' + part.fin + ']], Präteritum [[' + pf + ']].');
     }
+    if (tk === 'pa_perf' && reg === 'alltag') h.push('Gesprochen fällt «است» weg: «' + participle(v, false).fa + ' شده» [[' + participle(v, false).fin + ' shode]]. Unter Vorbehalt: Diese Form ist aus der Regel für das Perfekt abgeleitet und noch nicht von einer Lehrkraft bestätigt.');
+    if (tk === 'pa_fut' && reg === 'alltag') h.push('Im Gespräch ist das Passiv Futur kaum üblich: Man nimmt das Passiv Präsens mit Zeitangabe, z. B. فردا ' + participle(v, false).fa + ' می‌شه [[fardā ' + participle(v, false).fin + ' mi-she]]. Unter Vorbehalt: Diese Angabe ist aus der Regel für das Futur abgeleitet und noch nicht von einer Lehrkraft bestätigt.');
+    if (tk === 'prs' && reg === 'alltag' && VORBEHALT[v.k]) h.push(VORBEHALT[v.k]);
     if (tk === 'fut' && reg === 'alltag') h.push('Im Gespräch ist das Futur mit khāh- kaum üblich: Man nimmt das Präsens mit einer Zeitangabe, z. B. فردا می‌رم [[fardā mi-ram]] (morgen gehe ich).');
     if (tk === 'perf') {
       const part = participle(v, false);
@@ -418,6 +428,7 @@
       pa_prs: M,
       pa_imperf: neg ? ['نمی‌شد', 'nemi-shod', 'نِمی‌شُد', 'نمی‌شدن', 'nemi-shodan', 'نِمی‌شُدَن'] : ['می‌شد', 'mi-shod', 'می‌شُد', 'می‌شدن', 'mi-shodan', 'می‌شُدَن'],
       pa_pst: neg ? ['نشد', 'nashod', 'نَشُد', 'نشدن', 'nashodan', 'نَشُدَن'] : ['شد', 'shod', 'شُد', 'شدن', 'shodan', 'شُدَن'],
+      pa_perf: neg ? ['نشده', 'nashode', 'نَشُدِه', 'نشدن', 'nashodan', 'نَشُدَن'] : ['شده', 'shode', 'شُدِه', 'شدن', 'shodan', 'شُدَن'],
       pa_subj: neg ? ['نشه', 'nashe', 'نَشِه', 'نشن', 'nashan', 'نَشَن'] : ['شه', 'she', 'شِه', 'شن', 'shan', 'شَن']
     }[tk];
     if (!A) return null;
