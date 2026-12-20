@@ -866,7 +866,7 @@ function renderConj() {
       const nt = document.createElement('div');
       nt.className = 'conj-same';
       nt.textContent = (conjSel.tense === 'fut' || conjSel.tense === 'pa_fut')
-        ? 'Das Futur ist im Gespräch kaum üblich: Man nimmt das Präsens mit einer Zeitangabe. Hier stehen die Schriftformen.'
+        ? 'Hier stehen die Schriftformen (siehe Hinweis unten).'
         : 'Für diese Zeitform ist keine eigene Alltagsform hinterlegt: Die Formen gelten auch im Gespräch. Gesprochen enden die Pluralformen oft auf -in und -an statt -id und -and.';
       table.appendChild(nt);
     }
@@ -1035,7 +1035,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v41';
+const BUILD = 'v42';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden

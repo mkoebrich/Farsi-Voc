@@ -300,9 +300,10 @@
     }
     if (tk === 'perf' && reg === 'alltag') {
       const part = participle(v, false), pf = v.pst.fin;
-      const acc = pf.replace(/^([^aeiouā]*)([aeiouā])/, '$1$2\u0301');
-      h.push('Gesprochen klingt das Perfekt fast wie das Präteritum: [[' + pf + 'am]]. Der Unterschied liegt vor allem in der Betonung: Perfekt am Ende ([[' + pf + 'ám]]), Präteritum am Wortanfang ([[' + acc + 'am]]). In der 3. Sg. unterscheiden sich beide auch in der Form: Perfekt [[' + part.fin + ']], Präteritum [[' + pf + ']].');
+      const acc = pf.replace(/([aeiouā])([^aeiouā]*)$/, '$1\u0301$2');
+      h.push('Gesprochen klingt das Perfekt fast wie das Präteritum: [[' + pf + 'am]]. Der Unterschied liegt vor allem in der Betonung: Präteritum auf dem Verbstamm ([[' + acc + 'am]]), Perfekt auf der Endung ([[' + pf + 'ám]]). Verneint liegt die Betonung in beiden Zeitformen auf na- ([[ná' + pf + 'am]]); dort hört man keinen Unterschied. In der 3. Sg. unterscheiden sich beide auch in der Form: Perfekt [[' + part.fin + ']], Präteritum [[' + pf + ']].');
     }
+    if (tk === 'pa_perf' && reg === 'alltag') h.push('3. Pl.: [[' + participle(v, false).fin + ' shodan]] sieht aus wie das Passiv Präteritum. Der Unterschied liegt in der Betonung: Perfekt [[' + participle(v, false).fin + ' shodán]] (am Ende), Präteritum [[' + participle(v, false).fin + ' shódan]] (am Stamm).');
     if (tk === 'pa_perf' && reg === 'alltag') h.push('Gesprochen fällt «است» weg: «' + participle(v, false).fa + ' شده» [[' + participle(v, false).fin + ' shode]]. Unter Vorbehalt: Diese Form ist aus der Regel für das Perfekt abgeleitet und noch nicht von einer Lehrkraft bestätigt.');
     if (tk === 'pa_fut' && reg === 'alltag') h.push('Im Gespräch ist das Passiv Futur kaum üblich: Man nimmt das Passiv Präsens mit Zeitangabe, z. B. فردا ' + participle(v, false).fa + ' می‌شه [[fardā ' + participle(v, false).fin + ' mi-she]].');
     if (tk === 'prs' && reg === 'alltag' && VORBEHALT[v.k]) h.push(VORBEHALT[v.k]);
@@ -316,18 +317,20 @@
       h.push('3. Person Singular: «' + part.fa + ' است» wird getrennt geschrieben. Umgangssprachlich fällt است weg: «' + part.fa + '» [[' + part.fin + ']].');
     }
     if (tk === 'prog') {
-      const x = first('prs', true);
+      const cn = reg === 'alltag' ? colRaw(v, true, nom) : null;
+      const x = cn ? cn[0] : first('prs', true);
       h.push('Vor allem gesprochene Sprache. Die Verlaufsform hat keine Verneinung: Verneint wird das einfache Präsens' + (x ? ' («' + x.fa + '»)' : '') + '.');
     }
     if (tk === 'pprog') {
-      const x = first('imperf', true);
+      const cn = reg === 'alltag' ? pastAlltag(v, 'imperf', true, nom) : null;
+      const x = cn ? cn[0] : first('imperf', true);
       h.push('Vor allem gesprochene Sprache. Keine Verneinung: Verneint wird die Durative Vergangenheit' + (x ? ' («' + x.fa + '»)' : '') + '.');
     }
     if (v.k === 'budan' && tk === 'imperf') h.push('Literarisch, veraltet. Für „war (gewöhnlich)“ steht im Alltag das Präteritum «بودم».');
-    if (v.k === 'bāridan') h.push('1. und 2. Person sind grammatisch möglich, im Alltag kommt praktisch nur die 3. Person vor («می‌بارد» – es regnet / schneit).');
+    if (v.k === 'bāridan') h.push('1. und 2. Person sind grammatisch möglich, im Alltag kommt praktisch nur die 3. Person vor (' + (reg === 'alltag' ? '«می‌باره» [[mi-bāre]]' : '«می‌بارد»') + ' – es regnet / schneit).');
     if (v.k === 'khāstan' && tk === 'impv') h.push('Selten, im Alltag kaum gebraucht.');
     if (v.k === 'istādan' && tk === 'impv' && !neg) h.push('Umgangssprachlich: «وایسا» [[vāysā]] (du) · «وایسین» [[vāysin]] (ihr).');
-    if (tk === 'impv' && FORMAL_IMP[v.k]) {
+    if (tk === 'impv' && FORMAL_IMP[v.k] && reg !== 'alltag') {
       const f = FORMAL_IMP[v.k];
       h.push('Förmlich gesprochen: [[' + (neg ? 'na' + f.replace(/^b[eo]/, '') : f) + ']].');
     }
@@ -367,7 +370,11 @@
       out = B.map(a => P(a[0], a[1], a[0]));
     } else if (v.colf) {
       // Verneinung steht nach dem Präverb: vā-ne-mistam
-      out = v.colf.map(a => neg ? P(a[0].replace(/^وامی/, 'وانمی'), a[1].replace(/^vāmi/, 'vānemi'), a[0].replace(/^وامی/, 'وانِمی')) : P(a[0], a[1], a[0]));
+      const NEGC = a => {
+        if (/^وامی/.test(a[0])) return P(a[0].replace(/^وامی/, 'وانمی'), a[1].replace(/^vāmi/, 'vānemi'), a[0].replace(/^وامی/, 'وانِمی'));
+        return P(a[0].replace(/^می/, 'نمی'), a[1].replace(/^mi/, 'nemi'), a[0].replace(/^می/, 'نِمی'));
+      };
+      out = v.colf.map(a => neg ? NEGC(a) : P(a[0], a[1], a[0]));
     } else {
       const base = v.col ? P(v.col.fa, v.col.fin, v.col.tts) : v.prs;
       const mi = v.noMi ? null : (neg ? 'nemi' : 'mi');
@@ -414,17 +421,23 @@
     const ua = x => x.replace(/وان$/, 'ون').replace(/ان$/, 'ون');
     const un = f => P(ua(f.fa), f.fin.replace(/ān$/, 'un'), ua(f.tts));
     let sg = un(b[1]);
-    if (v.k === 'neshastan') {   // beshin (nicht beneshin)
+    if (v.k === 'neshastan' || v.k === 'shostan' || v.k === 'shenākhtan') {   // beshin, beshur, beshnās (gesprochener Stamm)
       const base = P(v.col.fa, v.col.fin, v.col.tts), st = neg ? pre('na', base) : pre('be', base, v.bo);
       sg = nom ? joinNom(nom, st) : st;
     }
     let pl;
-    if (v.col) {
+    const IMPC = { 'āvardan': [['بیار', 'biyār'], ['بیارین', 'biyārin'], ['نیار', 'nayār'], ['نیارین', 'nayārin']], 'khāstan': [null, ['بخواین', 'bekhāyin'], null, ['نخواین', 'nakhāyin']] }[v.k];
+    if (IMPC) {
+      const a = neg ? IMPC[2] : IMPC[0], c = neg ? IMPC[3] : IMPC[1];
+      if (a) sg = nom ? joinNom(nom, P(a[0], a[1], a[0])) : P(a[0], a[1], a[0]);
+      pl = nom ? joinNom(nom, P(c[0], c[1], c[0])) : P(c[0], c[1], c[0]);
+    } else if (v.col) {
       const base = P(v.col.fa, v.col.fin, v.col.tts);
       const st = neg ? pre('na', base) : (noBe(v, nom) || v.noBeImp) ? base : pre('be', base, v.bo);
       pl = P(st.fa + 'ین', st.fin + 'in', st.tts + 'ین');
       if (nom) pl = joinNom(nom, pl);
     } else pl = ugsEnd(b[4], 4);
+    if (v.k === 'āmadan') pl = P(pl.fa.replace(/ایین$/, 'این'), pl.fin, pl.tts.replace(/ایین$/, 'این'));   // biyāyin wird بیاین geschrieben
     return [null, sg, null, null, pl, null];
   }
   // Kopula-Kurzformen: Nominalteil + Kopula. Regeln nach dem Auslaut des Nominalteils.
@@ -452,7 +465,9 @@
   function ugsStem(v, f) {
     const u = UNUM[v.k];
     if (!u || !f) return f;
-    return P(f.fa.split(v.pst.fa).join(u[0]), f.fin.split(v.pst.fin).join(u[1]), f.tts.split(v.pst.tts).join(u[2]));
+    let r = P(f.fa.split(v.pst.fa).join(u[0]), f.fin.split(v.pst.fin).join(u[1]), f.tts.split(v.pst.tts).join(u[2]));
+    if (v.k === 'āmadan') r = P(r.fa.replace(/نیامد/g, 'نیومد'), r.fin, r.tts.replace(/نیامَد/g, 'نیومَد'));   // verneint: nayumadam
+    return r;
   }
   function ugsEnd(f, i) {
     if (i === 4) return P(f.fa.replace(/ید$/, 'ین'), f.fin.replace(/id$/, 'in'), f.tts.replace(/ید$/, 'ین'));
@@ -462,8 +477,11 @@
   // Perfekt gesprochen: wie das Präteritum (raftam, rafti, raftim, raftin, raftan), nur die 3. Sg. ist das Partizip (rafte)
   function pastAlltag(v, tk, neg, nom) {
     if (tk === 'pst' || tk === 'imperf') {
+      if (v.k === 'budan' && tk === 'imperf') return null;   // literarisch, im Gespräch nicht üblich
       const b = forms(v, tk, neg, nom);
-      return b && b.map((f, i) => ugsEnd(ugsStem(v, f), i));
+      let r = b && b.map((f, i) => ugsEnd(ugsStem(v, f), i));
+      if (r && v.k === 'āmadan' && tk === 'imperf') r = r.map(f => P(f.fa.replace(/می‌اومد/, 'میومد'), f.fin.replace(/mi-umad/, 'mi-yumad'), f.tts.replace(/می‌اومَد/, 'میومَد')));   // mi-yumadam
+      return r;
     }
     const b = forms(v, 'pst', neg, nom);
     if (!b) return null;
@@ -480,12 +498,12 @@
     if (tk === 'subjperf') return b.map((f, i) => ugsStem(v, i === 2 ? ugs3(f) : ugsEnd(f, i)));
     if (tk === 'plus') return b.map((f, i) => ugsStem(v, ugsEnd(f, i)));
     if (tk === 'prog') {
-      if (neg) return null;
+      if (neg || v.k === 'nushidan' || v.k === 'āmukhtan') return null;
       const pf = colRaw(v, false, nom) || presForms(v, false, true).map(f => nom ? joinNom(nom, f) : f);
       return withEnds(DAR, E_COL, false).map((a, i) => cat(a, pf[i], ' '));
     }
     if (tk === 'pprog') {
-      if (neg) return null;
+      if (neg || v.k === 'budan') return null;
       const pf = pastAlltag(v, 'imperf', false, nom);
       return pf && withEnds(DASHT, E_PST, false).map((a, i) => cat(ugsEnd(a, i), pf[i], ' '));
     }
@@ -504,7 +522,7 @@
       pa_subj: neg ? ['نشه', 'nashe', 'نَشِه', 'نشن', 'nashan', 'نَشَن'] : ['بشه', 'beshe', 'بِشِه', 'بشن', 'beshan', 'بِشَن']
     }[tk];
     if (!A) return null;
-    const part = participle(v, false);
+    const part = ugsStem(v, participle(v, false));
     return [null, null, cat(part, P(A[0], A[1], A[2]), ' '), null, null, cat(part, P(A[3], A[4], A[5]), ' ')];
   }
   // Kopula-Alltagsformen nach Vokal (3. Sg. -s / -e, 2./3. Pl. -in / -an)
@@ -517,9 +535,9 @@
     } else if (last === 'ا') {
       S = [['م', 'm', 'م'], ['یی', '-yi', 'یی'], ['س', 's', 'س'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], ['ان', '-an', 'ا' + F + 'ن']];
     } else {   // -u
-      S = [[Z + 'ام', '-am', Z + 'ا' + F + 'م'], ['یی', '-yi', 'یی'], ['ئه', '-e', 'ئِه'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], [Z + 'ان', '-an', Z + 'ا' + F + 'ن']];
+      S = [['ام', '-am', 'ا' + F + 'م'], ['یی', '-yi', 'یی'], ['ئه', '-e', 'ئِه'], ['ییم', '-yim', 'ییم'], ['یین', '-yin', 'یین'], ['ان', '-an', 'ا' + F + 'ن']];
     }
-    return S.map(e => P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
+    return S.map((e, i) => (i === 2 && last === 'ه') ? P(nom.fa + e[0], nom.fin.replace(/e$/, '') + 'as', nom.tts + e[2]) : P(nom.fa + e[0], nom.fin + e[1], nom.tts + e[2]));
   }
   function extras(v, tk, neg, nom) {
     const res = [];
@@ -554,7 +572,7 @@
       copShort(nom, false).forEach((f, i) => res.push({ reg: 'schrift', p: i, label: 'kurz ' + UGS[i].slice(5), ...f }));
       (/[اوهی]$/.test(nom.fa) ? copAlltag(nom) : copShort(nom, true)).forEach((f, i) => res.push({ reg: 'alltag', p: i, label: UGS[i].slice(5), ...f }));
     }
-    return res;
+    return v.k === 'bāridan' ? res.filter(x => x.p === 2) : res;   // bāridan: im Alltag nur 3. Sg.
   }
 
   global.Konj = { TENSES, tensesFor, forms, available, hints, homographs, extras, label, setVerbs };
