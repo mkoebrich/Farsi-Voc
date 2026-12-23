@@ -203,3 +203,28 @@ body{padding:env(safe-area-inset-top,0) 12px env(safe-area-inset-bottom,0)}
 .conj-regbar{background:var(--w1);color:var(--acc);padding:8px 12px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
 .conj-table.alltag .conj-regbar{background:var(--nobg);color:var(--no)}
 .conj-same{font-size:13px;color:var(--mut);padding:8px 12px;border-top:1px solid var(--line)}
+
+/* Wörter suchen */
+.openrow{margin-top:0}
+.openrow .btn{margin-top:8px;padding:12px 8px;font-size:14px}
+.searchbox .field{margin-bottom:8px}
+.schips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+.schip{border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:14px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.schip[aria-pressed=true]{background:var(--okbg);border-color:var(--acc);color:var(--acc);font-weight:600}
+.scount{font-size:13px;color:var(--mut);margin:6px 0}
+.sgroup{font-size:13px;color:var(--mut);margin:12px 0 6px;font-weight:600}
+.shit{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;background:var(--card);cursor:pointer;text-align:left}
+.shit.open{border-color:var(--acc)}
+.shit .l1{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.shit .sde0{font-weight:600}
+.shit .sfin0{color:var(--mut);font-size:13px;font-style:italic}
+.shit .sfa0{font-family:Vazirmatn,sans-serif;font-size:22px;direction:rtl;text-align:right;white-space:nowrap}
+.shit mark{background:var(--sun);color:#000;border-radius:3px;padding:0 1px}
+.smeta{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px;align-items:center}
+.scat{font-size:11.5px;border-radius:8px;padding:1px 8px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.sstate{font-size:11.5px;border-radius:8px;padding:1px 8px}
+.sstate.k{background:var(--okbg);color:var(--ok)}
+.sstate.n{background:var(--nobg);color:var(--no)}
+.sinex{margin-top:6px;border-top:1px dashed var(--line);padding-top:6px}
+.sdetail{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
+.sdetail .btn.small{margin-top:8px}

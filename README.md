@@ -83,3 +83,7 @@ Alle drei Schalter sind oval und wirken sofort, die Wahl wird gemerkt:
 - „Sichern“ öffnet auf dem iPhone das Teilen-Menü (Web Share API, z. B. „In Dateien sichern“). Ohne Teilen-Menü wird die Datei heruntergeladen. Danach steht dort „Gesichert ✓“, bis du wieder lernst.
 - „Wiederherstellen“ lädt eine Sicherung zurück. Sicherungen der alten Vokabelliste (ohne `dataVersion: 3`) werden abgelehnt, weil sich die Wort-Nummern geändert haben.
 - Beim ersten Start nach dem Update zeigt die App einen Hinweis. Der alte Stand (`farsi-voc-v1`) wird nicht übernommen, kann aber vorher gesichert werden.
+
+## Wörter suchen
+
+Auf dem Startbildschirm öffnet „Wörter suchen“ eine Suche über alle Karten (Deutsch, Farsi-Schrift, Umschrift und Beispielsätze). Groß-/Kleinschreibung, Umlaute, Vokalzeichen und Bindestriche spielen keine Rolle. Reihenfolge: ganzes Wort, Wortanfang, Teil im Wort, zuletzt Treffer in Beispielsätzen. Filter: Kategorie, nur „nicht gewusst“, nur Verben. Antippen klappt die Karte zum Nachsehen auf (ohne Üben); bei Verben führt „Konjugieren“ direkt in die Konjugation.

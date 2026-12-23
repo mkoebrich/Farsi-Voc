@@ -942,8 +942,192 @@ function fillMarked(el, text) {
   });
 }
 
+// ---------- Wörter suchen ----------
+// Normalisieren: klein, ohne Vokalzeichen/Akzente, ä→a, ß→ss, Bindestrich und Halbleerzeichen wie Leerzeichen.
+// map[i] = Position des i-ten normalisierten Zeichens im Original (für die Markierung).
+function normMap(s) {
+  let n = '';
+  const map = [];
+  const src = s || '';
+  for (let i = 0; i < src.length; i++) {
+    let ch = src[i];
+    if (/[\u064B-\u065F\u0670\u0640\u0300-\u036F]/.test(ch)) continue;      // Vokalzeichen, Tatweel, Akzente
+    if (ch === 'ي') ch = 'ی'; else if (ch === 'ك') ch = 'ک';
+    if (/[-\u2010\u2011\u200C\u200B\s]/.test(ch)) ch = ' ';
+    ch = ch.toLowerCase();
+    const d = ch.normalize('NFD').replace(/[\u0300-\u036F]/g, '');
+    const r = d === 'ß' ? 'ss' : d;
+    for (const c of r) { n += c; map.push(i); }
+  }
+  return { n, map };
+}
+const normQ = s => normMap(s).n.replace(/\s+/g, ' ').trim();
+let searchIdx = null;
+function searchIndex() {
+  if (searchIdx) return searchIdx;
+  const verbIds = new Set(conjItems.map(c => c.id));
+  searchIdx = vocab.map(w => {
+    const cats = ((extra[w.id] && extra[w.id].t) || []);
+    const parts = [w.de, w.fa, w.fin];
+    const bsp = Array.isArray(w.bsp) ? w.bsp : [];
+    return {
+      w, cats, verb: verbIds.has(w.id),
+      main: parts.map(p => normMap(p).n),
+      ex: bsp.map(s => [s.fa, s.fin, s.de].map(p => normMap(p).n))
+    };
+  });
+  return searchIdx;
+}
+const searchSt = { shown: 0, results: [], pile: false, verb: false };
+function hlText(el, text, q) {
+  const t = text || '';
+  if (!q) { el.appendChild(document.createTextNode(t)); return; }
+  const { n, map } = normMap(t);
+  let pos = 0, i = n.indexOf(q);
+  if (i < 0) { el.appendChild(document.createTextNode(t)); return; }
+  while (i >= 0) {
+    const s = map[i], e = map[i + q.length - 1] + 1;
+    if (s >= pos) {
+      if (s > pos) el.appendChild(document.createTextNode(t.slice(pos, s)));
+      const m = document.createElement('mark'); m.textContent = t.slice(s, e); el.appendChild(m);
+      pos = e;
+    }
+    i = n.indexOf(q, i + q.length);
+  }
+  if (pos < t.length) el.appendChild(document.createTextNode(t.slice(pos)));
+}
+// Rang: 0 = ganzes Wort, 1 = Wortanfang, 2 = Teil im Wort, 3 = nur in Beispielsätzen, -1 = kein Treffer
+function searchRank(e, q) {
+  let best = -1;
+  const upd = r => { if (best < 0 || r < best) best = r; };
+  e.main.forEach((f, k) => {
+    if (!f) return;
+    if (k < 2 || k === 2) {
+      const segs = f.split(/\s*[;,\/]\s*/);
+      if (segs.some(x => x.trim() === q)) upd(0);
+      else if (segs.some(x => x.trim().split(' ').some(wd => wd.startsWith(q)) || x.startsWith(q))) upd(1);
+      else if (f.includes(q)) upd(2);
+    }
+  });
+  if (best >= 0) return { rank: best };
+  for (let j = 0; j < e.ex.length; j++) if (e.ex[j].some(p => p.includes(q))) return { rank: 3, ex: j };
+  return { rank: -1 };
+}
+function searchCatOptions() {
+  const sel = $('search-cat');
+  const keep = sel.value;
+  const set = {};
+  Object.keys(extra).forEach(k => { if (vocabMap.has(+k)) (extra[k].t || []).forEach(t => { set[t] = (set[t] || 0) + 1; }); });
+  sel.textContent = '';
+  const all = document.createElement('option'); all.value = ''; all.textContent = 'Alle Kategorien'; sel.appendChild(all);
+  Object.keys(set).sort((x, y) => x.localeCompare(y, 'de')).forEach(t => {
+    const o = document.createElement('option'); o.value = t; o.textContent = t + ' (' + set[t] + ')'; sel.appendChild(o);
+  });
+  if (keep && set[keep]) sel.value = keep;
+}
+function runSearch() {
+  const q = normQ($('search-q').value);
+  const cat = $('search-cat').value;
+  const res = [];
+  searchIndex().forEach(e => {
+    if (cat && !e.cats.includes(cat)) return;
+    if (searchSt.pile && !isPile(e.w.id)) return;
+    if (searchSt.verb && !e.verb) return;
+    if (!q) { res.push({ e, rank: 0 }); return; }
+    const r = searchRank(e, q);
+    if (r.rank >= 0) res.push({ e, rank: r.rank, ex: r.ex });
+  });
+  res.sort((a, b) => a.rank - b.rank || (a.e.w.de || '').localeCompare(b.e.w.de || '', 'de'));
+  searchSt.results = res;
+  searchSt.shown = 0;
+  $('search-list').textContent = '';
+  const none = !q && !cat && !searchSt.pile && !searchSt.verb;
+  const cnt = $('search-count');
+  if (none) { cnt.textContent = 'Gib ein deutsches Wort, Farsi oder die Umschrift ein. Gesucht wird auch in den Beispielsätzen.'; $('search-more').classList.add('hidden'); return; }
+  const nWord = res.filter(r => r.rank < 3).length, nEx = res.length - nWord;
+  cnt.textContent = res.length ? (res.length + (res.length === 1 ? ' Treffer' : ' Treffer') + (nEx && nWord ? ' (' + nEx + ' nur in Beispielsätzen)' : '')) : 'Keine Treffer. Probiere eine kürzere Schreibweise.';
+  renderSearchMore();
+}
+function renderSearchMore() {
+  const list = $('search-list'), q = normQ($('search-q').value);
+  const next = searchSt.results.slice(searchSt.shown, searchSt.shown + 40);
+  next.forEach((r, i) => {
+    const idx = searchSt.shown + i;
+    if (r.rank === 3 && (idx === 0 || searchSt.results[idx - 1].rank < 3)) {
+      const g = document.createElement('div'); g.className = 'sgroup'; g.textContent = 'Treffer in Beispielsätzen'; list.appendChild(g);
+    }
+    list.appendChild(searchHit(r, q));
+  });
+  searchSt.shown += next.length;
+  $('search-more').classList.toggle('hidden', searchSt.shown >= searchSt.results.length);
+}
+function searchHit(r, q) {
+  const w = r.e.w;
+  const box = document.createElement('div'); box.className = 'shit';
+  const l1 = document.createElement('div'); l1.className = 'l1';
+  const left = document.createElement('div');
+  const de = document.createElement('div'); de.className = 'sde0'; hlText(de, w.de, q);
+  const fin = document.createElement('div'); fin.className = 'sfin0';
+  if (state.tr === 'bh') fin.textContent = T(w.fin); else hlText(fin, w.fin, q);
+  left.append(de, fin);
+  const right = document.createElement('div'); right.style.textAlign = 'right';
+  const fa = document.createElement('div'); fa.className = 'sfa0'; fa.lang = 'fa'; hlText(fa, w.fa, q);
+  fa.appendChild(spk(w.fa, w.tts));
+  right.appendChild(fa);
+  l1.append(left, right);
+  box.appendChild(l1);
+  if (r.rank === 3 && r.ex != null) {
+    const s = w.bsp[r.ex];
+    const ie = document.createElement('div'); ie.className = 'sinex';
+    const sfa = document.createElement('div'); sfa.className = 'sfa'; sfa.lang = 'fa'; hlText(sfa, s.fa, q);
+    const sfin = document.createElement('div'); sfin.className = 'sfin'; if (state.tr === 'bh') sfin.textContent = T(s.fin); else hlText(sfin, s.fin, q);
+    const sde = document.createElement('div'); sde.className = 'sde'; hlText(sde, s.de, q);
+    ie.append(sfa, sfin, sde);
+    box.appendChild(ie);
+  }
+  const meta = document.createElement('div'); meta.className = 'smeta';
+  r.e.cats.forEach(t => { const c = document.createElement('span'); c.className = 'scat'; c.textContent = t; meta.appendChild(c); });
+  const it = state.items[w.id];
+  if (it) { const s = document.createElement('span'); s.className = 'sstate ' + (it.pile ? 'n' : 'k'); s.textContent = it.pile ? 'nicht gewusst' : 'gewusst'; meta.appendChild(s); }
+  if (meta.childNodes.length) box.appendChild(meta);
+  let det = null;
+  box.onclick = () => {
+    if (det) { det.remove(); det = null; box.classList.remove('open'); return; }
+    det = document.createElement('div'); det.className = 'sdetail';
+    const ex = document.createElement('div'); fillExamples(ex, w);
+    const syn = document.createElement('div'); syn.className = 'synonyms'; const hs = fillSynonyms(syn, w.id);
+    const ant = document.createElement('div'); ant.className = 'synonyms'; const ha = fillAntonyms(ant, w.id);
+    det.appendChild(ex); if (hs) det.appendChild(syn); if (ha) det.appendChild(ant);
+    const ci = conjFor(w.id);
+    if (ci >= 0) {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'btn small'; b.textContent = 'Konjugieren';
+      b.onclick = e => { e.stopPropagation(); openConj(ci); };
+      det.appendChild(b);
+    }
+    det.onclick = e => e.stopPropagation();
+    box.appendChild(det); box.classList.add('open');
+  };
+  return box;
+}
+function openSearch() {
+  searchCatOptions();
+  show('s-search');
+  runSearch();
+  setTimeout(() => { try { $('search-q').focus(); } catch (e) {} }, 50);
+}
+function setupSearch() {
+  $('search-open').onclick = openSearch;
+  $('search-back').onclick = () => show('s-home');
+  let t = null;
+  $('search-q').oninput = () => { clearTimeout(t); t = setTimeout(runSearch, 120); };
+  $('search-cat').onchange = runSearch;
+  const tog = (id, key) => { $(id).onclick = () => { searchSt[key] = !searchSt[key]; $(id).setAttribute('aria-pressed', String(searchSt[key])); runSearch(); }; };
+  tog('search-f-pile', 'pile'); tog('search-f-verb', 'verb');
+  $('search-more').onclick = renderSearchMore;
+}
+
 function openConj(idx) {
-  conjFrom = $('s-card').classList.contains('on') ? 's-card' : 's-home';
+  conjFrom = $('s-card').classList.contains('on') ? 's-card' : ($('s-search').classList.contains('on') ? 's-search' : 's-home');
   $('conj-q').value = '';
   conjSel.idx = idx >= 0 ? idx : (conjSel.idx >= 0 ? conjSel.idx : Math.max(0, conjItems.findIndex(c => c.base.k === 'raftan' && !c.nom)));
   conjOptions();
@@ -1014,6 +1198,7 @@ fetch('data/vocab.json')
     if (window.Konj && Array.isArray(verbs) && verbs.length) { try { buildConjItems(verbs); } catch (e) { conjItems = []; } }
     if (window.Konj && Array.isArray(verbs)) Konj.setVerbs(verbs);
     setupConj();
+    setupSearch();
     load();
     setupFilter();
     syncToggles();
@@ -1035,7 +1220,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v58';
+const BUILD = 'v59';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden

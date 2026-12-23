@@ -87,7 +87,10 @@ document.documentElement.dataset.theme=t;})();
     </div>
 
     <button class="btn main" id="start">Session starten (20 Karten)</button>
-    <button class="btn ghost" id="conj-open" type="button">Verben konjugieren</button>
+    <div class="row2 openrow">
+      <button class="btn ghost" id="search-open" type="button">🔍 Wörter suchen</button>
+      <button class="btn ghost" id="conj-open" type="button">Verben konjugieren</button>
+    </div>
 
     <div class="row2 small-gap">
       <button class="btn ghost" id="export">Sichern</button>
@@ -125,6 +128,25 @@ document.documentElement.dataset.theme=t;})();
       <button class="btn ghost" id="next">Weiter →</button>
     </div>
     <button class="btn ghost" id="abort">Session abbrechen</button>
+  </section>
+
+  <!-- Wörter suchen -->
+  <section class="screen" id="s-search">
+    <div class="row2 conj-top">
+      <button class="btn ghost" id="search-back" type="button">← Zurück</button>
+      <div class="label conj-title">Wörter suchen</div>
+    </div>
+    <div class="searchbox">
+      <input type="search" id="search-q" class="field" placeholder="Deutsch, Farsi oder Umschrift" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Wort suchen">
+    </div>
+    <select id="search-cat" class="field" aria-label="Kategorie"><option value="">Alle Kategorien</option></select>
+    <div class="schips" role="group" aria-label="Filter">
+      <button type="button" class="schip" id="search-f-pile" aria-pressed="false">nur „nicht gewusst“</button>
+      <button type="button" class="schip" id="search-f-verb" aria-pressed="false">nur Verben</button>
+    </div>
+    <div class="scount" id="search-count"></div>
+    <div id="search-list"></div>
+    <button class="btn ghost hidden" id="search-more" type="button">Weitere Treffer anzeigen</button>
   </section>
 
   <!-- Konjugieren -->
