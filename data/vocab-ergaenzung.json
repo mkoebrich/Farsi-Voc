@@ -1411,5 +1411,1067 @@
   "manuell": true,
   "tts": "عَطرفُروشی",
   "stamm": "forushi"
+ },
+ {
+  "id": 4301,
+  "fa": "زن و مرد",
+  "fin": "zan-o-mard",
+  "de": "Frauen und Männer; Leute",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "زَن و مَرد"
+ },
+ {
+  "id": 4302,
+  "fa": "زن و شوهر",
+  "fin": "zan-o-shohar",
+  "de": "Ehepaar",
+  "bsp": [
+   {
+    "fa": "اون‌ها زن و شوهرن.",
+    "fin": "unā zan-o-shoharan.",
+    "de": "Sie sind ein Ehepaar.",
+    "quelle": "neu",
+    "tts": "اون‌ها زَن و شوهَرَن."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "زَن و شوهَر"
+ },
+ {
+  "id": 4303,
+  "fa": "شب و روز",
+  "fin": "shab-o-ruz",
+  "de": "Tag und Nacht; rund um die Uhr",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "شَب و روز"
+ },
+ {
+  "id": 4304,
+  "fa": "پیر و جوان",
+  "fin": "pir-o-javān",
+  "de": "Alt und Jung",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پیر و جَوان"
+ },
+ {
+  "id": 4305,
+  "fa": "کوچک و بزرگ",
+  "fin": "kuchak-o-bozorg",
+  "de": "Klein und Groß; alle",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کوچَک و بُزُرگ"
+ },
+ {
+  "id": 4306,
+  "fa": "کم و بیش",
+  "fin": "kam-o-bish",
+  "de": "mehr oder weniger",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کَم و بیش"
+ },
+ {
+  "id": 4307,
+  "fa": "بالا و پایین",
+  "fin": "bālā-o-pāyin",
+  "de": "oben und unten; auf und ab",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "بالا و پایین"
+ },
+ {
+  "id": 4308,
+  "fa": "دور و بر",
+  "fin": "dur-o-bar",
+  "de": "Umgebung",
+  "bsp": [
+   {
+    "fa": "دور و بر خونه‌مون یه پارک هست.",
+    "fin": "dur-o-bar-e khune-mun ye pārk hast.",
+    "de": "In der Nähe unseres Hauses gibt es einen Park.",
+    "quelle": "neu",
+    "tts": "دور و بَرِ خونه‌مون یه پارک هَست."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دور و بَر"
+ },
+ {
+  "id": 4309,
+  "fa": "دل و جان",
+  "fin": "del-o-jān",
+  "de": "von ganzem Herzen",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دِل و جان"
+ },
+ {
+  "id": 4310,
+  "fa": "پوست و استخوان",
+  "fin": "pust-o-ostokhān",
+  "de": "spindeldürr (Haut und Knochen)",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پوست و اُستُخوان"
+ },
+ {
+  "id": 4311,
+  "fa": "دست و پا",
+  "fin": "dast-o-pā",
+  "de": "Hände und Füße; Glieder",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دَست و پا"
+ },
+ {
+  "id": 4312,
+  "fa": "قوم و خویش",
+  "fin": "ghom-o-khish",
+  "de": "Verwandtschaft",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "قوم و خویش"
+ },
+ {
+  "id": 4313,
+  "fa": "دوست و آشنا",
+  "fin": "dust-o-āshnā",
+  "de": "Freunde und Bekannte",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دوست و آشنا"
+ },
+ {
+  "id": 4314,
+  "fa": "آب و هوا",
+  "fin": "āb-o-havā",
+  "de": "Klima",
+  "bsp": [
+   {
+    "fa": "آب و هوای تهران خشکه.",
+    "fin": "āb-o-havā-ye tehrun khoshke.",
+    "de": "Das Klima in Teheran ist trocken.",
+    "quelle": "neu",
+    "tts": "آب و هَوایِ تِهرون خُشکه."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "آب و هَوا"
+ },
+ {
+  "id": 4315,
+  "fa": "آداب و رسوم",
+  "fin": "ādāb-o-rosum",
+  "de": "Sitten und Bräuche",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "آداب و رُسوم"
+ },
+ {
+  "id": 4316,
+  "fa": "راه و رسم",
+  "fin": "rāh-o-rasm",
+  "de": "Sitte; die richtige Art und Weise",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "راه و رَسم"
+ },
+ {
+  "id": 4317,
+  "fa": "سر و صدا",
+  "fin": "sar-o-sedā",
+  "de": "Lärm",
+  "bsp": [
+   {
+    "fa": "این‌قدر سر و صدا نکن!",
+    "fin": "inghadr sar-o-sedā nakon!",
+    "de": "Mach nicht so viel Lärm!",
+    "quelle": "neu",
+    "tts": "اینقَدر سَر و صِدا نَکُن!"
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "سَر و صِدا"
+ },
+ {
+  "id": 4318,
+  "fa": "شکل و شمایل",
+  "fin": "shekl-o-shamāyel",
+  "de": "Aussehen",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "شِکل و شَمایِل"
+ },
+ {
+  "id": 4319,
+  "fa": "سر و وضع",
+  "fin": "sar-o-vaz'",
+  "de": "Aufmachung, Äußeres",
+  "bsp": [
+   {
+    "fa": "سر و وضعش خیلی مرتبه.",
+    "fin": "sar-o-vaz'esh kheyli morattabe.",
+    "de": "Er/Sie ist sehr gepflegt.",
+    "quelle": "neu",
+    "tts": "سَر و وَضعِش خیلی مُرَتَبه."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "سَر و وَضع"
+ },
+ {
+  "id": 4320,
+  "fa": "رنگ و رو",
+  "fin": "rang-o-ru",
+  "de": "Gesichtsfarbe; Aussehen",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "رَنگ و رو"
+ },
+ {
+  "id": 4321,
+  "fa": "خانه و زندگی",
+  "fin": "khāne-o-zendegi",
+  "de": "Haushalt; Haus und Hof",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "خانه و زِندِگی"
+ },
+ {
+  "id": 4322,
+  "fa": "قرار و مدار",
+  "fin": "gharār-o-madār",
+  "de": "Abmachung, Vereinbarung",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "قَرار و مَدار"
+ },
+ {
+  "id": 4323,
+  "fa": "قول و قرار",
+  "fin": "ghol-o-gharār",
+  "de": "Abmachung, Versprechen",
+  "bsp": [
+   {
+    "fa": "با هم قول و قرار گذاشتیم.",
+    "fin": "bā ham ghol-o-gharār gozāshtim.",
+    "de": "Wir haben etwas abgemacht.",
+    "quelle": "neu",
+    "tts": "با هَم قول و قَرار گُذاشتیم."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "قول و قَرار"
+ },
+ {
+  "id": 4324,
+  "fa": "گریه و زاری",
+  "fin": "gerye-o-zāri",
+  "de": "Weinen und Klagen; Gejammer",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "گِریه و زاری"
+ },
+ {
+  "id": 4325,
+  "fa": "درد و دل",
+  "fin": "dard-o-del",
+  "de": "sein Herz ausschütten",
+  "bsp": [
+   {
+    "fa": "دیشب با دوستم درد و دل کردم.",
+    "fin": "dishab bā dustam dard-o-del kardam.",
+    "de": "Gestern Abend habe ich meiner Freundin mein Herz ausgeschüttet.",
+    "quelle": "neu",
+    "tts": "دیشَب با دوستَم دَرد و دِل کَردَم."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دَرد و دِل"
+ },
+ {
+  "id": 4326,
+  "fa": "کم و کاستی",
+  "fin": "kam-o-kāsti",
+  "de": "Mängel",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کَم و کاستی"
+ },
+ {
+  "id": 4327,
+  "fa": "رفت‌وآمد",
+  "fin": "raft-o-āmad",
+  "de": "Verkehr; Umgang, Besuche",
+  "bsp": [
+   {
+    "fa": "با همسایه‌ها رفت و آمد داریم.",
+    "fin": "bā hamsāye-hā raft-o-āmad dārim.",
+    "de": "Wir besuchen uns gegenseitig mit den Nachbarn.",
+    "quelle": "neu",
+    "tts": "با هَمسایه‌ها رَفت و آمَد داریم."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "رَفت‌وآمَد"
+ },
+ {
+  "id": 4328,
+  "fa": "رفت و برگشت",
+  "fin": "raft-o-bargasht",
+  "de": "Hin- und Rückfahrt",
+  "bsp": [
+   {
+    "fa": "یه بلیت رفت و برگشت می‌خوام.",
+    "fin": "ye belit-e raft-o-bargasht mikhām.",
+    "de": "Ich möchte eine Hin- und Rückfahrkarte.",
+    "quelle": "neu",
+    "tts": "یه بِلیتِ رَفت و بَرگَشت می‌خوام."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "رَفت و بَرگَشت"
+ },
+ {
+  "id": 4329,
+  "fa": "خرید و فروش",
+  "fin": "kharid-o-forush",
+  "de": "Handel, An- und Verkauf",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "خَرید و فُروش"
+ },
+ {
+  "id": 4330,
+  "fa": "زدوخورد",
+  "fin": "zad-o-khord",
+  "de": "Prügelei, Handgemenge",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "زَدوخورد"
+ },
+ {
+  "id": 4331,
+  "fa": "ساخت‌وساز",
+  "fin": "sākht-o-sāz",
+  "de": "Bauwesen",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "ساخت‌وساز"
+ },
+ {
+  "id": 4332,
+  "fa": "شست‌وشو",
+  "fin": "shost-o-shu",
+  "de": "Waschen, Reinigung",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "شُست‌وشو"
+ },
+ {
+  "id": 4333,
+  "fa": "خورد و خوراک",
+  "fin": "khord-o-khorāk",
+  "de": "Essen, Verpflegung",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "خورد و خوراک"
+ },
+ {
+  "id": 4334,
+  "fa": "پیچ و تاب",
+  "fin": "pich-o-tāb",
+  "de": "Windungen, Verwicklung",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پیچ و تاب"
+ },
+ {
+  "id": 4335,
+  "fa": "گیرودار",
+  "fin": "gir-o-dār",
+  "de": "Trubel, Wirren",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "گیرودار"
+ },
+ {
+  "id": 4336,
+  "fa": "کار و بار",
+  "fin": "kār-o-bār",
+  "de": "Geschäfte, Arbeit",
+  "bsp": [
+   {
+    "fa": "کار و بار چطوره؟",
+    "fin": "kār-o-bār chetore?",
+    "de": "Wie laufen die Geschäfte?",
+    "quelle": "neu",
+    "tts": "کار و بار چطوره؟"
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کار و بار"
+ },
+ {
+  "id": 4337,
+  "fa": "بی‌نام و نشان",
+  "fin": "bi-nām-o-neshān",
+  "de": "unbekannt (ohne Namen und Zeichen)",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "بی‌نام و نِشان"
+ },
+ {
+  "id": 4338,
+  "fa": "گاه و بی‌گاه",
+  "fin": "gāh-o-bigāh",
+  "de": "ab und zu",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "گاه و بی‌گاه"
+ },
+ {
+  "id": 4339,
+  "fa": "کار و زندگی",
+  "fin": "kār-o-zendegi",
+  "de": "Arbeit und Alltag",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کار و زِندِگی"
+ },
+ {
+  "id": 4340,
+  "fa": "حرف و حدیث",
+  "fin": "harf-o-hadis",
+  "de": "Gerede, Klatsch",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "حَرف و حَدیث"
+ },
+ {
+  "id": 4341,
+  "fa": "قیل و قال",
+  "fin": "ghil-o-ghāl",
+  "de": "Gerede, Streiterei",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "قیل و قال"
+ },
+ {
+  "id": 4342,
+  "fa": "کم و کسر",
+  "fin": "kam-o-kasr",
+  "de": "Mängel, Fehlendes",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کَم و کَسر"
+ },
+ {
+  "id": 4343,
+  "fa": "عیب و ایراد",
+  "fin": "eyb-o-irād",
+  "de": "Fehler und Mängel",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "عِیب و ایراد"
+ },
+ {
+  "id": 4344,
+  "fa": "حساب و کتاب",
+  "fin": "hesāb-o-ketāb",
+  "de": "Abrechnung; Ordnung",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "حِساب و کِتاب"
+ },
+ {
+  "id": 4345,
+  "fa": "سر و کله",
+  "fin": "sar-o-kalle",
+  "de": "auftauchen (sar-o-kalle peydā shodan)",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "سَر و کَلِه"
+ },
+ {
+  "id": 4346,
+  "fa": "غم و غصه",
+  "fin": "gham-o-ghosse",
+  "de": "Kummer, Sorgen",
+  "bsp": [
+   {
+    "fa": "غم و غصه نخور!",
+    "fin": "gham-o-ghosse nakhor!",
+    "de": "Mach dir keine Sorgen!",
+    "quelle": "neu",
+    "tts": "غَم و غُصه نَخور!"
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "غَم و غُصه"
+ },
+ {
+  "id": 4347,
+  "fa": "ناز و نعمت",
+  "fin": "nāz-o-ne'mat",
+  "de": "Wohlstand, Luxus",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "ناز و نِعمَت"
+ },
+ {
+  "id": 4348,
+  "fa": "نان و نمک",
+  "fin": "nān-o-namak",
+  "de": "Brot und Salz; Gastfreundschaft",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "نان و نَمَک"
+ },
+ {
+  "id": 4349,
+  "fa": "نان و آب",
+  "fin": "nān-o-āb",
+  "de": "Lebensunterhalt",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "نان و آب"
+ },
+ {
+  "id": 4350,
+  "fa": "راه و چاه",
+  "fin": "rāh-o-chāh",
+  "de": "Kniffe; wie es läuft",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "راه و چاه"
+ },
+ {
+  "id": 4351,
+  "fa": "بده‌بستان",
+  "fin": "bede-bestān",
+  "de": "Geben und Nehmen; Austausch",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "بِده‌بِستان"
+ },
+ {
+  "id": 4352,
+  "fa": "تر و تازه",
+  "fin": "tar-o-tāze",
+  "de": "ganz frisch",
+  "bsp": [
+   {
+    "fa": "نون تر و تازه خریدم.",
+    "fin": "nun-e tar-o-tāze kharidam.",
+    "de": "Ich habe ganz frisches Brot gekauft.",
+    "quelle": "neu",
+    "tts": "نونِ تَر و تازه خَریدَم."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "تَر و تازه"
+ },
+ {
+  "id": 4353,
+  "fa": "آب و جارو",
+  "fin": "āb-o-jāru",
+  "de": "Reinigung (Wasser und Besen)",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "آب و جارو"
+ },
+ {
+  "id": 4354,
+  "fa": "ریخت‌وپاش",
+  "fin": "rikht-o-pāsh",
+  "de": "Verschwendung",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "ریخت‌وپاش"
+ },
+ {
+  "id": 4355,
+  "fa": "کش و قوس",
+  "fin": "kesh-o-ghos",
+  "de": "Dehnen, Strecken",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کِش و قوس"
+ },
+ {
+  "id": 4356,
+  "fa": "کتاب متاب",
+  "fin": "ketāb-metāb",
+  "de": "Bücher und so weiter",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کِتاب مِتاب"
+ },
+ {
+  "id": 4357,
+  "fa": "میوه پیوه",
+  "fin": "mive-pive",
+  "de": "Obst und so weiter",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "میوه پیوه"
+ },
+ {
+  "id": 4358,
+  "fa": "آب ماب",
+  "fin": "āb-māb",
+  "de": "Wasser und so weiter",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "آب ماب"
+ },
+ {
+  "id": 4359,
+  "fa": "چیز میز",
+  "fin": "chiz-miz",
+  "de": "Zeug, Kram",
+  "bsp": [
+   {
+    "fa": "چیز میز لازم نداری؟",
+    "fin": "chiz-miz lāzem nadāri?",
+    "de": "Brauchst du irgendwas?",
+    "quelle": "neu",
+    "tts": "چیز میز لازِم نَداری؟"
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "چیز میز"
+ },
+ {
+  "id": 4360,
+  "fa": "درس مرس",
+  "fin": "dars-mars",
+  "de": "Unterricht und so",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دَرس مَرس"
+ },
+ {
+  "id": 4361,
+  "fa": "پول مول",
+  "fin": "pul-mul",
+  "de": "Geld und so",
+  "bsp": [
+   {
+    "fa": "پول مول ندارم.",
+    "fin": "pul-mul nadāram.",
+    "de": "Ich habe kein Geld oder so.",
+    "quelle": "neu",
+    "tts": "پول مول نَدارَم."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پول مول"
+ },
+ {
+  "id": 4362,
+  "fa": "غذا مذا",
+  "fin": "ghazā-mazā",
+  "de": "Essen und so",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "غَذا مَذا"
+ },
+ {
+  "id": 4363,
+  "fa": "لباس مباس",
+  "fin": "lebās-mebās",
+  "de": "Klamotten und so",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "لِباس مِباس"
+ },
+ {
+  "id": 4364,
+  "fa": "خرت و پرت",
+  "fin": "khert-o-pert",
+  "de": "Krimskrams, Plunder",
+  "bsp": [
+   {
+    "fa": "کیفم پر از خرت و پرته.",
+    "fin": "kifam por az khert-o-perte.",
+    "de": "Meine Tasche ist voller Krimskrams.",
+    "quelle": "neu",
+    "tts": "کیفَم پُر اَز خِرت و پِرته."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "خِرت و پِرت"
+ },
+ {
+  "id": 4365,
+  "fa": "چرت و پرت",
+  "fin": "chert-o-pert",
+  "de": "Quatsch, Unsinn",
+  "bsp": [
+   {
+    "fa": "چرت و پرت نگو!",
+    "fin": "chert-o-pert nagu!",
+    "de": "Red keinen Quatsch!",
+    "quelle": "neu",
+    "tts": "چِرت و پِرت نَگو!"
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "چِرت و پِرت"
+ },
+ {
+  "id": 4366,
+  "fa": "پرت و پلا",
+  "fin": "part-o-palā",
+  "de": "Unsinn, wirres Zeug",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پَرت و پَلا"
+ },
+ {
+  "id": 4367,
+  "fa": "شل و ول",
+  "fin": "shol-o-vel",
+  "de": "schlaff, lasch",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "شُل و وِل"
+ },
+ {
+  "id": 4368,
+  "fa": "جمع و جور",
+  "fin": "jam'-o-jur",
+  "de": "ordentlich, aufgeräumt",
+  "bsp": [
+   {
+    "fa": "اتاقت رو جمع و جور کن.",
+    "fin": "otāghet ro jam'-o-jur kon.",
+    "de": "Räum dein Zimmer auf.",
+    "quelle": "neu",
+    "tts": "اتاقِت رو جَمع و جور کُن."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "جَمع و جور"
+ },
+ {
+  "id": 4369,
+  "fa": "تق و لق",
+  "fin": "tagh-o-lagh",
+  "de": "wackelig, klapprig",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "تَق و لَق"
+ },
+ {
+  "id": 4370,
+  "fa": "قاطی‌پاتی",
+  "fin": "ghāti-pāti",
+  "de": "völlig durcheinander",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "قاطی‌پاتی"
+ },
+ {
+  "id": 4371,
+  "fa": "چرب و چیلی",
+  "fin": "charb-o-chili",
+  "de": "sehr fettig, schmierig",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "چَرب و چیلی"
+ },
+ {
+  "id": 4372,
+  "fa": "پول و پله",
+  "fin": "pul-o-pale",
+  "de": "Geld, Kohle",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پول و پُله"
+ },
+ {
+  "id": 4373,
+  "fa": "لت و پار",
+  "fin": "lat-o-pār",
+  "de": "zerfetzt, übel zugerichtet",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "لَت و پار"
+ },
+ {
+  "id": 4374,
+  "fa": "تک و توک",
+  "fin": "tak-o-tuk",
+  "de": "vereinzelt",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "تَک و توک"
+ },
+ {
+  "id": 4375,
+  "fa": "خروپف",
+  "fin": "khorr-o-pof",
+  "de": "Schnarchen",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "خُروپُف"
+ },
+ {
+  "id": 4376,
+  "fa": "سفید سفید",
+  "fin": "sefid-e sefid",
+  "de": "schneeweiß, ganz weiß",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "سَفیدِ سَفید"
+ },
+ {
+  "id": 4377,
+  "fa": "آبی آبی",
+  "fin": "ābi-ye ābi",
+  "de": "tiefblau",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "آبیِ آبی"
+ },
+ {
+  "id": 4378,
+  "fa": "توپ توپ",
+  "fin": "tup-e tup",
+  "de": "topfit, bestens",
+  "bsp": [
+   {
+    "fa": "حالم توپِ توپه.",
+    "fin": "hālam tup-e tupe.",
+    "de": "Mir geht's bestens.",
+    "quelle": "neu",
+    "tts": "حالَم توپِ توپه."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "توپِ توپ"
+ },
+ {
+  "id": 4379,
+  "fa": "بیست بیست",
+  "fin": "bist-e bist",
+  "de": "perfekt, hervorragend",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "بیستِ بیست"
+ },
+ {
+  "id": 4380,
+  "fa": "یواش یواش",
+  "fin": "yavāsh-yavāsh",
+  "de": "ganz langsam, ganz leise",
+  "bsp": [
+   {
+    "fa": "یواش یواش برو.",
+    "fin": "yavāsh-yavāsh boro.",
+    "de": "Fahr ganz langsam.",
+    "quelle": "neu",
+    "tts": "یَواش یَواش بُرو."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "یَواش یَواش"
+ },
+ {
+  "id": 4381,
+  "fa": "تند تند",
+  "fin": "tond-tond",
+  "de": "sehr schnell",
+  "bsp": [
+   {
+    "fa": "تند تند حرف می‌زنه.",
+    "fin": "tond-tond harf mizane.",
+    "de": "Er/Sie redet sehr schnell.",
+    "quelle": "neu",
+    "tts": "تُند تُند حَرف می‌زَنه."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "تُند تُند"
+ },
+ {
+  "id": 4382,
+  "fa": "کم کم",
+  "fin": "kam-kam",
+  "de": "nach und nach, allmählich",
+  "bsp": [
+   {
+    "fa": "کم کم یاد می‌گیرم.",
+    "fin": "kam-kam yād migiram.",
+    "de": "Ich lerne es nach und nach.",
+    "quelle": "neu",
+    "tts": "کَم کَم یاد می‌گیرَم."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "کَم کَم"
+ },
+ {
+  "id": 4383,
+  "fa": "آهسته آهسته",
+  "fin": "āheste-āheste",
+  "de": "ganz langsam, nach und nach",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "آهِسته آهِسته"
+ },
+ {
+  "id": 4384,
+  "fa": "دسته دسته",
+  "fin": "daste-daste",
+  "de": "gruppenweise, haufenweise",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دَسته دَسته"
+ },
+ {
+  "id": 4385,
+  "fa": "تکه تکه",
+  "fin": "tekke-tekke",
+  "de": "in Stücken",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "تِکه تِکه"
+ },
+ {
+  "id": 4386,
+  "fa": "رنگارنگ",
+  "fin": "rang-ā-rang",
+  "de": "bunt, vielfarbig",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "رَنگارَنگ"
+ },
+ {
+  "id": 4387,
+  "fa": "روبه‌رو",
+  "fin": "ru-be-ru",
+  "de": "gegenüber",
+  "bsp": [
+   {
+    "fa": "بانک روبه‌روی مدرسه‌ست.",
+    "fin": "bānk ru-be-ru-ye madrese-ast.",
+    "de": "Die Bank ist gegenüber der Schule.",
+    "quelle": "neu",
+    "tts": "بانک روبه‌روی مَدرِسه‌ست."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "روبه‌رو"
+ },
+ {
+  "id": 4388,
+  "fa": "پچ‌پچ",
+  "fin": "pech-pech",
+  "de": "Tuscheln",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پِچ‌پِچ"
+ },
+ {
+  "id": 4389,
+  "fa": "بزن‌بزن",
+  "fin": "bezan-bezan",
+  "de": "Schlägerei",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "بِزَن‌بِزَن"
+ },
+ {
+  "id": 4390,
+  "fa": "بگیربگیر",
+  "fin": "begir-begir",
+  "de": "Razzia, Verhaftungswelle",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "بِگیربِگیر"
+ },
+ {
+  "id": 4391,
+  "fa": "بدو بدو",
+  "fin": "bedo-bedo",
+  "de": "Hetze, Rennerei",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "بِدو بِدو"
+ },
+ {
+  "id": 4392,
+  "fa": "دو سه",
+  "fin": "do-se",
+  "de": "zwei, drei; ein paar",
+  "bsp": [
+   {
+    "fa": "دو سه تا سیب بخر.",
+    "fin": "do-se tā sib bekhar.",
+    "de": "Kauf zwei, drei Äpfel.",
+    "quelle": "neu",
+    "tts": "دو سه تا سیب بِخَر."
+   }
+  ],
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "دو سه"
+ },
+ {
+  "id": 4393,
+  "fa": "پنج شش",
+  "fin": "panj-shesh",
+  "de": "etwa fünf, sechs",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "پَنج شِش"
+ },
+ {
+  "id": 4394,
+  "fa": "هفت هشت",
+  "fin": "haft-hasht",
+  "de": "etwa sieben, acht",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "هَفت هَشت"
+ },
+ {
+  "id": 4395,
+  "fa": "آش و لاش",
+  "fin": "āsh-o-lāsh",
+  "de": "fix und fertig, kaputt",
+  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
+  "manuell": true,
+  "tts": "آش و لاش"
  }
 ]

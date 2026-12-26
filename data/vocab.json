@@ -1951,28 +1951,28 @@
  },
  {
   "id": 64,
-  "fa": "گفتگو کردن",
+  "fa": "گفت‌وگو کردن",
   "fin": "goft-o-gu kardan",
-  "de": "besprechen, sich unterhalten",
+  "de": "sich unterhalten, ein Gespräch führen",
   "bsp": [
    {
-    "fa": "با دوستم گفتگو کردم.",
+    "fa": "با دوستم گفت‌وگو کردم.",
     "fin": "bā dustam goft-o-gu kardam.",
     "de": "Ich habe mich mit meinem Freund unterhalten.",
     "quelle": "CSV",
-    "tts": "با دوستَم گُفتُگو کَردَم."
+    "tts": "با دوستَم گُفت‌وگو کَردَم."
    },
    {
-    "fa": "ما درباره‌ی کار گفتگو کردیم.",
+    "fa": "ما درباره‌ی کار گفت‌وگو کردیم.",
     "fin": "mā darbāre-ye kār goft-o-gu kardim.",
     "de": "Wir haben über die Arbeit gesprochen.",
     "quelle": "neu",
-    "tts": "ما دَرباره‌ی کار گُفتُگو کَردیم."
+    "tts": "ما دَرباره‌ی کار گُفت‌وگو کَردیم."
    }
   ],
   "quelle": "Ba ham, CSV Zeile 65",
   "manuell": false,
-  "tts": "گُفتُگو کَردَن"
+  "tts": "گُفت‌وگو کَردَن"
  },
  {
   "id": 65,
@@ -18929,11 +18929,11 @@
     "tts": "بَه بَه! چه بوی خوبی!"
    },
    {
-    "fa": "به به، این غذا عالی است.",
-    "fin": "bah bah, in ghazā āli ast.",
+    "fa": "به به، این غذا عالیه.",
+    "fin": "bah bah, in ghazā ālie.",
     "de": "Mjam, dieses Essen ist super.",
     "quelle": "neu",
-    "tts": "بَه بَه، این غَذا عالی اَست."
+    "tts": "بَه بَه، این غَذا عالیه."
    }
   ],
   "quelle": "Kursnotizen",
@@ -20389,7 +20389,7 @@
  {
   "id": 3068,
   "fa": "خواهر و برادر",
-  "fin": "khāhar-o barādar",
+  "fin": "khāhar-o-barādar",
   "de": "Geschwister",
   "bsp": [
    {
@@ -20593,7 +20593,7 @@
   "id": 3076,
   "fa": "جست‌وجو",
   "fin": "jost-o-ju",
-  "de": "Suche, suchen",
+  "de": "Suche, Recherche",
   "bsp": [
    {
     "fa": "در اینترنت جست‌وجو کردم.",
