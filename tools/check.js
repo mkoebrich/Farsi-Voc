@@ -23,6 +23,27 @@ const merged = /MERGED\s*=\s*(\{[^}]*\})/.exec(read('app.js'));
 if (merged) for (const [a, b] of Object.entries(eval('(' + merged[1] + ')'))) { if (ids.has(+a)) err('MERGED: ID ' + a + ' sollte zusammengeführt sein, existiert aber noch'); if (!ids.has(+b)) err('MERGED: Ziel ' + b + ' fehlt'); }
 console.log('Einträge:', all.length, 'eindeutige IDs:', ids.size);
 
+// ---- Wortstämme ----
+const stripN = s => (s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[-'’`ʼ!?.,]/g, '').toLowerCase();
+const stemSd = json('data/stamm-de.json');
+const stemGroups = {};
+let nStem = 0;
+for (const e of all) {
+  if (!('stamm' in e)) continue;
+  nStem++;
+  if (typeof e.stamm !== 'string' || !e.stamm.trim()) { err('#' + e.id + ': stamm ist leer'); continue; }
+  if (!stripN(e.fin).includes(stripN(e.stamm))) err('#' + e.id + ': Stamm „' + e.stamm + '“ kommt nicht in „' + e.fin + '“ vor');
+  (stemGroups[e.stamm] = stemGroups[e.stamm] || []).push(e.id);
+}
+for (const [k, g] of Object.entries(stemGroups)) {
+  if (g.length < 2) err('Stamm „' + k + '“ hat nur ein Wort');
+  const i = stemSd[k];
+  if (!i || !i.fa || !i.stammDe) err('stamm-de.json: Eintrag für „' + k + '“ unvollständig');
+}
+for (const k of Object.keys(stemSd)) if (!stemGroups[k]) err('stamm-de.json: „' + k + '“ wird von keinem Wort benutzt');
+if (!(stemGroups['bāzi'] || []).includes(303) || !(stemGroups['bāzi'] || []).includes(304)) err('Stamm „bāzi“ enthält nicht 303 und 304');
+console.log('Wörter mit Stamm:', nStem, 'Stämme:', Object.keys(stemGroups).length);
+
 // ---- Formen ----
 require(path.join(root, 'konj.js'));
 const K = globalThis.Konj;

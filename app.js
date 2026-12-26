@@ -295,7 +295,8 @@ function buildSession() {
 let deck = [];       // Reihenfolge der Karten dieser Session
 let pos = 0;         // aktuelle Karte
 let ans = {};        // id -> true (gewusst) / false (nicht gewusst); fehlt = noch nicht bearbeitet
-let mode = 'main';   // 'main' = normale Session, 'pile' = Stapel „nicht gewusst“
+let mode = 'main';   // 'main' = normale Session, 'pile' = Stapel „nicht gewusst“, 'stem' = Üben eines Wortstamms
+let stemCur = '';
 
 function begin(ids, m) {
   deck = ids; ans = {}; pos = 0; mode = m;
@@ -376,7 +377,7 @@ function drawStrip() {
 function updateLive() {
   const done = Object.keys(ans).length;
   $('bar').style.width = (deck.length ? done / deck.length * 100 : 0) + '%';
-  $('pos').textContent = 'Karte ' + (pos + 1) + ' von ' + deck.length + (mode === 'pile' ? ' (nicht gewusst)' : '') + (mode === 'main' && sessNote ? ' · ' + sessNote : '');
+  $('pos').textContent = 'Karte ' + (pos + 1) + ' von ' + deck.length + (mode === 'pile' ? ' (nicht gewusst)' : '') + (mode === 'stem' ? ' (Stamm ' + T(stemCur) + ')' : '') + ((mode === 'main' || mode === 'stem') && sessNote ? ' · ' + sessNote : '');
   $('live').textContent = '✓ ' + countAns(true) + '   ✗ ' + countAns(false);
   drawStrip();
 }
@@ -583,6 +584,8 @@ function syncToggles() {
 function redraw() {
   renderWod();
   if ($('s-conj').classList.contains('on')) { conjOptions(); renderConj(); }
+  if ($('s-stems').classList.contains('on')) renderStems();
+  if ($('s-stem').classList.contains('on')) openStem(stemCur);
   if ($('s-card').classList.contains('on')) {
     const flipped = !$('back').classList.contains('hidden');
     render();
@@ -1136,8 +1139,77 @@ function setupSearch() {
   $('search-more').onclick = renderSearchMore;
 }
 
+// ---------- Wortstämme ----------
+// Der Stamm steht als Feld „stamm“ an den Wörtern (data/vocab*.json); Bedeutung und Farsi-Schrift stehen in data/stamm-de.json.
+// Nichts davon wird im Lernstand gespeichert, die Liste wird bei jedem Start aus den Daten abgeleitet.
+let stammDe = {};
+let stemMap = new Map();   // Stamm -> Liste der Wörter
+const stemKey = s => (s || '').normalize('NFD').replace(/[\u0300-\u036F]/g, '').toLowerCase();
+function buildStems() {
+  stemMap = new Map();
+  vocab.forEach(w => { if (w.stamm) { if (!stemMap.has(w.stamm)) stemMap.set(w.stamm, []); stemMap.get(w.stamm).push(w); } });
+}
+function stemSorted() { return [...stemMap.keys()].sort((a, b) => stemKey(a).localeCompare(stemKey(b)) || a.localeCompare(b)); }
+function renderStems() {
+  const list = $('stems-list'); list.textContent = '';
+  const keys = stemSorted();
+  $('stems-count').textContent = keys.length + ' Wortstämme';
+  keys.forEach(k => {
+    const info = stammDe[k] || {};
+    const row = document.createElement('button'); row.type = 'button'; row.className = 'stemrow';
+    const left = document.createElement('div');
+    const s1 = document.createElement('div'); s1.className = 'st1'; s1.textContent = T(k);
+    const s2 = document.createElement('div'); s2.className = 'st2'; s2.textContent = info.stammDe || '';
+    left.append(s1, s2);
+    const right = document.createElement('div'); right.style.textAlign = 'right';
+    const s3 = document.createElement('div'); s3.className = 'st3'; s3.lang = 'fa'; s3.textContent = info.fa || '';
+    const n = stemMap.get(k).length;
+    const s4 = document.createElement('div'); s4.className = 'stn'; s4.textContent = n + (n === 1 ? ' Wort' : ' Wörter');
+    right.append(s3, s4);
+    row.append(left, right);
+    row.onclick = () => { openStem(k); show('s-stem'); };
+    list.appendChild(row);
+  });
+}
+function openStem(k) {
+  stemCur = k;
+  const words = stemMap.get(k) || [];
+  const info = stammDe[k] || {};
+  const head = $('stem-head'); head.textContent = '';
+  if (info.fa) {
+    const fa = document.createElement('div'); fa.className = 'sfa'; fa.lang = 'fa'; fa.textContent = info.fa;
+    fa.appendChild(spk(info.fa, info.tts));       // liest „tts“, sonst die Schrift
+    head.appendChild(fa);
+  }
+  const fin = document.createElement('div'); fin.className = 'sfin'; fin.textContent = T(k); head.appendChild(fin);
+  if (info.stammDe) { const de = document.createElement('div'); de.className = 'sde'; de.textContent = info.stammDe; head.appendChild(de); }
+  const n = words.length;
+  $('stem-count').textContent = n + (n === 1 ? ' Wort' : ' Wörter') + ' mit diesem Stamm';
+  $('stem-practice').textContent = n <= sessionSize ? 'Stamm üben (alle ' + n + ' Wörter)' : 'Stamm üben (' + sessionSize + ' von ' + n + ' Wörtern)';
+  const box = $('stem-words'); box.textContent = '';
+  const idx = new Map(searchIndex().map(e => [e.w.id, e]));
+  words.slice().sort((a, b) => (a.fin || '').localeCompare(b.fin || '')).forEach(w => {
+    const e = idx.get(w.id) || { w, cats: [] };
+    box.appendChild(searchHit({ e, rank: 0 }, { sp: '', cp: '' }));   // gleiche Zeile wie in „Wörter suchen“: antippen = nachschlagen, ohne Lernlogik
+  });
+}
+function startStemSession() {
+  const ids = (stemMap.get(stemCur) || []).map(w => w.id);
+  if (!ids.length) return;
+  const q = shuffle(ids.slice()).slice(0, sessionSize);
+  sessNote = ids.length <= sessionSize ? 'alle ' + ids.length + (ids.length === 1 ? ' Wort' : ' Wörter') + ' dieses Stamms' : sessionSize + ' von ' + ids.length + ' Wörtern';
+  begin(q, 'stem');
+}
+function setupStems() {
+  $('stem-open').classList.toggle('hidden', !stemMap.size);
+  $('stem-open').onclick = () => { renderStems(); show('s-stems'); };
+  $('stems-back').onclick = () => show('s-home');
+  $('stem-back').onclick = () => show('s-stems');
+  $('stem-practice').onclick = startStemSession;
+}
+
 function openConj(idx) {
-  conjFrom = $('s-card').classList.contains('on') ? 's-card' : ($('s-search').classList.contains('on') ? 's-search' : 's-home');
+  conjFrom = $('s-card').classList.contains('on') ? 's-card' : ($('s-search').classList.contains('on') ? 's-search' : ($('s-stem').classList.contains('on') ? 's-stem' : 's-home'));
   $('conj-q').value = '';
   conjSel.idx = idx >= 0 ? idx : (conjSel.idx >= 0 ? conjSel.idx : Math.max(0, conjItems.findIndex(c => c.base.k === 'raftan' && !c.nom)));
   conjOptions();
@@ -1200,15 +1272,19 @@ fetch('data/vocab.json')
     // Zusatzdaten sind optional: ohne sie fehlen nur Filter und Synonyme
     return Promise.all([
       fetch('data/extra.json').then(r => r.ok ? r.json() : null).catch(() => null),
-      fetch('data/verben.json').then(r => r.ok ? r.json() : []).catch(() => [])
+      fetch('data/verben.json').then(r => r.ok ? r.json() : []).catch(() => []),
+      fetch('data/stamm-de.json').then(r => r.ok ? r.json() : {}).catch(() => ({}))
     ]);
   })
-  .then(([ex, verbs]) => {
+  .then(([ex, verbs, sd]) => {
     extra = (ex && ex.w) || {};
+    stammDe = sd || {};
+    buildStems();
     if (window.Konj && Array.isArray(verbs) && verbs.length) { try { buildConjItems(verbs); } catch (e) { conjItems = []; } }
     if (window.Konj && Array.isArray(verbs)) Konj.setVerbs(verbs);
     setupConj();
     setupSearch();
+    setupStems();
     load();
     setupFilter();
     syncToggles();
@@ -1230,7 +1306,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v61';
+const BUILD = 'v62';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden

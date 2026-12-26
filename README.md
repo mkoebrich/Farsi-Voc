@@ -15,8 +15,10 @@ Karteikarten-Trainer für Farsi-Vokabeln aus dem Kurs „Ba ham“. Läuft als W
 - `data/vocab-kurs.json`: Vokabeln aus den Tafelbildern des Kurses (IDs ab 4101, derzeit 164 Wörter), die in der Liste noch fehlten. Weitere Kursdokumente kommen hier oder in eine weitere Ergänzungsdatei.
 - `flag-iran.svg`, `flag-de.svg`: die beiden Flaggen im Sprachschalter (Löwe-und-Sonne-Flagge von 1964 bis 1980 für Farsi, Deutschlandflagge für Deutsch)
 - `data/vocab-ergaenzung.json`: zusätzliche Wörter im gleichen Format wie `vocab.json` (IDs ab 4001), derzeit 55 Läden. Wird beim Laden angehängt, `vocab.json` bleibt unverändert.
+- Optionales Feld `stamm` an einem Wort (in `vocab.json`, `vocab-ergaenzung.json`, `vocab-kurs.json`): der Wortstamm in Umschrift, ohne Bindestrich und Hochkomma (z. B. `bāzi` bei „bāzi“ und „bāzi kardan“). Es steht nur bei Wörtern, die sich einen Stamm mit mindestens einem weiteren Wort teilen.
+- `data/stamm-de.json`: pro Stamm Farsi-Schrift (`fa`), Vorlesetext (`tts`) und deutsche Bedeutung (`stammDe`), aus dem Grundwort mit der kürzesten deutschen Übersetzung.
 - `data/extra.json`: Zusatzdaten pro Wort-ID: Niveau (`n`), Themen (`t`) und Synonyme (`s`) mit Hinweis und Beispielsatz. Ein Entwurf, nicht aus dem Kurs: Niveau, Themen und besonders die Farsi-Sätze der Synonyme sollte jemand mit Farsi-Kenntnissen gegenlesen. Nicht jedes Wort hat Synonyme. Ohne diese Datei läuft die App weiter, nur Filter und Synonyme fehlen.
-- `sw.js`: Offline-Nutzung (Cache `farsi-voc-v3`; bei jeder Änderung an Dateien die Versionsnummer erhöhen)
+- `sw.js`: Offline-Nutzung (Cache `farsi-voc-v62`; bei jeder Änderung an Dateien die Versionsnummer erhöhen)
 - `widget/wort-des-tages.js`: Scriptable-Widget für den Home-Bildschirm (zufälliges Wort mit zufälligem Beispielsatz)
 
 ## Verben konjugieren
@@ -87,3 +89,7 @@ Alle drei Schalter sind oval und wirken sofort, die Wahl wird gemerkt:
 ## Wörter suchen
 
 Auf dem Startbildschirm öffnet „Wörter suchen“ eine Suche über alle Karten (Deutsch, Farsi-Schrift, Umschrift und Beispielsätze). Groß-/Kleinschreibung, Akzente, Umlaute, Vokalzeichen, Bindestriche und Leerzeichen spielen keine Rolle, ebenso Umschrift-Varianten (x/kh, q/gh, š/sh, o/u, e/i, doppelte Buchstaben). Dieselbe Regel gilt für „Verb suchen“ in der Konjugation. Reihenfolge: ganzes Wort, Wortanfang, Teil im Wort, zuletzt Treffer in Beispielsätzen. Filter: Kategorie, nur „nicht gewusst“, nur Verben. Antippen klappt die Karte zum Nachsehen auf (ohne Üben); bei Verben führt „Konjugieren“ direkt in die Konjugation.
+
+## Wortstämme
+
+Auf dem Startbildschirm öffnet „Wortstämme“ eine alphabetische Liste aller Stämme mit Bedeutung und Anzahl der Wörter. Antippen eines Stamms zeigt oben Farsi (mit 🔊), Umschrift und Bedeutung, darunter alle Wörter mit diesem Stamm. Eine Zeile antippen klappt die Karte zum Nachschlagen auf (ohne Lernlogik, wie bei „Wörter suchen“). „Stamm üben“ startet eine Session nur mit den Wörtern dieses Stamms. Es gilt die eingestellte Sitzungsgröße (5/10/15/20); hat der Stamm weniger Wörter, kommen alle dran und die Anzahl steht oben. Antworten zählen wie in jeder Session für „gewusst“ und „nicht gewusst“. Der Stamm wird nicht im Lernstand gespeichert, die Liste wird bei jedem Start aus den Daten abgeleitet. Die Umschrift-Auswahl oben (sh oder š) gilt auch für den Stamm. Im Filter „Filter für die nächste Session“ gibt es bewusst keinen Eintrag „Wortstamm“.

@@ -1,0 +1,297 @@
+STAMM-ZUORDNUNG (ID | Wort | Stamm | Begründung)
+Einträge mit Stamm: 293, davon PRÜFEN: 63
+Regel: Ein Stamm wird nur vergeben, wenn er in mindestens 2 Einträgen vorkommt. Wörter ohne erkennbaren Stamm haben kein Feld.
+
+7 | dokhtar | dokhtar | Grundwort selbst
+24 | gush kardan | gush | Komplexverb: Nominalteil „gush“ + kardan
+30 | ruz bekheir! | bekheir | Wortteil „bekheir!“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+33 | asr bekheir! | bekheir | Wortteil „bekheir!“ in 4 Einträgen
+34 | shab bekheir! | bekheir | Wortteil „bekheir!“ in 4 Einträgen
+35 | sobh bekheir! | bekheir | Wortteil „bekheir!“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+49 | ālmāni | ālmān | Ableitung: „ālmāni“ = „ālmān“ + -i
+51 | irāni | irān | Ableitung: „irāni“ = „irān“ + -i
+53 | dust | dust | Grundwort selbst
+54 | dorost | dorost | Grundwort selbst
+58 | pāsokh | pāsokh | Grundwort selbst
+72 | rusi | rus | Ableitung: „rusi“ = „rus“ + -i
+73 | torki | tork | Ableitung: „torki“ = „tork“ + -i
+74 | arabi | arab | Ableitung: „arabi“ = „arab“ + -i
+75 | peydā kardan | peydā | Komplexverb: Nominalteil „peydā“ + kardan
+76 | otrishi | otrish | Ableitung: „otrishi“ = „otrish“ + -i
+79 | chini | chin | Ableitung: „chini“ = „chin“ + -i
+80 | tork | tork | Grundwort selbst
+81 | suisi | suis | Ableitung: „suisi“ = „suis“ + -i
+82 | rus | rus | Grundwort selbst
+83 | arab | arab | Grundwort selbst
+84 | ālmān | ālmān | Grundwort selbst
+86 | suis | suis | Grundwort selbst
+87 | irān | irān | Grundwort selbst
+90 | otrish | otrish | Grundwort selbst
+91 | chin | chin | Grundwort selbst
+101 | ketāb | ketāb | Grundwort selbst
+103 | abr | abr | Grundwort selbst
+104 | otāgh | otāgh | Grundwort selbst
+122 | sib | sib | Grundwort selbst
+130 | pedar-bozorg | pedar | von Hand festgelegt
+131 | pedar | pedar | Grundwort selbst
+132 | khāhar | khāhar | Grundwort selbst
+134 | mādar-bozorg | mādar | von Hand festgelegt
+136 | mādar | mādar | Grundwort selbst
+137 | pesar-amu | pesar | von Hand festgelegt
+138 | dokhtar-amu | dokhtar | von Hand festgelegt
+139 | zan | zan | Grundwort selbst
+140 | shohar | shohar | Grundwort selbst
+141 | hamsar | hamsar | Grundwort selbst
+144 | mādar-shohar | mādar | von Hand festgelegt
+145 | pedar-shohar | pedar | von Hand festgelegt
+147 | pesar | pesar | Grundwort selbst
+156 | rāsti | rāst | Ableitung: „rāsti“ = „rāst“ + -i
+168 | takhte | takht | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+171 | kif | kif | Grundwort selbst
+179 | takht | takht | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+189 | harāj | harāj | Grundwort selbst
+196 | aks | aks | Grundwort selbst
+203 | dars | dars | Grundwort selbst
+217 | khord | khord | Grundwort selbst
+224 | markaz-e kharid | kharid | Wortteil „kharid“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+226 | āshpazi kardan | āshpazi | Komplexverb: Nominalteil „āshpazi“ + kardan
+227 | rānande-ye otobus | rānande | Wortteil „rānande“ in 2 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+231 | pezeshk | pezeshk | Grundwort selbst
+234 | parastār | parastār | Grundwort selbst
+239 | ruznāme-negār | ruznāme | Wortteil „ruznāme“ in 3 Einträgen
+244 | ruznāme | ruznāme | Grundwort selbst
+245 | kār kardan | kār | Komplexverb: Nominalteil „kār“ + kardan
+246 | kār | kār | Grundwort selbst
+251 | nān | nān | Grundwort selbst
+255 | khāne | khāne | Grundwort selbst
+256 | dar khāne | khāne | Wortteil „khāne“ in 3 Einträgen
+257 | lebās | lebās | Grundwort selbst
+262 | por-darāmad | darāmad | Wortteil „darāmad“ in 3 Einträgen
+263 | dust dāshtan | dust | Komplexverb: Nominalteil „dust“ + dāshtan
+266 | ākhar-e hafte | hafte | Wortteil „hafte“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+267 | hafte | hafte | von Hand festgelegt
+269 | māshin-hesāb | māshin | Wortteil „māshin“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+271 | darāmad | darāmad | Grundwort selbst
+273 | khāne-dār | khāne | Wortteil „khāne“ in 3 Einträgen
+274 | ātash-neshān | ātash | Wortteil „ātash“ in 2 Einträgen
+277 | nime-vaght | vaght | Wortteil „vaght“ in 5 Einträgen
+280 | kam | kam | Grundwort selbst
+282 | tamām-vaght | vaght | Wortteil „vaght“ in 5 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+295 | akkāsi | akkās | von Hand festgelegt
+303 | bāzi | bāzi | von Hand festgelegt
+304 | bāzi kardan | bāzi | Komplexverb: Nominalteil „bāzi“ + kardan
+305 | vaght | vaght | Grundwort selbst
+307 | chetor mage? | chetor | Wortteil „chetor“ in 2 Einträgen
+317 | māshin | māshin | Grundwort selbst
+320 | akkās | akkās | Grundwort selbst
+321 | pāsokh dādan | pāsokh | Komplexverb: Nominalteil „pāsokh“ + dādan
+323 | shenā | shenā | Grundwort selbst
+332 | rāst | rāst | Grundwort selbst
+346 | yād | yād | Grundwort selbst
+347 | peydā | peydā | Grundwort selbst
+350 | ātash | ātash | Grundwort selbst
+357 | otāgh-e kār | otāgh | von Hand festgelegt
+358 | rāh-pelle | rāh | Wortteil „rāh“ in 2 Einträgen
+359 | otāgh-e khāb | otāgh | Wortteil „otāgh“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+366 | otāgh-e neshiman | otāgh | Wortteil „otāgh“ in 4 Einträgen
+384 | hichi | hich | Ableitung: „hichi“ = „hich“ + -i
+387 | sabz | sabz | Grundwort selbst
+388 | zard | zard | Grundwort selbst
+392 | ghahve'i | ghahve | Ableitung: „ghahve'i“ = „ghahve“ + -i
+397 | sāl | sāl | Grundwort selbst
+399 | bozorg | bozorg | Grundwort selbst
+405 | kuchak | kuchak | Grundwort selbst
+412 | sā'at chande? | sāat | Wortteil „sā'at“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+413 | sā'at | sāat | Grundwort selbst
+415 | rob' | rob | Grundwort selbst
+419 | sar-e kār | kār | von Hand festgelegt
+437 | āftāb | āftāb | Grundwort selbst
+439 | gush | gush | Grundwort selbst
+440 | barf | barf | Grundwort selbst
+447 | kif-e pul | kif | Wortteil „kif“ in 2 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+452 | sabzi | sabz | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+453 | gusht-e gāv | gusht | Wortteil „gusht“ in 3 Einträgen
+454 | zard-chube | zard | Wortteil „zard“ in 2 Einträgen
+455 | shirini | shirin | Ableitung: „shirini“ = „shirin“ + -i
+460 | kharid | kharid | Grundwort selbst
+461 | mive-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+464 | shirini-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+465 | khoshkbār-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+466 | adviye-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+468 | chiz | chiz | Grundwort selbst
+469 | kadu sabz | sabz | Wortteil „sabz“ in 2 Einträgen
+476 | tut-farangi | farangi | Wortteil „farangi“ in 2 Einträgen
+480 | sib-zamini | sib | Wortteil „sib“ in 2 Einträgen
+499 | āb-e mive | mive | Wortteil „mive“ in 4 Einträgen
+502 | gojje-farangi | farangi | Wortteil „farangi“ in 2 Einträgen
+508 | felfel-dolme'i | felfel | Wortteil „felfel“ in 2 Einträgen
+509 | ghahve | ghahve | Grundwort selbst
+512 | labaniyāt | labaniyāt | Grundwort selbst
+514 | nushidani | nushidan | Ableitung: „nushidani“ = „nushidan“ + -i
+515 | mive | mive | Grundwort selbst
+517 | gusht-e gusfand | gusht | Wortteil „gusht“ in 3 Einträgen
+525 | shokolāt | shokolāt | Grundwort selbst
+534 | ghabl | ghabl | Grundwort selbst
+540 | ketāb-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+543 | piyāde | piyāde | Grundwort selbst
+545 | docharkhe | docharkhe | Grundwort selbst
+548 | piyāde shodan | piyāde | Komplexverb: Nominalteil „piyāde“ + shodan
+550 | rāh | rāh | Grundwort selbst
+554 | surat | surat | Grundwort selbst
+556 | māh | māh | Grundwort selbst
+562 | ezāfe | ezāfe | Grundwort selbst
+565 | eynak | eynak | Grundwort selbst
+572 | khorāki | khorāk | Ableitung: „khorāki“ = „khorāk“ + -i
+573 | vasāyel-e naghliye | vasāyel | Wortteil „vasāyel“ in 2 Einträgen
+578 | sabr | sabr | Grundwort selbst
+584 | ghazā | ghazā | Grundwort selbst
+589 | tasmim | tasmim | Grundwort selbst
+590 | mehmān | mehmān | Grundwort selbst
+597 | khorāk | khorāk | Grundwort selbst
+598 | kabāb | kabāb | Grundwort selbst
+600 | nān-e khāme'i | nān | Wortteil „nān“ in 2 Einträgen
+604 | nushidan | nushidan | Grundwort selbst
+606 | juje-kabāb | kabāb | Wortteil „kabāb“ in 2 Einträgen
+608 | dorost kardan | dorost | Komplexverb: Nominalteil „dorost“ + kardan
+611 | shirin | shirin | Grundwort selbst
+615 | bi-maze | maze | Wortteil „maze“ in 2 Einträgen
+618 | gorosne | gorosne | Grundwort selbst
+619 | gorosne-am | gorosne | Wortteil „gorosne“ in 2 Einträgen
+626 | surat-hesāb | surat | Wortteil „surat“ in 2 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+636 | rande kardan | rande | Komplexverb: Nominalteil „rande“ + kardan
+639 | khord kardan | khord | Komplexverb: Nominalteil „khord“ + kardan
+641 | ezāfe kardan | ezāfe | Komplexverb: Nominalteil „ezāfe“ + kardan
+642 | makhlut kardan | makhlut | Komplexverb: Nominalteil „makhlut“ + kardan
+643 | dastur-e āshpazi | āshpazi | Wortteil „āshpazi“ in 2 Einträgen
+649 | kami | kam | Ableitung: „kami“ = „kam“ + -i
+653 | sabr kardan | sabr | Komplexverb: Nominalteil „sabr“ + kardan
+657 | felfel | felfel | Grundwort selbst
+658 | mavād | mavād | Grundwort selbst
+682 | rande | rande | Grundwort selbst
+695 | vasāyel | vasāyel | Grundwort selbst
+696 | makhlut-kon | makhlut | Wortteil „makhlut“ in 2 Einträgen
+2000 | kam-darāmad | darāmad | Wortteil „darāmad“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3008 | yād gereftan | yād | Komplexverb: Nominalteil „yād“ + gereftan
+3017 | mesl-e hamishe | hamishe | Wortteil „hamishe“ in 2 Einträgen
+3026 | shenā kardan | shenā | Komplexverb: Nominalteil „shenā“ + kardan
+3030 | hich vaght | vaght | Wortteil „vaght“ in 5 Einträgen
+3032 | ta'tilāt | tatilāt | Grundwort selbst
+3035 | ghazā-ye daryāyi | ghazā | Wortteil „ghazā“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3036 | maze | maze | Grundwort selbst
+3041 | alāghe dāshtan | alāghe | Komplexverb: Nominalteil „alāghe“ + dāshtan
+3042 | mored-e alāghe | alāghe | Wortteil „alāghe“ in 3 Einträgen
+3044 | āftābi | āftāb | Ableitung: „āftābi“ = „āftāb“ + -i
+3045 | barfi | barf | Ableitung: „barfi“ = „barf“ + -i
+3047 | abri | abr | Ableitung: „abri“ = „abr“ + -i
+3051 | hamsar-e sābegh | hamsar | Wortteil „hamsar“ in 2 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3063 | pedar-o-mādar | pedar | von Hand festgelegt
+3066 | docharkhe-savāri | docharkhe | Wortteil „docharkhe“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3068 | khāhar-o barādar | khāhar | von Hand festgelegt
+3073 | yādam nemi-yād | yād | Wortteil „yād“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3075 | safar | safar | Grundwort selbst
+3077 | shomāl | shomāl | Grundwort selbst
+3078 | jonub | jonub | Grundwort selbst
+3082 | akkāsi kardan | akkās | von Hand festgelegt
+3086 | hendi | hend | Ableitung: „hendi“ = „hend“ + -i
+3087 | norvezhi | norvezh | Ableitung: „norvezhi“ = „norvezh“ + -i
+3092 | ta'tilāt dāshtan | tatilāt | Komplexverb: Nominalteil „ta'tilāt“ + dāshtan
+3107 | shohar-khāle | shohar | von Hand festgelegt
+3108 | shohar-amme | shohar | von Hand festgelegt
+3109 | zan-dāyi | zan | von Hand festgelegt
+3112 | sar-e kār raftan | kār | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3114 | moshāver | moshāver | Grundwort selbst
+3116 | rānande | rānande | Grundwort selbst
+3119 | dandān-pezeshk | pezeshk | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3120 | tarrāh-e lebās | lebās | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3123 | dokhtar-dāyi | dokhtar | Wortteil „dokhtar“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+3124 | ketāb-dār | ketāb | Wortteil „ketāb“ in 3 Einträgen
+3133 | ghazā khordan | ghazā | Komplexverb: Nominalteil „ghazā“ + khordan
+3134 | ghazā pokhtan | ghazā | Komplexverb: Nominalteil „ghazā“ + pokhtan
+3140 | sālād | sālād | Grundwort selbst
+3152 | hamishe | hamishe | Grundwort selbst
+3153 | har hafte | hafte | Wortteil „hafte“ in 3 Einträgen
+3155 | sobh-hā | sobh | Wortteil „sobh“ in 3 Einträgen
+3202 | gush dādan | gush | Komplexverb: Nominalteil „gush“ + dādan
+4001 | sabzi-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4003 | khārbār-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4005 | māhi-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4006 | labaniyāti | labaniyāt | Ableitung: „labaniyāti“ = „labaniyāt“ + -i
+4007 | chāy-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4008 | ghahve-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4009 | āb-mive-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4010 | bastani-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4011 | morgh-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4012 | asal-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4013 | eynak-sāzi | eynak | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4016 | khoshk-shuyi | shuyi | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4017 | lebās-shuyi | shuyi | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4021 | gol-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4022 | lavāzem-ot-tahrir-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4023 | ruznāme-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4027 | kafsh-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4028 | lebās-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4029 | talā-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4031 | atighe-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4032 | dast-dovvom-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4036 | forushgāh | forushgāh | Grundwort selbst
+4037 | forushgāh-e zanjire'i | forushgāh | Wortteil „forushgāh“ in 5 Einträgen
+4038 | asbāb-bāzi-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4039 | forushgāh-e varzeshi | forushgāh | Wortteil „forushgāh“ in 5 Einträgen
+4040 | docharkhe-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4041 | mobāyl-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4042 | forushgāh-e elektronik | forushgāh | Wortteil „forushgāh“ in 5 Einträgen
+4043 | mobl-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4046 | abzār-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4047 | sāz-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4048 | pārche-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4049 | farsh-forushi | forushi | Wortteil „forushi“ in 32 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4050 | forushgāh-e sanāye'-e dasti | forushgāh | Wortteil „forushgāh“ in 5 Einträgen
+4051 | soghāti-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4052 | harāji | harāj | Ableitung: „harāji“ = „harāj“ + -i
+4054 | namāyeshgāh-e māshin | māshin | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4055 | atr-forushi | forushi | Wortteil „forushi“ in 32 Einträgen
+4102 | chizi | chiz | Ableitung: „chizi“ = „chiz“ + -i
+4107 | aks gereftan | aks | Komplexverb: Nominalteil „aks“ + gereftan
+4108 | tasmim gereftan | tasmim | Komplexverb: Nominalteil „tasmim“ + gereftan
+4133 | hich | hich | Grundwort selbst
+4139 | sālād-e shirāzi | sālād | Wortteil „sālād“ in 2 Einträgen
+4148 | sobh | sobh | Grundwort selbst
+4154 | ghabl az ān | ghabl | Wortteil „ghabl“ in 2 Einträgen
+4155 | safar-e kāri | safar | Wortteil „safar“ in 4 Einträgen
+4161 | hend | hend | Grundwort selbst
+4162 | norvezh | norvezh | Grundwort selbst
+4163 | hālā | hālā | Grundwort selbst
+4173 | shomāl-e sharghi | shomāl | Wortteil „shomāl“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4174 | shomāl-e gharbi | shomāl | Wortteil „shomāl“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4175 | jonub-e sharghi | jonub | Wortteil „jonub“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4176 | jonub-e gharbi | jonub | Wortteil „jonub“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4179 | zan-amu | zan | von Hand festgelegt
+4182 | kuchak-tar | kuchak | Wortteil „kuchak“ in 2 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4183 | bozorg-tar | bozorg | Wortteil „bozorg“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4185 | che kār mi-koni? | kār | Wortteil „kār“ in 6 Einträgen
+4186 | moshāver-e eghtesādi | moshāver | Wortteil „moshāver“ in 2 Einträgen
+4187 | parastāri | parastār | Ableitung: „parastāri“ = „parastār“ + -i
+4189 | besiyāri | besiyār | Ableitung: „besiyāri“ = „besiyār“ + -i
+4190 | safar kardan | safar | Komplexverb: Nominalteil „safar“ + kardan
+4191 | safar-e khāreji | safar | Wortteil „safar“ in 4 Einträgen
+4192 | be ta'tilāt raftan | tatilāt | von Hand festgelegt | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4196 | chetor | chetor | Grundwort selbst
+4204 | mehmāni | mehmān | Ableitung: „mehmāni“ = „mehmān“ + -i
+4205 | besiyār | besiyār | Grundwort selbst
+4206 | alāghe | alāghe | Grundwort selbst
+4208 | sāl-e gozashte | sāl | von Hand festgelegt
+4209 | māh-e gozashte | māh | von Hand festgelegt
+4212 | dars dādan | dars | Komplexverb: Nominalteil „dars“ + dādan
+4216 | kharid kardan | kharid | Komplexverb: Nominalteil „kharid“ + kardan
+4218 | mavād-e ghazāyi | mavād | Wortteil „mavād“ in 2 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4219 | gusht | gusht | Grundwort selbst
+4223 | tā hālā | hālā | Wortteil „hālā“ in 2 Einträgen
+4225 | āvāz | āvāz | Grundwort selbst
+4226 | āvāz khāndan | āvāz | Komplexverb: Nominalteil „āvāz“ + khāndan
+4228 | shokolāt-e shiri | shokolāt | Wortteil „shokolāt“ in 4 Einträgen
+4229 | shokolāt-e talkh | shokolāt | Wortteil „shokolāt“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4230 | shokolāt-e peste'i | shokolāt | Wortteil „shokolāt“ in 4 Einträgen
+4261 | sā'at yek-o rob' | sāat | Wortteil „sā'at“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4262 | sā'at do-o nim | sāat | Wortteil „sā'at“ in 4 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4263 | rob' be chahār | rob | Wortteil „rob'“ in 3 Einträgen | PRÜFEN: mehrere mögliche Stämme, hier der häufigste bzw. von Hand gewählte
+4266 | ezāfe | ezāfe | Grundwort selbst

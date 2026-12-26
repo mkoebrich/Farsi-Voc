@@ -228,7 +228,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 8",
   "manuell": false,
-  "tts": "دُختَر"
+  "tts": "دُختَر",
+  "stamm": "dokhtar"
  },
  {
   "id": 8,
@@ -765,7 +766,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 25",
   "manuell": false,
-  "tts": "گوش کَردَن / گوش دادَن"
+  "tts": "گوش کَردَن / گوش دادَن",
+  "stamm": "gush"
  },
  {
   "id": 25,
@@ -950,7 +952,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 31",
   "manuell": false,
-  "tts": "روز بِخَیر!"
+  "tts": "روز بِخَیر!",
+  "stamm": "bekheir"
  },
  {
   "id": 31,
@@ -1039,7 +1042,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 34",
   "manuell": false,
-  "tts": "عَصر بِخَیر!"
+  "tts": "عَصر بِخَیر!",
+  "stamm": "bekheir"
  },
  {
   "id": 34,
@@ -1064,7 +1068,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 35",
   "manuell": false,
-  "tts": "شَب بِخَیر!"
+  "tts": "شَب بِخَیر!",
+  "stamm": "bekheir"
  },
  {
   "id": 35,
@@ -1089,7 +1094,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 36",
   "manuell": false,
-  "tts": "صُبح بِخَیر!"
+  "tts": "صُبح بِخَیر!",
+  "stamm": "bekheir"
  },
  {
   "id": 36,
@@ -1523,7 +1529,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 50",
   "manuell": false,
-  "tts": "آلمانی"
+  "tts": "آلمانی",
+  "stamm": "ālmān"
  },
  {
   "id": 50,
@@ -1580,7 +1587,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 52",
   "manuell": false,
-  "tts": "ایرانی"
+  "tts": "ایرانی",
+  "stamm": "irān"
  },
  {
   "id": 52,
@@ -1651,7 +1659,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 54",
   "manuell": false,
-  "tts": "دوست"
+  "tts": "دوست",
+  "stamm": "dust"
  },
  {
   "id": 54,
@@ -1676,7 +1685,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 55",
   "manuell": false,
-  "tts": "دُرُست"
+  "tts": "دُرُست",
+  "stamm": "dorost"
  },
  {
   "id": 55,
@@ -1790,7 +1800,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 59",
   "manuell": false,
-  "tts": "پاسُخ"
+  "tts": "پاسُخ",
+  "stamm": "pāsokh"
  },
  {
   "id": 59,
@@ -2196,7 +2207,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 73",
   "manuell": false,
-  "tts": "روسی"
+  "tts": "روسی",
+  "stamm": "rus"
  },
  {
   "id": 73,
@@ -2221,7 +2233,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 74",
   "manuell": false,
-  "tts": "تُرکی"
+  "tts": "تُرکی",
+  "stamm": "tork"
  },
  {
   "id": 74,
@@ -2253,7 +2266,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 75",
   "manuell": false,
-  "tts": "عَرَبی"
+  "tts": "عَرَبی",
+  "stamm": "arab"
  },
  {
   "id": 75,
@@ -2285,7 +2299,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 76",
   "manuell": false,
-  "tts": "پَیدا کَردَن"
+  "tts": "پَیدا کَردَن",
+  "stamm": "peydā"
  },
  {
   "id": 76,
@@ -2310,7 +2325,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 77",
   "manuell": false,
-  "tts": "اُتریشی"
+  "tts": "اُتریشی",
+  "stamm": "otrish"
  },
  {
   "id": 77,
@@ -2399,7 +2415,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 80",
   "manuell": false,
-  "tts": "چینی"
+  "tts": "چینی",
+  "stamm": "chin"
  },
  {
   "id": 80,
@@ -2424,7 +2441,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 81",
   "manuell": false,
-  "tts": "تُرک"
+  "tts": "تُرک",
+  "stamm": "tork"
  },
  {
   "id": 81,
@@ -2456,7 +2474,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 82",
   "manuell": false,
-  "tts": "سوئیسی"
+  "tts": "سوئیسی",
+  "stamm": "suis"
  },
  {
   "id": 82,
@@ -2481,7 +2500,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 83",
   "manuell": false,
-  "tts": "روس"
+  "tts": "روس",
+  "stamm": "rus"
  },
  {
   "id": 83,
@@ -2506,7 +2526,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 84",
   "manuell": false,
-  "tts": "عَرَب"
+  "tts": "عَرَب",
+  "stamm": "arab"
  },
  {
   "id": 84,
@@ -2531,7 +2552,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 85",
   "manuell": false,
-  "tts": "آلمان"
+  "tts": "آلمان",
+  "stamm": "ālmān"
  },
  {
   "id": 85,
@@ -2581,7 +2603,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 87",
   "manuell": false,
-  "tts": "سوئیس"
+  "tts": "سوئیس",
+  "stamm": "suis"
  },
  {
   "id": 87,
@@ -2613,7 +2636,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 88",
   "manuell": false,
-  "tts": "ایران"
+  "tts": "ایران",
+  "stamm": "irān"
  },
  {
   "id": 88,
@@ -2688,7 +2712,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 91",
   "manuell": false,
-  "tts": "اُتریش"
+  "tts": "اُتریش",
+  "stamm": "otrish"
  },
  {
   "id": 91,
@@ -2713,7 +2738,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 92",
   "manuell": false,
-  "tts": "چین"
+  "tts": "چین",
+  "stamm": "chin"
  },
  {
   "id": 92,
@@ -2998,7 +3024,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 102",
   "manuell": false,
-  "tts": "کِتاب"
+  "tts": "کِتاب",
+  "stamm": "ketāb"
  },
  {
   "id": 102,
@@ -3055,7 +3082,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 104",
   "manuell": false,
-  "tts": "اَبر"
+  "tts": "اَبر",
+  "stamm": "abr"
  },
  {
   "id": 104,
@@ -3087,7 +3115,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 105",
   "manuell": false,
-  "tts": "اُتاق"
+  "tts": "اُتاق",
+  "stamm": "otāgh"
  },
  {
   "id": 105,
@@ -3593,7 +3622,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 123",
   "manuell": false,
-  "tts": "سیب"
+  "tts": "سیب",
+  "stamm": "sib"
  },
  {
   "id": 123,
@@ -3807,7 +3837,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 131",
   "manuell": false,
-  "tts": "پِدَربُزُرگ / بابابُزُرگ"
+  "tts": "پِدَربُزُرگ / بابابُزُرگ",
+  "stamm": "pedar"
  },
  {
   "id": 131,
@@ -3832,7 +3863,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 132",
   "manuell": false,
-  "tts": "پِدَر"
+  "tts": "پِدَر",
+  "stamm": "pedar"
  },
  {
   "id": 132,
@@ -3857,7 +3889,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 133",
   "manuell": false,
-  "tts": "خواهَر"
+  "tts": "خواهَر",
+  "stamm": "khāhar"
  },
  {
   "id": 133,
@@ -3907,7 +3940,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 135",
   "manuell": false,
-  "tts": "مادَربُزُرگ / مامان‌بُزُرگ"
+  "tts": "مادَربُزُرگ / مامان‌بُزُرگ",
+  "stamm": "mādar"
  },
  {
   "id": 135,
@@ -3957,7 +3991,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 137",
   "manuell": false,
-  "tts": "مادَر"
+  "tts": "مادَر",
+  "stamm": "mādar"
  },
  {
   "id": 137,
@@ -3982,7 +4017,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 138",
   "manuell": false,
-  "tts": "پِسَرَعمو"
+  "tts": "پِسَرَعمو",
+  "stamm": "pesar"
  },
  {
   "id": 138,
@@ -4007,7 +4043,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 139",
   "manuell": false,
-  "tts": "دُختَرَعمو"
+  "tts": "دُختَرَعمو",
+  "stamm": "dokhtar"
  },
  {
   "id": 139,
@@ -4039,7 +4076,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 140",
   "manuell": false,
-  "tts": "زَن"
+  "tts": "زَن",
+  "stamm": "zan"
  },
  {
   "id": 140,
@@ -4064,7 +4102,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 141",
   "manuell": false,
-  "tts": "شوهَر"
+  "tts": "شوهَر",
+  "stamm": "shohar"
  },
  {
   "id": 141,
@@ -4089,7 +4128,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 142",
   "manuell": false,
-  "tts": "هَمسَر"
+  "tts": "هَمسَر",
+  "stamm": "hamsar"
  },
  {
   "id": 142,
@@ -4164,7 +4204,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 145",
   "manuell": false,
-  "tts": "مادَرشوهَر / مادَرزَن"
+  "tts": "مادَرشوهَر / مادَرزَن",
+  "stamm": "mādar"
  },
  {
   "id": 145,
@@ -4189,7 +4230,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 146",
   "manuell": false,
-  "tts": "پِدَرشوهَر / پِدَرزَن"
+  "tts": "پِدَرشوهَر / پِدَرزَن",
+  "stamm": "pedar"
  },
  {
   "id": 146,
@@ -4239,7 +4281,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 148",
   "manuell": false,
-  "tts": "پِسَر"
+  "tts": "پِسَر",
+  "stamm": "pesar"
  },
  {
   "id": 148,
@@ -4492,7 +4535,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 157",
   "manuell": false,
-  "tts": "راستی"
+  "tts": "راستی",
+  "stamm": "rāst"
  },
  {
   "id": 157,
@@ -4813,7 +4857,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 169",
   "manuell": false,
-  "tts": "تَخته"
+  "tts": "تَخته",
+  "stamm": "takht"
  },
  {
   "id": 169,
@@ -4888,7 +4933,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 172",
   "manuell": false,
-  "tts": "کیف"
+  "tts": "کیف",
+  "stamm": "kif"
  },
  {
   "id": 172,
@@ -5102,7 +5148,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 180",
   "manuell": false,
-  "tts": "تَخت"
+  "tts": "تَخت",
+  "stamm": "takht"
  },
  {
   "id": 180,
@@ -5359,7 +5406,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 190",
   "manuell": false,
-  "tts": "حَراج"
+  "tts": "حَراج",
+  "stamm": "harāj"
  },
  {
   "id": 190,
@@ -5548,7 +5596,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 197",
   "manuell": false,
-  "tts": "عَکس"
+  "tts": "عَکس",
+  "stamm": "aks"
  },
  {
   "id": 197,
@@ -5758,7 +5807,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 204",
   "manuell": false,
-  "tts": "دَرس"
+  "tts": "دَرس",
+  "stamm": "dars"
  },
  {
   "id": 204,
@@ -6115,7 +6165,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 218",
   "manuell": false,
-  "tts": "خُرد"
+  "tts": "خُرد",
+  "stamm": "khord"
  },
  {
   "id": 218,
@@ -6290,7 +6341,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 225",
   "manuell": false,
-  "tts": "مَرکَزِ خَرید"
+  "tts": "مَرکَزِ خَرید",
+  "stamm": "kharid"
  },
  {
   "id": 225,
@@ -6340,7 +6392,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 227",
   "manuell": false,
-  "tts": "آشپَزی کَردَن"
+  "tts": "آشپَزی کَردَن",
+  "stamm": "āshpazi"
  },
  {
   "id": 227,
@@ -6365,7 +6418,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 228",
   "manuell": false,
-  "tts": "رانَنده‌ی اُتوبوس"
+  "tts": "رانَنده‌ی اُتوبوس",
+  "stamm": "rānande"
  },
  {
   "id": 228,
@@ -6465,7 +6519,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 232",
   "manuell": false,
-  "tts": "پِزِشک"
+  "tts": "پِزِشک",
+  "stamm": "pezeshk"
  },
  {
   "id": 232,
@@ -6540,7 +6595,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 235",
   "manuell": false,
-  "tts": "پَرَستار"
+  "tts": "پَرَستار",
+  "stamm": "parastār"
  },
  {
   "id": 235,
@@ -6665,7 +6721,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 240",
   "manuell": false,
-  "tts": "روزنامه‌نِگار"
+  "tts": "روزنامه‌نِگار",
+  "stamm": "ruznāme"
  },
  {
   "id": 240,
@@ -6790,7 +6847,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 245",
   "manuell": false,
-  "tts": "روزنامه"
+  "tts": "روزنامه",
+  "stamm": "ruznāme"
  },
  {
   "id": 245,
@@ -6822,7 +6880,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 246",
   "manuell": false,
-  "tts": "کار کَردَن"
+  "tts": "کار کَردَن",
+  "stamm": "kār"
  },
  {
   "id": 246,
@@ -6854,7 +6913,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 247",
   "manuell": false,
-  "tts": "کار"
+  "tts": "کار",
+  "stamm": "kār"
  },
  {
   "id": 247,
@@ -6986,7 +7046,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 252",
   "manuell": false,
-  "tts": "نان"
+  "tts": "نان",
+  "stamm": "nān"
  },
  {
   "id": 252,
@@ -7114,7 +7175,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 256",
   "manuell": false,
-  "tts": "خانه"
+  "tts": "خانه",
+  "stamm": "khāne"
  },
  {
   "id": 256,
@@ -7139,7 +7201,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 257",
   "manuell": false,
-  "tts": "دَر خانه"
+  "tts": "دَر خانه",
+  "stamm": "khāne"
  },
  {
   "id": 257,
@@ -7164,7 +7227,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 258",
   "manuell": false,
-  "tts": "لِباس"
+  "tts": "لِباس",
+  "stamm": "lebās"
  },
  {
   "id": 258,
@@ -7289,7 +7353,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 263",
   "manuell": true,
-  "tts": "پُردَرآمَد"
+  "tts": "پُردَرآمَد",
+  "stamm": "darāmad"
  },
  {
   "id": 263,
@@ -7321,7 +7386,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 264",
   "manuell": false,
-  "tts": "دوست داشتَن"
+  "tts": "دوست داشتَن",
+  "stamm": "dust"
  },
  {
   "id": 264,
@@ -7396,7 +7462,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 267",
   "manuell": false,
-  "tts": "آخَرِ هَفته"
+  "tts": "آخَرِ هَفته",
+  "stamm": "hafte"
  },
  {
   "id": 267,
@@ -7421,7 +7488,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 268",
   "manuell": false,
-  "tts": "هَفته"
+  "tts": "هَفته",
+  "stamm": "hafte"
  },
  {
   "id": 268,
@@ -7471,7 +7539,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 270",
   "manuell": false,
-  "tts": "ماشین‌حِساب"
+  "tts": "ماشین‌حِساب",
+  "stamm": "māshin"
  },
  {
   "id": 270,
@@ -7521,7 +7590,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 272",
   "manuell": false,
-  "tts": "دَرآمَد"
+  "tts": "دَرآمَد",
+  "stamm": "darāmad"
  },
  {
   "id": 272,
@@ -7571,7 +7641,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 274",
   "manuell": false,
-  "tts": "خانه‌دار"
+  "tts": "خانه‌دار",
+  "stamm": "khāne"
  },
  {
   "id": 274,
@@ -7596,7 +7667,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 275",
   "manuell": false,
-  "tts": "آتَش‌نِشان"
+  "tts": "آتَش‌نِشان",
+  "stamm": "ātash"
  },
  {
   "id": 275,
@@ -7671,7 +7743,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 278",
   "manuell": false,
-  "tts": "نیمه‌وَقت"
+  "tts": "نیمه‌وَقت",
+  "stamm": "vaght"
  },
  {
   "id": 278,
@@ -7746,7 +7819,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 281",
   "manuell": false,
-  "tts": "کَم"
+  "tts": "کَم",
+  "stamm": "kam"
  },
  {
   "id": 281,
@@ -7796,7 +7870,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 283",
   "manuell": false,
-  "tts": "تَمام‌وَقت"
+  "tts": "تَمام‌وَقت",
+  "stamm": "vaght"
  },
  {
   "id": 283,
@@ -8128,7 +8203,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 296",
   "manuell": false,
-  "tts": "عَکاسی"
+  "tts": "عَکاسی",
+  "stamm": "akkās"
  },
  {
   "id": 296,
@@ -8335,7 +8411,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 304",
   "manuell": false,
-  "tts": "بازی"
+  "tts": "بازی",
+  "stamm": "bāzi"
  },
  {
   "id": 304,
@@ -8367,7 +8444,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 305",
   "manuell": false,
-  "tts": "بازی کَردَن"
+  "tts": "بازی کَردَن",
+  "stamm": "bāzi"
  },
  {
   "id": 305,
@@ -8399,7 +8477,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 306",
   "manuell": false,
-  "tts": "وَقت"
+  "tts": "وَقت",
+  "stamm": "vaght"
  },
  {
   "id": 306,
@@ -8456,7 +8535,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 308",
   "manuell": false,
-  "tts": "چِطور مَگه؟"
+  "tts": "چِطور مَگه؟",
+  "stamm": "chetor"
  },
  {
   "id": 308,
@@ -8713,7 +8793,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 318",
   "manuell": false,
-  "tts": "ماشین"
+  "tts": "ماشین",
+  "stamm": "māshin"
  },
  {
   "id": 318,
@@ -8788,7 +8869,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 321",
   "manuell": false,
-  "tts": "عَکاس"
+  "tts": "عَکاس",
+  "stamm": "akkās"
  },
  {
   "id": 321,
@@ -8813,7 +8895,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 322",
   "manuell": false,
-  "tts": "پاسُخ دادَن"
+  "tts": "پاسُخ دادَن",
+  "stamm": "pāsokh"
  },
  {
   "id": 322,
@@ -8863,7 +8946,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 324",
   "manuell": false,
-  "tts": "شِنا"
+  "tts": "شِنا",
+  "stamm": "shenā"
  },
  {
   "id": 324,
@@ -9102,7 +9186,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 333",
   "manuell": false,
-  "tts": "راست"
+  "tts": "راست",
+  "stamm": "rāst"
  },
  {
   "id": 333,
@@ -9466,7 +9551,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 347",
   "manuell": false,
-  "tts": "یاد"
+  "tts": "یاد",
+  "stamm": "yād"
  },
  {
   "id": 347,
@@ -9491,7 +9577,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 348",
   "manuell": false,
-  "tts": "پَیدا"
+  "tts": "پَیدا",
+  "stamm": "peydā"
  },
  {
   "id": 348,
@@ -9566,7 +9653,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 351",
   "manuell": false,
-  "tts": "آتَش"
+  "tts": "آتَش",
+  "stamm": "ātash"
  },
  {
   "id": 351,
@@ -9741,7 +9829,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 358",
   "manuell": false,
-  "tts": "اُتاقِ کار"
+  "tts": "اُتاقِ کار",
+  "stamm": "otāgh"
  },
  {
   "id": 358,
@@ -9766,7 +9855,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 359",
   "manuell": false,
-  "tts": "راه‌پِله"
+  "tts": "راه‌پِله",
+  "stamm": "rāh"
  },
  {
   "id": 359,
@@ -9791,7 +9881,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 360",
   "manuell": false,
-  "tts": "اُتاقِ خواب"
+  "tts": "اُتاقِ خواب",
+  "stamm": "otāgh"
  },
  {
   "id": 360,
@@ -9966,7 +10057,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 367",
   "manuell": false,
-  "tts": "اُتاقِ نِشیمَن"
+  "tts": "اُتاقِ نِشیمَن",
+  "stamm": "otāgh"
  },
  {
   "id": 367,
@@ -10416,7 +10508,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 385",
   "manuell": false,
-  "tts": "هیچی"
+  "tts": "هیچی",
+  "stamm": "hich"
  },
  {
   "id": 385,
@@ -10505,7 +10598,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 388",
   "manuell": false,
-  "tts": "سَبز"
+  "tts": "سَبز",
+  "stamm": "sabz"
  },
  {
   "id": 388,
@@ -10530,7 +10624,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 389",
   "manuell": false,
-  "tts": "زَرد"
+  "tts": "زَرد",
+  "stamm": "zard"
  },
  {
   "id": 389,
@@ -10644,7 +10739,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 393",
   "manuell": false,
-  "tts": "قَهوه‌ای"
+  "tts": "قَهوه‌ای",
+  "stamm": "ghahve"
  },
  {
   "id": 393,
@@ -10776,7 +10872,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 398",
   "manuell": false,
-  "tts": "سال"
+  "tts": "سال",
+  "stamm": "sāl"
  },
  {
   "id": 398,
@@ -10826,7 +10923,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 400",
   "manuell": false,
-  "tts": "بُزُرگ"
+  "tts": "بُزُرگ",
+  "stamm": "bozorg"
  },
  {
   "id": 400,
@@ -10976,7 +11074,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 406",
   "manuell": false,
-  "tts": "کوچَک"
+  "tts": "کوچَک",
+  "stamm": "kuchak"
  },
  {
   "id": 406,
@@ -11151,7 +11250,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 413",
   "manuell": false,
-  "tts": "ساعَت چَنده؟"
+  "tts": "ساعَت چَنده؟",
+  "stamm": "sāat"
  },
  {
   "id": 413,
@@ -11183,7 +11283,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 414",
   "manuell": false,
-  "tts": "ساعَت"
+  "tts": "ساعَت",
+  "stamm": "sāat"
  },
  {
   "id": 414,
@@ -11233,7 +11334,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 416",
   "manuell": false,
-  "tts": "رُبع"
+  "tts": "رُبع",
+  "stamm": "rob"
  },
  {
   "id": 416,
@@ -11340,7 +11442,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 420",
   "manuell": false,
-  "tts": "سَرِ کار"
+  "tts": "سَرِ کار",
+  "stamm": "kār"
  },
  {
   "id": 420,
@@ -11797,7 +11900,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 438",
   "manuell": false,
-  "tts": "آفتاب"
+  "tts": "آفتاب",
+  "stamm": "āftāb"
  },
  {
   "id": 438,
@@ -11847,7 +11951,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 440",
   "manuell": false,
-  "tts": "گوش"
+  "tts": "گوش",
+  "stamm": "gush"
  },
  {
   "id": 440,
@@ -11872,7 +11977,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 441",
   "manuell": false,
-  "tts": "بَرف"
+  "tts": "بَرف",
+  "stamm": "barf"
  },
  {
   "id": 441,
@@ -12047,7 +12153,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 448",
   "manuell": false,
-  "tts": "کیفِ پول"
+  "tts": "کیفِ پول",
+  "stamm": "kif"
  },
  {
   "id": 448,
@@ -12172,7 +12279,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 453",
   "manuell": false,
-  "tts": "سَبزی"
+  "tts": "سَبزی",
+  "stamm": "sabz"
  },
  {
   "id": 453,
@@ -12197,7 +12305,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 454",
   "manuell": false,
-  "tts": "گوشتِ گاو"
+  "tts": "گوشتِ گاو",
+  "stamm": "gusht"
  },
  {
   "id": 454,
@@ -12222,7 +12331,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 455",
   "manuell": false,
-  "tts": "زَردچوبه"
+  "tts": "زَردچوبه",
+  "stamm": "zard"
  },
  {
   "id": 455,
@@ -12247,7 +12357,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 456",
   "manuell": false,
-  "tts": "شیرینی"
+  "tts": "شیرینی",
+  "stamm": "shirin"
  },
  {
   "id": 456,
@@ -12372,7 +12483,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 461",
   "manuell": false,
-  "tts": "خَرید"
+  "tts": "خَرید",
+  "stamm": "kharid"
  },
  {
   "id": 461,
@@ -12397,7 +12509,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 462",
   "manuell": false,
-  "tts": "میوه‌فُروشی"
+  "tts": "میوه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 462,
@@ -12472,7 +12585,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 465",
   "manuell": false,
-  "tts": "شیرینی‌فُروشی / قَنادی"
+  "tts": "شیرینی‌فُروشی / قَنادی",
+  "stamm": "forushi"
  },
  {
   "id": 465,
@@ -12497,7 +12611,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 466",
   "manuell": false,
-  "tts": "خُشکبارفُروشی"
+  "tts": "خُشکبارفُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 466,
@@ -12522,7 +12637,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 467",
   "manuell": false,
-  "tts": "اَدوِیه‌فُروشی"
+  "tts": "اَدوِیه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 468,
@@ -12554,7 +12670,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 469",
   "manuell": false,
-  "tts": "چیز"
+  "tts": "چیز",
+  "stamm": "chiz"
  },
  {
   "id": 469,
@@ -12579,7 +12696,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 470",
   "manuell": false,
-  "tts": "کَدو سَبز"
+  "tts": "کَدو سَبز",
+  "stamm": "sabz"
  },
  {
   "id": 470,
@@ -12761,7 +12879,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 477",
   "manuell": false,
-  "tts": "توت‌فَرَنگی"
+  "tts": "توت‌فَرَنگی",
+  "stamm": "farangi"
  },
  {
   "id": 477,
@@ -12861,7 +12980,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 481",
   "manuell": false,
-  "tts": "سیب‌زَمینی"
+  "tts": "سیب‌زَمینی",
+  "stamm": "sib"
  },
  {
   "id": 481,
@@ -13343,7 +13463,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 500",
   "manuell": false,
-  "tts": "آبِ میوه"
+  "tts": "آبِ میوه",
+  "stamm": "mive"
  },
  {
   "id": 500,
@@ -13418,7 +13539,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 503",
   "manuell": false,
-  "tts": "گوجه‌فَرَنگی"
+  "tts": "گوجه‌فَرَنگی",
+  "stamm": "farangi"
  },
  {
   "id": 503,
@@ -13568,7 +13690,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 509",
   "manuell": false,
-  "tts": "فِلفِل دُلمه‌ای"
+  "tts": "فِلفِل دُلمه‌ای",
+  "stamm": "felfel"
  },
  {
   "id": 509,
@@ -13593,7 +13716,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 510",
   "manuell": false,
-  "tts": "قَهوه"
+  "tts": "قَهوه",
+  "stamm": "ghahve"
  },
  {
   "id": 511,
@@ -13643,7 +13767,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 513",
   "manuell": false,
-  "tts": "لَبَنِیات"
+  "tts": "لَبَنِیات",
+  "stamm": "labaniyāt"
  },
  {
   "id": 513,
@@ -13693,7 +13818,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 515",
   "manuell": false,
-  "tts": "نوشیدَنی"
+  "tts": "نوشیدَنی",
+  "stamm": "nushidan"
  },
  {
   "id": 515,
@@ -13718,7 +13844,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 516",
   "manuell": false,
-  "tts": "میوه"
+  "tts": "میوه",
+  "stamm": "mive"
  },
  {
   "id": 516,
@@ -13768,7 +13895,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 518",
   "manuell": false,
-  "tts": "گوشتِ گوسفَند"
+  "tts": "گوشتِ گوسفَند",
+  "stamm": "gusht"
  },
  {
   "id": 518,
@@ -13968,7 +14096,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 526",
   "manuell": false,
-  "tts": "شُکُلات"
+  "tts": "شُکُلات",
+  "stamm": "shokolāt"
  },
  {
   "id": 526,
@@ -14193,7 +14322,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 535",
   "manuell": false,
-  "tts": "قَبل"
+  "tts": "قَبل",
+  "stamm": "ghabl"
  },
  {
   "id": 535,
@@ -14343,7 +14473,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 541",
   "manuell": false,
-  "tts": "کِتاب‌فُروشی"
+  "tts": "کِتاب‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 541,
@@ -14418,7 +14549,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 544",
   "manuell": false,
-  "tts": "پِیاده"
+  "tts": "پِیاده",
+  "stamm": "piyāde"
  },
  {
   "id": 544,
@@ -14468,7 +14600,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 546",
   "manuell": false,
-  "tts": "دوچَرخه"
+  "tts": "دوچَرخه",
+  "stamm": "docharkhe"
  },
  {
   "id": 546,
@@ -14543,7 +14676,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 549",
   "manuell": false,
-  "tts": "پِیاده شُدَن"
+  "tts": "پِیاده شُدَن",
+  "stamm": "piyāde"
  },
  {
   "id": 549,
@@ -14593,7 +14727,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 551",
   "manuell": false,
-  "tts": "راه"
+  "tts": "راه",
+  "stamm": "rāh"
  },
  {
   "id": 551,
@@ -14700,7 +14835,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 555",
   "manuell": false,
-  "tts": "صورَت"
+  "tts": "صورَت",
+  "stamm": "surat"
  },
  {
   "id": 555,
@@ -14750,7 +14886,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 557",
   "manuell": false,
-  "tts": "ماه"
+  "tts": "ماه",
+  "stamm": "māh"
  },
  {
   "id": 557,
@@ -14900,7 +15037,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 563",
   "manuell": false,
-  "tts": "اِضافه"
+  "tts": "اِضافه",
+  "stamm": "ezāfe"
  },
  {
   "id": 563,
@@ -14982,7 +15120,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 566",
   "manuell": false,
-  "tts": "عِینَک"
+  "tts": "عِینَک",
+  "stamm": "eynak"
  },
  {
   "id": 566,
@@ -15157,7 +15296,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 573",
   "manuell": false,
-  "tts": "خوراکی"
+  "tts": "خوراکی",
+  "stamm": "khorāk"
  },
  {
   "id": 573,
@@ -15182,7 +15322,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 574",
   "manuell": false,
-  "tts": "وَسایِلِ نَقلِیه"
+  "tts": "وَسایِلِ نَقلِیه",
+  "stamm": "vasāyel"
  },
  {
   "id": 574,
@@ -15307,7 +15448,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 579",
   "manuell": false,
-  "tts": "صَبر"
+  "tts": "صَبر",
+  "stamm": "sabr"
  },
  {
   "id": 579,
@@ -15457,7 +15599,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 585",
   "manuell": false,
-  "tts": "غَذا"
+  "tts": "غَذا",
+  "stamm": "ghazā"
  },
  {
   "id": 585,
@@ -15582,7 +15725,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 590",
   "manuell": false,
-  "tts": "تَصمیم"
+  "tts": "تَصمیم",
+  "stamm": "tasmim"
  },
  {
   "id": 590,
@@ -15607,7 +15751,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 591",
   "manuell": false,
-  "tts": "مِهمان"
+  "tts": "مِهمان",
+  "stamm": "mehmān"
  },
  {
   "id": 591,
@@ -15789,7 +15934,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 598",
   "manuell": false,
-  "tts": "خوراک"
+  "tts": "خوراک",
+  "stamm": "khorāk"
  },
  {
   "id": 598,
@@ -15814,7 +15960,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 599",
   "manuell": false,
-  "tts": "کَباب"
+  "tts": "کَباب",
+  "stamm": "kabāb"
  },
  {
   "id": 599,
@@ -15864,7 +16011,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 601",
   "manuell": false,
-  "tts": "نانِ خامه‌ای"
+  "tts": "نانِ خامه‌ای",
+  "stamm": "nān"
  },
  {
   "id": 601,
@@ -15992,7 +16140,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 605",
   "manuell": false,
-  "tts": "نوشیدَن"
+  "tts": "نوشیدَن",
+  "stamm": "nushidan"
  },
  {
   "id": 605,
@@ -16049,7 +16198,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 607",
   "manuell": false,
-  "tts": "جوجه‌کَباب"
+  "tts": "جوجه‌کَباب",
+  "stamm": "kabāb"
  },
  {
   "id": 607,
@@ -16106,7 +16256,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 609",
   "manuell": false,
-  "tts": "دُرُست کَردَن"
+  "tts": "دُرُست کَردَن",
+  "stamm": "dorost"
  },
  {
   "id": 609,
@@ -16188,7 +16339,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 612",
   "manuell": false,
-  "tts": "شیرین"
+  "tts": "شیرین",
+  "stamm": "shirin"
  },
  {
   "id": 612,
@@ -16295,7 +16447,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 616",
   "manuell": false,
-  "tts": "بی‌مَزه"
+  "tts": "بی‌مَزه",
+  "stamm": "maze"
  },
  {
   "id": 616,
@@ -16377,7 +16530,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 619",
   "manuell": false,
-  "tts": "گُرُسنه"
+  "tts": "گُرُسنه",
+  "stamm": "gorosne"
  },
  {
   "id": 619,
@@ -16416,7 +16570,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 620",
   "manuell": false,
-  "tts": "گُرُسنه‌اَم"
+  "tts": "گُرُسنه‌اَم",
+  "stamm": "gorosne"
  },
  {
   "id": 620,
@@ -16587,7 +16742,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 627",
   "manuell": false,
-  "tts": "صورَت‌حِساب"
+  "tts": "صورَت‌حِساب",
+  "stamm": "surat"
  },
  {
   "id": 627,
@@ -16844,7 +17000,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 637",
   "manuell": false,
-  "tts": "رَنده کَردَن"
+  "tts": "رَنده کَردَن",
+  "stamm": "rande"
  },
  {
   "id": 637,
@@ -16926,7 +17083,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 640",
   "manuell": false,
-  "tts": "خُرد کَردَن"
+  "tts": "خُرد کَردَن",
+  "stamm": "khord"
  },
  {
   "id": 640,
@@ -16976,7 +17134,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 642",
   "manuell": false,
-  "tts": "اِضافه کَردَن"
+  "tts": "اِضافه کَردَن",
+  "stamm": "ezāfe"
  },
  {
   "id": 642,
@@ -17001,7 +17160,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 643",
   "manuell": false,
-  "tts": "مَخلوط کَردَن"
+  "tts": "مَخلوط کَردَن",
+  "stamm": "makhlut"
  },
  {
   "id": 643,
@@ -17026,7 +17186,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 644",
   "manuell": false,
-  "tts": "دَستورِ آشپَزی"
+  "tts": "دَستورِ آشپَزی",
+  "stamm": "āshpazi"
  },
  {
   "id": 644,
@@ -17176,7 +17337,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 650",
   "manuell": false,
-  "tts": "کَمی"
+  "tts": "کَمی",
+  "stamm": "kam"
  },
  {
   "id": 650,
@@ -17276,7 +17438,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 654",
   "manuell": false,
-  "tts": "صَبر کَردَن"
+  "tts": "صَبر کَردَن",
+  "stamm": "sabr"
  },
  {
   "id": 654,
@@ -17390,7 +17553,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 658",
   "manuell": false,
-  "tts": "فِلفِل"
+  "tts": "فِلفِل",
+  "stamm": "felfel"
  },
  {
   "id": 658,
@@ -17415,7 +17579,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 659",
   "manuell": false,
-  "tts": "مَواد"
+  "tts": "مَواد",
+  "stamm": "mavād"
  },
  {
   "id": 659,
@@ -18029,7 +18194,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 683",
   "manuell": false,
-  "tts": "رَنده"
+  "tts": "رَنده",
+  "stamm": "rande"
  },
  {
   "id": 683,
@@ -18354,7 +18520,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 696",
   "manuell": false,
-  "tts": "وَسایِل"
+  "tts": "وَسایِل",
+  "stamm": "vasāyel"
  },
  {
   "id": 696,
@@ -18379,7 +18546,8 @@
   ],
   "quelle": "Ba ham, CSV Zeile 697",
   "manuell": false,
-  "tts": "مَخلوط‌کُن"
+  "tts": "مَخلوط‌کُن",
+  "stamm": "makhlut"
  },
  {
   "id": 697,
@@ -18486,7 +18654,8 @@
   ],
   "quelle": "manuell ergänzt",
   "manuell": true,
-  "tts": "کَم‌دَرآمَد"
+  "tts": "کَم‌دَرآمَد",
+  "stamm": "darāmad"
  },
  {
   "id": 3000,
@@ -18718,7 +18887,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "یاد گِرِفتَن"
+  "tts": "یاد گِرِفتَن",
+  "stamm": "yād"
  },
  {
   "id": 3009,
@@ -18748,27 +18918,27 @@
  {
   "id": 3010,
   "fa": "به به",
-  "fin": "beh beh",
-  "de": "mjam mjam!",
+  "fin": "bah bah",
+  "de": "Mjam mjam!; lecker; Mh, lecker!",
   "bsp": [
    {
     "fa": "به به! چه بوی خوبی!",
-    "fin": "beh beh! che bu-ye khubi!",
+    "fin": "bah bah! che bu-ye khubi!",
     "de": "Mjam! Was für ein guter Duft!",
     "quelle": "neu",
-    "tts": "بِه بِه! چه بوی خوبی!"
+    "tts": "بَه بَه! چه بوی خوبی!"
    },
    {
     "fa": "به به، این غذا عالی است.",
-    "fin": "beh beh, in ghazā āli ast.",
+    "fin": "bah bah, in ghazā āli ast.",
     "de": "Mjam, dieses Essen ist super.",
     "quelle": "neu",
-    "tts": "بِه بِه، این غَذا عالی اَست."
+    "tts": "بَه بَه، این غَذا عالی اَست."
    }
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "بِه بِه"
+  "tts": "بَه بَه"
  },
  {
   "id": 3011,
@@ -18943,7 +19113,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "مِثلِ هَمیشه"
+  "tts": "مِثلِ هَمیشه",
+  "stamm": "hamishe"
  },
  {
   "id": 3018,
@@ -19168,7 +19339,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "شِنا کَردَن"
+  "tts": "شِنا کَردَن",
+  "stamm": "shenā"
  },
  {
   "id": 3027,
@@ -19268,7 +19440,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "هیچ وَقت / هَرگِز"
+  "tts": "هیچ وَقت / هَرگِز",
+  "stamm": "vaght"
  },
  {
   "id": 3031,
@@ -19318,7 +19491,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "تَعطیلات"
+  "tts": "تَعطیلات",
+  "stamm": "tatilāt"
  },
  {
   "id": 3033,
@@ -19393,7 +19567,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "غَذای دَریایی"
+  "tts": "غَذای دَریایی",
+  "stamm": "ghazā"
  },
  {
   "id": 3036,
@@ -19418,7 +19593,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "مَزه"
+  "tts": "مَزه",
+  "stamm": "maze"
  },
  {
   "id": 3037,
@@ -19543,7 +19719,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "عَلاقه داشتَن"
+  "tts": "عَلاقه داشتَن",
+  "stamm": "alāghe"
  },
  {
   "id": 3042,
@@ -19568,7 +19745,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "مورِدِ عَلاقه"
+  "tts": "مورِدِ عَلاقه",
+  "stamm": "alāghe"
  },
  {
   "id": 3043,
@@ -19625,7 +19803,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "آفتابی"
+  "tts": "آفتابی",
+  "stamm": "āftāb"
  },
  {
   "id": 3045,
@@ -19650,7 +19829,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "بَرفی"
+  "tts": "بَرفی",
+  "stamm": "barf"
  },
  {
   "id": 3046,
@@ -19700,7 +19880,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "اَبری"
+  "tts": "اَبری",
+  "stamm": "abr"
  },
  {
   "id": 3048,
@@ -19800,7 +19981,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "هَمسَرِ سابِق"
+  "tts": "هَمسَرِ سابِق",
+  "stamm": "hamsar"
  },
  {
   "id": 3052,
@@ -20100,7 +20282,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "پِدَر و مادَر"
+  "tts": "پِدَر و مادَر",
+  "stamm": "pedar"
  },
  {
   "id": 3064,
@@ -20175,7 +20358,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "دوچَرخه‌سَواری"
+  "tts": "دوچَرخه‌سَواری",
+  "stamm": "docharkhe"
  },
  {
   "id": 3067,
@@ -20225,7 +20409,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "خواهَر و بَرادَر"
+  "tts": "خواهَر و بَرادَر",
+  "stamm": "khāhar"
  },
  {
   "id": 3069,
@@ -20350,7 +20535,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "یادَم نِمِیاد"
+  "tts": "یادَم نِمِیاد",
+  "stamm": "yād"
  },
  {
   "id": 3074,
@@ -20400,7 +20586,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "سَفَر"
+  "tts": "سَفَر",
+  "stamm": "safar"
  },
  {
   "id": 3076,
@@ -20450,7 +20637,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "شُمال"
+  "tts": "شُمال",
+  "stamm": "shomāl"
  },
  {
   "id": 3078,
@@ -20475,7 +20663,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "جُنوب"
+  "tts": "جُنوب",
+  "stamm": "jonub"
  },
  {
   "id": 3079,
@@ -20575,7 +20764,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "عَکاسی کَردَن"
+  "tts": "عَکاسی کَردَن",
+  "stamm": "akkās"
  },
  {
   "id": 3083,
@@ -20689,7 +20879,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "هِندی"
+  "tts": "هِندی",
+  "stamm": "hend"
  },
  {
   "id": 3087,
@@ -20714,7 +20905,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "نُروِژی"
+  "tts": "نُروِژی",
+  "stamm": "norvezh"
  },
  {
   "id": 3088,
@@ -20839,7 +21031,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "تَعطیلات داشتَن"
+  "tts": "تَعطیلات داشتَن",
+  "stamm": "tatilāt"
  },
  {
   "id": 3093,
@@ -21214,7 +21407,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "شوهَر خاله"
+  "tts": "شوهَر خاله",
+  "stamm": "shohar"
  },
  {
   "id": 3108,
@@ -21239,7 +21433,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "شوهَر عَمه"
+  "tts": "شوهَر عَمه",
+  "stamm": "shohar"
  },
  {
   "id": 3109,
@@ -21264,7 +21459,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "زَن دایی"
+  "tts": "زَن دایی",
+  "stamm": "zan"
  },
  {
   "id": 3110,
@@ -21339,7 +21535,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "سَرِ کار رَفتَن"
+  "tts": "سَرِ کار رَفتَن",
+  "stamm": "kār"
  },
  {
   "id": 3113,
@@ -21389,7 +21586,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "مُشاوِر"
+  "tts": "مُشاوِر",
+  "stamm": "moshāver"
  },
  {
   "id": 3115,
@@ -21439,7 +21637,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "رانَنده"
+  "tts": "رانَنده",
+  "stamm": "rānande"
  },
  {
   "id": 3118,
@@ -21489,7 +21688,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "دَندان‌پِزِشک"
+  "tts": "دَندان‌پِزِشک",
+  "stamm": "pezeshk"
  },
  {
   "id": 3120,
@@ -21514,7 +21714,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "طَراحِ لِباس"
+  "tts": "طَراحِ لِباس",
+  "stamm": "lebās"
  },
  {
   "id": 3121,
@@ -21564,7 +21765,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "دُختَردایی"
+  "tts": "دُختَردایی",
+  "stamm": "dokhtar"
  },
  {
   "id": 3124,
@@ -21589,7 +21791,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "کِتابدار"
+  "tts": "کِتابدار",
+  "stamm": "ketāb"
  },
  {
   "id": 3125,
@@ -21764,7 +21967,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "غَذا خوردَن"
+  "tts": "غَذا خوردَن",
+  "stamm": "ghazā"
  },
  {
   "id": 3134,
@@ -21789,7 +21993,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "غَذا پُختَن"
+  "tts": "غَذا پُختَن",
+  "stamm": "ghazā"
  },
  {
   "id": 3135,
@@ -21939,7 +22144,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "سالاد"
+  "tts": "سالاد",
+  "stamm": "sālād"
  },
  {
   "id": 3141,
@@ -22164,7 +22370,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "هَمیشه"
+  "tts": "هَمیشه",
+  "stamm": "hamishe"
  },
  {
   "id": 3153,
@@ -22189,7 +22396,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "هَر هَفته"
+  "tts": "هَر هَفته",
+  "stamm": "hafte"
  },
  {
   "id": 3154,
@@ -22239,7 +22447,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "صُبح‌ها"
+  "tts": "صُبح‌ها",
+  "stamm": "sobh"
  },
  {
   "id": 3156,
@@ -23176,7 +23385,8 @@
   ],
   "quelle": "Kursnotizen",
   "manuell": false,
-  "tts": "گوش دادَن"
+  "tts": "گوش دادَن",
+  "stamm": "gush"
  },
  {
   "id": 3203,

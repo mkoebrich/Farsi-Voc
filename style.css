@@ -228,3 +228,16 @@ body{padding:env(safe-area-inset-top,0) 12px env(safe-area-inset-bottom,0)}
 .sinex{margin-top:6px;border-top:1px dashed var(--line);padding-top:6px}
 .sdetail{margin-top:8px;border-top:1px solid var(--line);padding-top:6px}
 .sdetail .btn.small{margin-top:8px}
+
+/* Wortstämme */
+.stemrow{display:flex;justify-content:space-between;align-items:center;gap:10px;width:100%;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;background:var(--card);color:var(--fg);font:inherit;text-align:left;cursor:pointer}
+.stemrow:active{background:var(--bg)}
+.stemrow .st1{font-weight:600}
+.stemrow .st2{color:var(--mut);font-size:13px}
+.stemrow .st3{font-family:Vazirmatn,sans-serif;font-size:20px;direction:rtl;white-space:nowrap}
+.stemrow .stn{color:var(--mut);font-size:12px;white-space:nowrap;text-align:right}
+.stemhead{background:var(--bg);border-radius:14px;padding:14px;text-align:center;margin-bottom:6px}
+.stemhead .sfa{font-size:34px;text-align:center}
+.stemhead .sfin{font-size:15px}
+.stemhead .sde{font-weight:600;margin-top:2px}
+#stem-practice{margin-top:6px}

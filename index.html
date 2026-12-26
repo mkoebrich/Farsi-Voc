@@ -91,6 +91,7 @@ document.documentElement.dataset.theme=t;})();
       <button class="btn ghost" id="search-open" type="button">🔍 Wörter suchen</button>
       <button class="btn ghost" id="conj-open" type="button">Verben konjugieren</button>
     </div>
+    <button class="btn ghost" id="stem-open" type="button">Wortstämme</button>
 
     <div class="row2 small-gap">
       <button class="btn ghost" id="export">Sichern</button>
@@ -147,6 +148,28 @@ document.documentElement.dataset.theme=t;})();
     <div class="scount" id="search-count"></div>
     <div id="search-list"></div>
     <button class="btn ghost hidden" id="search-more" type="button">Weitere Treffer anzeigen</button>
+  </section>
+
+  <!-- Wortstämme: Liste -->
+  <section class="screen" id="s-stems">
+    <div class="row2 conj-top">
+      <button class="btn ghost" id="stems-back" type="button">← Zurück</button>
+      <div class="label conj-title">Wortstämme</div>
+    </div>
+    <div class="scount" id="stems-count"></div>
+    <div id="stems-list"></div>
+  </section>
+
+  <!-- Wortstämme: ein Stamm -->
+  <section class="screen" id="s-stem">
+    <div class="row2 conj-top">
+      <button class="btn ghost" id="stem-back" type="button">← Zurück</button>
+      <div class="label conj-title">Wortstamm</div>
+    </div>
+    <div class="stemhead" id="stem-head"></div>
+    <button class="btn main" id="stem-practice" type="button">Stamm üben</button>
+    <div class="scount" id="stem-count"></div>
+    <div id="stem-words"></div>
   </section>
 
   <!-- Konjugieren -->

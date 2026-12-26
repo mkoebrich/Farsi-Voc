@@ -22,7 +22,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "سَبزی‌فُروشی"
+  "tts": "سَبزی‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4002,
@@ -72,7 +73,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "خواربارفُروشی"
+  "tts": "خواربارفُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4004,
@@ -122,7 +124,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "ماهی‌فُروشی"
+  "tts": "ماهی‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4006,
@@ -147,7 +150,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "لَبَنِیاتی"
+  "tts": "لَبَنِیاتی",
+  "stamm": "labaniyāt"
  },
  {
   "id": 4007,
@@ -172,7 +176,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "چای‌فُروشی"
+  "tts": "چای‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4008,
@@ -197,7 +202,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "قَهوه‌فُروشی"
+  "tts": "قَهوه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4009,
@@ -222,7 +228,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "آب‌میوه‌فُروشی"
+  "tts": "آب‌میوه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4010,
@@ -247,7 +254,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "بَستَنی‌فُروشی"
+  "tts": "بَستَنی‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4011,
@@ -272,7 +280,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "مُرغ‌فُروشی"
+  "tts": "مُرغ‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4012,
@@ -297,7 +306,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "عَسَل‌فُروشی"
+  "tts": "عَسَل‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4013,
@@ -322,7 +332,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "عِینَک‌سازی"
+  "tts": "عِینَک‌سازی",
+  "stamm": "eynak"
  },
  {
   "id": 4014,
@@ -397,7 +408,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "خُشک‌شویی"
+  "tts": "خُشک‌شویی",
+  "stamm": "shuyi"
  },
  {
   "id": 4017,
@@ -422,7 +434,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "لِباس‌شویی"
+  "tts": "لِباس‌شویی",
+  "stamm": "shuyi"
  },
  {
   "id": 4018,
@@ -522,7 +535,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "گُل‌فُروشی"
+  "tts": "گُل‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4022,
@@ -547,7 +561,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "لوازم‌التحریر‌فروشی"
+  "tts": "لوازم‌التحریر‌فروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4023,
@@ -572,7 +587,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "روزنامه‌فُروشی"
+  "tts": "روزنامه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4024,
@@ -672,7 +688,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "کَفش‌فُروشی"
+  "tts": "کَفش‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4028,
@@ -697,7 +714,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "لِباس‌فُروشی"
+  "tts": "لِباس‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4029,
@@ -722,7 +740,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "طَلافُروشی"
+  "tts": "طَلافُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4030,
@@ -772,7 +791,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "عَتیقه‌فُروشی"
+  "tts": "عَتیقه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4032,
@@ -797,7 +817,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "دَست‌دُوُم‌فُروشی"
+  "tts": "دَست‌دُوُم‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4033,
@@ -897,7 +918,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "فُروشگاه"
+  "tts": "فُروشگاه",
+  "stamm": "forushgāh"
  },
  {
   "id": 4037,
@@ -922,7 +944,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "فُروشگاهِ زَنجیره‌ای"
+  "tts": "فُروشگاهِ زَنجیره‌ای",
+  "stamm": "forushgāh"
  },
  {
   "id": 4038,
@@ -947,7 +970,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "اَسباب‌بازی‌فُروشی"
+  "tts": "اَسباب‌بازی‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4039,
@@ -972,7 +996,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "فُروشگاهِ وَرزِشی"
+  "tts": "فُروشگاهِ وَرزِشی",
+  "stamm": "forushgāh"
  },
  {
   "id": 4040,
@@ -997,7 +1022,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "دوچَرخه‌فُروشی"
+  "tts": "دوچَرخه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4041,
@@ -1022,7 +1048,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "موبایل‌فُروشی"
+  "tts": "موبایل‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4042,
@@ -1047,7 +1074,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "فُروشگاهِ اِلِکترونیک"
+  "tts": "فُروشگاهِ اِلِکترونیک",
+  "stamm": "forushgāh"
  },
  {
   "id": 4043,
@@ -1072,7 +1100,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "مُبل‌فُروشی"
+  "tts": "مُبل‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4044,
@@ -1147,7 +1176,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "اَبزارفُروشی"
+  "tts": "اَبزارفُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4047,
@@ -1172,7 +1202,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "ساز‌فُروشی"
+  "tts": "ساز‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4048,
@@ -1197,7 +1228,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "پارچه‌فُروشی"
+  "tts": "پارچه‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4049,
@@ -1222,7 +1254,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "فَرش‌فُروشی"
+  "tts": "فَرش‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4050,
@@ -1247,7 +1280,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "فُروشگاهِ صَنایِع دَستی"
+  "tts": "فُروشگاهِ صَنایِع دَستی",
+  "stamm": "forushgāh"
  },
  {
   "id": 4051,
@@ -1272,7 +1306,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "سوغاتی‌فُروشی"
+  "tts": "سوغاتی‌فُروشی",
+  "stamm": "forushi"
  },
  {
   "id": 4052,
@@ -1297,7 +1332,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "حَراجی"
+  "tts": "حَراجی",
+  "stamm": "harāj"
  },
  {
   "id": 4053,
@@ -1347,7 +1383,8 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "نَمایِشگاهِ ماشین"
+  "tts": "نَمایِشگاهِ ماشین",
+  "stamm": "māshin"
  },
  {
   "id": 4055,
@@ -1372,6 +1409,7 @@
   ],
   "quelle": "Ergänzung (Läden)",
   "manuell": true,
-  "tts": "عَطرفُروشی"
+  "tts": "عَطرفُروشی",
+  "stamm": "forushi"
  }
 ]

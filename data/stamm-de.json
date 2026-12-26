@@ -1,0 +1,557 @@
+{
+ "abr": {
+  "fa": "ابر",
+  "tts": "اَبر",
+  "stammDe": "Wolke"
+ },
+ "āftāb": {
+  "fa": "آفتاب",
+  "tts": "آفتاب",
+  "stammDe": "Sonne"
+ },
+ "akkās": {
+  "fa": "عکاس",
+  "tts": "عَکاس",
+  "stammDe": "Fotograf/in"
+ },
+ "aks": {
+  "fa": "عکس",
+  "tts": "عَکس",
+  "stammDe": "Bild"
+ },
+ "alāghe": {
+  "fa": "علاقه",
+  "tts": "عَلاقه",
+  "stammDe": "Interesse"
+ },
+ "ālmān": {
+  "fa": "آلمان",
+  "tts": "آلمان",
+  "stammDe": "Deutschland"
+ },
+ "arab": {
+  "fa": "عرب",
+  "tts": "عَرَب",
+  "stammDe": "Araber/-in"
+ },
+ "āshpazi": {
+  "fa": "آشپزی",
+  "tts": "آشپَزی",
+  "stammDe": "Kochen"
+ },
+ "ātash": {
+  "fa": "آتش",
+  "tts": "آتَش",
+  "stammDe": "Feuer"
+ },
+ "āvāz": {
+  "fa": "آواز",
+  "tts": "آواز",
+  "stammDe": "Lied"
+ },
+ "barf": {
+  "fa": "برف",
+  "tts": "بَرف",
+  "stammDe": "Schnee"
+ },
+ "bāzi": {
+  "fa": "بازی",
+  "tts": "بازی",
+  "stammDe": "Spiel"
+ },
+ "bekheir": {
+  "fa": "بخیر",
+  "tts": "بِخَیر",
+  "stammDe": "gut (Gruß: „Guten …“)"
+ },
+ "besiyār": {
+  "fa": "بسیار",
+  "tts": "بِسِیار",
+  "stammDe": "sehr"
+ },
+ "bozorg": {
+  "fa": "بزرگ",
+  "tts": "بُزُرگ",
+  "stammDe": "groß"
+ },
+ "chetor": {
+  "fa": "چطور",
+  "tts": "چِطور",
+  "stammDe": "wie"
+ },
+ "chin": {
+  "fa": "چین",
+  "tts": "چین",
+  "stammDe": "China"
+ },
+ "chiz": {
+  "fa": "چیز",
+  "tts": "چیز",
+  "stammDe": "Ding/Sache"
+ },
+ "darāmad": {
+  "fa": "درآمد",
+  "tts": "دَرآمَد",
+  "stammDe": "Einkommen"
+ },
+ "dars": {
+  "fa": "درس",
+  "tts": "دَرس",
+  "stammDe": "Lektion"
+ },
+ "docharkhe": {
+  "fa": "دوچرخه",
+  "tts": "دوچَرخه",
+  "stammDe": "Fahrrad"
+ },
+ "dokhtar": {
+  "fa": "دختر",
+  "tts": "دُختَر",
+  "stammDe": "Tochter"
+ },
+ "dorost": {
+  "fa": "درست",
+  "tts": "دُرُست",
+  "stammDe": "richtig"
+ },
+ "dust": {
+  "fa": "دوست",
+  "tts": "دوست",
+  "stammDe": "Freund/in"
+ },
+ "eynak": {
+  "fa": "عینک",
+  "tts": "عِینَک",
+  "stammDe": "Brille"
+ },
+ "ezāfe": {
+  "fa": "اضافه",
+  "tts": "اِضافه",
+  "stammDe": "Ezafe, Hinzufügung"
+ },
+ "farangi": {
+  "fa": "فرنگی",
+  "tts": "فِرَنگی",
+  "stammDe": "fremdländisch, europäisch"
+ },
+ "felfel": {
+  "fa": "فلفل",
+  "tts": "فِلفِل",
+  "stammDe": "Chili"
+ },
+ "forushgāh": {
+  "fa": "فروشگاه",
+  "tts": "فُروشگاه",
+  "stammDe": "Geschäft"
+ },
+ "forushi": {
+  "fa": "فروشی",
+  "tts": "فُروشی",
+  "stammDe": "Laden, Verkauf"
+ },
+ "ghabl": {
+  "fa": "قبل",
+  "tts": "قَبل",
+  "stammDe": "vor"
+ },
+ "ghahve": {
+  "fa": "قهوه",
+  "tts": "قَهوه",
+  "stammDe": "Kaffee"
+ },
+ "ghazā": {
+  "fa": "غذا",
+  "tts": "غَذا",
+  "stammDe": "Essen"
+ },
+ "gorosne": {
+  "fa": "گرسنه",
+  "tts": "گُرُسنه",
+  "stammDe": "hungrig"
+ },
+ "gush": {
+  "fa": "گوش",
+  "tts": "گوش",
+  "stammDe": "Ohr"
+ },
+ "gusht": {
+  "fa": "گوشت",
+  "tts": "گوشت",
+  "stammDe": "Fleisch"
+ },
+ "hafte": {
+  "fa": "هفته",
+  "tts": "هَفته",
+  "stammDe": "Woche"
+ },
+ "hālā": {
+  "fa": "حالا",
+  "tts": "حالا",
+  "stammDe": "nun"
+ },
+ "hamishe": {
+  "fa": "همیشه",
+  "tts": "هَمیشه",
+  "stammDe": "immer"
+ },
+ "hamsar": {
+  "fa": "همسر",
+  "tts": "هَمسَر",
+  "stammDe": "Ehepartner/in"
+ },
+ "harāj": {
+  "fa": "حراج",
+  "tts": "حَراج",
+  "stammDe": "Auktion"
+ },
+ "hend": {
+  "fa": "هند",
+  "tts": "هِند",
+  "stammDe": "Indien"
+ },
+ "hich": {
+  "fa": "هیچ",
+  "tts": "هیچ",
+  "stammDe": "kein"
+ },
+ "irān": {
+  "fa": "ایران",
+  "tts": "ایران",
+  "stammDe": "Iran"
+ },
+ "jonub": {
+  "fa": "جنوب",
+  "tts": "جُنوب",
+  "stammDe": "Süden"
+ },
+ "kabāb": {
+  "fa": "کباب",
+  "tts": "کَباب",
+  "stammDe": "Kebab"
+ },
+ "kam": {
+  "fa": "کم",
+  "tts": "کَم",
+  "stammDe": "wenig"
+ },
+ "kār": {
+  "fa": "کار",
+  "tts": "کار",
+  "stammDe": "Arbeit"
+ },
+ "ketāb": {
+  "fa": "کتاب",
+  "tts": "کِتاب",
+  "stammDe": "Buch"
+ },
+ "khāhar": {
+  "fa": "خواهر",
+  "tts": "خواهَر",
+  "stammDe": "Schwester"
+ },
+ "khāne": {
+  "fa": "خانه",
+  "tts": "خانه",
+  "stammDe": "Haus"
+ },
+ "kharid": {
+  "fa": "خرید",
+  "tts": "خَرید",
+  "stammDe": "Einkauf"
+ },
+ "khorāk": {
+  "fa": "خوراک",
+  "tts": "خوراک",
+  "stammDe": "Speise"
+ },
+ "khord": {
+  "fa": "خرد",
+  "tts": "خُرد",
+  "stammDe": "klein"
+ },
+ "kif": {
+  "fa": "کیف",
+  "tts": "کیف",
+  "stammDe": "Tasche"
+ },
+ "kuchak": {
+  "fa": "کوچک",
+  "tts": "کوچَک",
+  "stammDe": "klein"
+ },
+ "labaniyāt": {
+  "fa": "لبنیات",
+  "tts": "لَبَنِیات",
+  "stammDe": "Milchprodukte"
+ },
+ "lebās": {
+  "fa": "لباس",
+  "tts": "لِباس",
+  "stammDe": "Kleidung"
+ },
+ "mādar": {
+  "fa": "مادر",
+  "tts": "مادَر",
+  "stammDe": "Mutter"
+ },
+ "māh": {
+  "fa": "ماه",
+  "tts": "ماه",
+  "stammDe": "Mond"
+ },
+ "makhlut": {
+  "fa": "مخلوط",
+  "tts": "مَخلوط",
+  "stammDe": "gemischt, Mischung"
+ },
+ "māshin": {
+  "fa": "ماشین",
+  "tts": "ماشین",
+  "stammDe": "Auto"
+ },
+ "mavād": {
+  "fa": "مواد",
+  "tts": "مَواد",
+  "stammDe": "Stoffe"
+ },
+ "maze": {
+  "fa": "مزه",
+  "tts": "مَزه",
+  "stammDe": "Geschmack"
+ },
+ "mehmān": {
+  "fa": "مهمان",
+  "tts": "مِهمان",
+  "stammDe": "Gast"
+ },
+ "mive": {
+  "fa": "میوه",
+  "tts": "میوه",
+  "stammDe": "Obst"
+ },
+ "moshāver": {
+  "fa": "مشاور",
+  "tts": "مُشاوِر",
+  "stammDe": "Berater/in"
+ },
+ "nān": {
+  "fa": "نان",
+  "tts": "نان",
+  "stammDe": "Brot"
+ },
+ "norvezh": {
+  "fa": "نروژ",
+  "tts": "نُروِژ",
+  "stammDe": "Norwegen"
+ },
+ "nushidan": {
+  "fa": "نوشیدن",
+  "tts": "نوشیدَن",
+  "stammDe": "trinken"
+ },
+ "otāgh": {
+  "fa": "اتاق",
+  "tts": "اُتاق",
+  "stammDe": "Raum"
+ },
+ "otrish": {
+  "fa": "اتریش",
+  "tts": "اُتریش",
+  "stammDe": "Österreich"
+ },
+ "parastār": {
+  "fa": "پرستار",
+  "tts": "پَرَستار",
+  "stammDe": "Krankenpfleger"
+ },
+ "pāsokh": {
+  "fa": "پاسخ",
+  "tts": "پاسُخ",
+  "stammDe": "Antwort"
+ },
+ "pedar": {
+  "fa": "پدر",
+  "tts": "پِدَر",
+  "stammDe": "Vater"
+ },
+ "pesar": {
+  "fa": "پسر",
+  "tts": "پِسَر",
+  "stammDe": "Sohn"
+ },
+ "peydā": {
+  "fa": "پیدا",
+  "tts": "پَیدا",
+  "stammDe": "sichtbar"
+ },
+ "pezeshk": {
+  "fa": "پزشک",
+  "tts": "پِزِشک",
+  "stammDe": "Arzt/Ärztin"
+ },
+ "piyāde": {
+  "fa": "پیاده",
+  "tts": "پِیاده",
+  "stammDe": "zu Fuß"
+ },
+ "rāh": {
+  "fa": "راه",
+  "tts": "راه",
+  "stammDe": "Weg"
+ },
+ "rānande": {
+  "fa": "راننده",
+  "tts": "رانَنده",
+  "stammDe": "Fahrer/in"
+ },
+ "rande": {
+  "fa": "رنده",
+  "tts": "رَنده",
+  "stammDe": "Reibe"
+ },
+ "rāst": {
+  "fa": "راست",
+  "tts": "راست",
+  "stammDe": "wahr"
+ },
+ "rob": {
+  "fa": "ربع",
+  "tts": "رُبع",
+  "stammDe": "Viertel"
+ },
+ "rus": {
+  "fa": "روس",
+  "tts": "روس",
+  "stammDe": "Russe/Russin"
+ },
+ "ruznāme": {
+  "fa": "روزنامه",
+  "tts": "روزنامه",
+  "stammDe": "Zeitung"
+ },
+ "sāat": {
+  "fa": "ساعت",
+  "tts": "ساعَت",
+  "stammDe": "Uhr"
+ },
+ "sabr": {
+  "fa": "صبر",
+  "tts": "صَبر",
+  "stammDe": "Geduld"
+ },
+ "sabz": {
+  "fa": "سبز",
+  "tts": "سَبز",
+  "stammDe": "grün"
+ },
+ "safar": {
+  "fa": "سفر",
+  "tts": "سَفَر",
+  "stammDe": "Reise"
+ },
+ "sāl": {
+  "fa": "سال",
+  "tts": "سال",
+  "stammDe": "Jahr"
+ },
+ "sālād": {
+  "fa": "سالاد",
+  "tts": "سالاد",
+  "stammDe": "Salat"
+ },
+ "shenā": {
+  "fa": "شنا",
+  "tts": "شِنا",
+  "stammDe": "Schwimmen"
+ },
+ "shirin": {
+  "fa": "شیرین",
+  "tts": "شیرین",
+  "stammDe": "süß"
+ },
+ "shohar": {
+  "fa": "شوهر",
+  "tts": "شوهَر",
+  "stammDe": "Ehemann"
+ },
+ "shokolāt": {
+  "fa": "شکلات",
+  "tts": "شُکُلات",
+  "stammDe": "Schokolade"
+ },
+ "shomāl": {
+  "fa": "شمال",
+  "tts": "شُمال",
+  "stammDe": "Norden"
+ },
+ "shuyi": {
+  "fa": "شویی",
+  "tts": "شویی",
+  "stammDe": "Waschen"
+ },
+ "sib": {
+  "fa": "سیب",
+  "tts": "سیب",
+  "stammDe": "Apfel"
+ },
+ "sobh": {
+  "fa": "صبح",
+  "tts": "صُبح",
+  "stammDe": "Morgen"
+ },
+ "suis": {
+  "fa": "سوئیس",
+  "tts": "سوئیس",
+  "stammDe": "Schweiz"
+ },
+ "surat": {
+  "fa": "صورت",
+  "tts": "صورَت",
+  "stammDe": "Gesicht"
+ },
+ "takht": {
+  "fa": "تخت",
+  "tts": "تَخت",
+  "stammDe": "Bett"
+ },
+ "tasmim": {
+  "fa": "تصمیم",
+  "tts": "تَصمیم",
+  "stammDe": "Entscheidung"
+ },
+ "tatilāt": {
+  "fa": "تعطیلات",
+  "tts": "تَعطیلات",
+  "stammDe": "Urlaub"
+ },
+ "tork": {
+  "fa": "ترک",
+  "tts": "تُرک",
+  "stammDe": "Türke/-in"
+ },
+ "vaght": {
+  "fa": "وقت",
+  "tts": "وَقت",
+  "stammDe": "Zeit"
+ },
+ "vasāyel": {
+  "fa": "وسایل",
+  "tts": "وَسایِل",
+  "stammDe": "Sachen"
+ },
+ "yād": {
+  "fa": "یاد",
+  "tts": "یاد",
+  "stammDe": "Andenken"
+ },
+ "zan": {
+  "fa": "زن",
+  "tts": "زَن",
+  "stammDe": "Frau"
+ },
+ "zard": {
+  "fa": "زرد",
+  "tts": "زَرد",
+  "stammDe": "gelb"
+ }
+}
