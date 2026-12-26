@@ -784,13 +784,13 @@ const conjFor = id => {
 };
 
 function conjOptions() {
-  const q = ($('conj-q').value || '').trim().toLowerCase();
+  const q = normQ($('conj-q').value || '');
   const sel = $('conj-verb');
   const keep = conjSel.idx;
   sel.textContent = '';
   conjItems.forEach((c, i) => {
-    const hay = (c.fin + ' ' + c.de + ' ' + c.fa).toLowerCase();
-    if (q && !hay.includes(q) && i !== keep) return;
+    if (!c._hay) c._hay = normMap(c.fin + ' ; ' + c.de + ' ; ' + c.fa).cp;
+    if (q.cp && !c._hay.includes(q.cp) && i !== keep) return;
     const o = document.createElement('option');
     o.value = i;
     o.textContent = T(c.fin) + ' – ' + c.de;
@@ -943,37 +943,49 @@ function fillMarked(el, text) {
 }
 
 // ---------- Wörter suchen ----------
-// Normalisieren: klein, ohne Vokalzeichen/Akzente, ä→a, ß→ss, Bindestrich und Halbleerzeichen wie Leerzeichen.
-// map[i] = Position des i-ten normalisierten Zeichens im Original (für die Markierung).
+// Nachsichtige Suche (Wörter suchen und Verb suchen): ohne Groß-/Kleinschreibung, Akzente und Vokalzeichen,
+// Umschrift-Varianten (š x q č ž w), o/u, e/i, doppelte Buchstaben und Leerzeichen/Bindestriche egal.
+const LAT = { 'š': 'sh', 'ž': 'zh', 'č': 'ch', 'ġ': 'gh', 'ǧ': 'j', 'x': 'kh', 'q': 'gh', 'w': 'v', 'ß': 'ss', 'o': 'u', 'e': 'i', 'y': 'i' };
+const FAF = { 'آ': 'ا', 'أ': 'ا', 'إ': 'ا', 'ٱ': 'ا', 'ي': 'ی', 'ى': 'ی', 'ئ': 'ی', 'ك': 'ک', 'ة': 'ه', 'ؤ': 'و', 'ث': 'س', 'ص': 'س', 'ذ': 'ز', 'ض': 'ز', 'ظ': 'ز', 'ط': 'ت', 'ح': 'ه', 'غ': 'ق' };
+// Liefert den gefalteten Text ohne Leerzeichen (cp) und für jedes Zeichen die Position im Original (map),
+// dazu sp = gleicher Text, aber mit Leerzeichen/Trennern, für Wortanfang und ganze Wörter.
 function normMap(s) {
-  let n = '';
-  const map = [];
+  let sp = '';
+  const spMap = [];
   const src = s || '';
+  const emit = (c, i) => { if (c === 'ا' && /(^| )خو$/.test(sp)) { sp = sp.slice(0, -1); spMap.pop(); }   // خواستن ~ خاستن
+    if (c !== ' ' && c === sp[sp.length - 1] && /[a-z\u0600-\u06FF]/.test(c)) return; sp += c; spMap.push(i); };
+  const wordEnd = () => { if (/[aiu]h$/.test(sp)) { sp = sp.slice(0, -1); spMap.pop(); } };   // khāneh → khāne
   for (let i = 0; i < src.length; i++) {
     let ch = src[i];
     if (/[\u064B-\u065F\u0670\u0640\u0300-\u036F]/.test(ch)) continue;      // Vokalzeichen, Tatweel, Akzente
-    if (ch === 'ي') ch = 'ی'; else if (ch === 'ك') ch = 'ک';
-    if (/[-\u2010\u2011\u200C\u200B\s]/.test(ch)) ch = ' ';
+    if (/[;,\/،؛]/.test(ch)) { wordEnd(); emit(';', i); continue; }
+    if (/[-\u2010\u2011\u200C\u200B\s.:!?؟«»()"'’“”„…]/.test(ch)) { wordEnd(); if (sp && sp[sp.length - 1] !== ' ') emit(' ', i); continue; }
     ch = ch.toLowerCase();
-    const d = ch.normalize('NFD').replace(/[\u0300-\u036F]/g, '');
-    const r = d === 'ß' ? 'ss' : d;
-    for (const c of r) { n += c; map.push(i); }
+    if (FAF[ch]) ch = FAF[ch];
+    let d = ch.normalize('NFD').replace(/[\u0300-\u036F]/g, '');
+    for (const c of d) {
+      const r = LAT[c] || c;
+      for (const x of r) emit(x, i);
+    }
   }
-  return { n, map };
+  wordEnd();
+  const out = { sp, spMap, cp: '', cpMap: [] };
+  for (let k = 0; k < sp.length; k++) if (sp[k] !== ' ' && sp[k] !== ';') { out.cp += sp[k]; out.cpMap.push(spMap[Math.min(k, spMap.length - 1)]); }
+  return out;
 }
-const normQ = s => normMap(s).n.replace(/\s+/g, ' ').trim();
+const normQ = s => { const m = normMap(s); return { sp: m.sp.replace(/\s+/g, ' ').trim(), cp: m.cp }; };
 let searchIdx = null;
 function searchIndex() {
   if (searchIdx) return searchIdx;
   const verbIds = new Set(conjItems.map(c => c.id));
   searchIdx = vocab.map(w => {
     const cats = ((extra[w.id] && extra[w.id].t) || []);
-    const parts = [w.de, w.fa, w.fin];
     const bsp = Array.isArray(w.bsp) ? w.bsp : [];
     return {
       w, cats, verb: verbIds.has(w.id),
-      main: parts.map(p => normMap(p).n),
-      ex: bsp.map(s => [s.fa, s.fin, s.de].map(p => normMap(p).n))
+      main: [w.de, w.fa, w.fin].map(p => normMap(p)),
+      ex: bsp.map(s => [s.fa, s.fin, s.de].map(p => normMap(p)))
     };
   });
   return searchIdx;
@@ -981,36 +993,34 @@ function searchIndex() {
 const searchSt = { shown: 0, results: [], pile: false, verb: false };
 function hlText(el, text, q) {
   const t = text || '';
-  if (!q) { el.appendChild(document.createTextNode(t)); return; }
-  const { n, map } = normMap(t);
-  let pos = 0, i = n.indexOf(q);
+  if (!q || !q.cp) { el.appendChild(document.createTextNode(t)); return; }
+  const { cp, cpMap } = normMap(t);
+  let pos = 0, i = cp.indexOf(q.cp);
   if (i < 0) { el.appendChild(document.createTextNode(t)); return; }
   while (i >= 0) {
-    const s = map[i], e = map[i + q.length - 1] + 1;
+    const s = cpMap[i], e = cpMap[i + q.cp.length - 1] + 1;
     if (s >= pos) {
       if (s > pos) el.appendChild(document.createTextNode(t.slice(pos, s)));
       const m = document.createElement('mark'); m.textContent = t.slice(s, e); el.appendChild(m);
       pos = e;
     }
-    i = n.indexOf(q, i + q.length);
+    i = cp.indexOf(q.cp, i + q.cp.length);
   }
   if (pos < t.length) el.appendChild(document.createTextNode(t.slice(pos)));
 }
 // Rang: 0 = ganzes Wort, 1 = Wortanfang, 2 = Teil im Wort, 3 = nur in Beispielsätzen, -1 = kein Treffer
+function fieldRank(m, q) {
+  const segs = m.sp.split(';').map(x => x.trim());
+  if (segs.some(x => x === q.sp || x.replace(/ /g, '') === q.cp)) return 0;
+  if (segs.some(x => x.split(' ').some(wd => wd.startsWith(q.cp)) || x.replace(/ /g, '').startsWith(q.cp) || (' ' + x).includes(' ' + q.sp))) return 1;
+  if (m.cp.includes(q.cp)) return 2;
+  return -1;
+}
 function searchRank(e, q) {
   let best = -1;
-  const upd = r => { if (best < 0 || r < best) best = r; };
-  e.main.forEach((f, k) => {
-    if (!f) return;
-    if (k < 2 || k === 2) {
-      const segs = f.split(/\s*[;,\/]\s*/);
-      if (segs.some(x => x.trim() === q)) upd(0);
-      else if (segs.some(x => x.trim().split(' ').some(wd => wd.startsWith(q)) || x.startsWith(q))) upd(1);
-      else if (f.includes(q)) upd(2);
-    }
-  });
+  e.main.forEach(m => { const r = m.cp ? fieldRank(m, q) : -1; if (r >= 0 && (best < 0 || r < best)) best = r; });
   if (best >= 0) return { rank: best };
-  for (let j = 0; j < e.ex.length; j++) if (e.ex[j].some(p => p.includes(q))) return { rank: 3, ex: j };
+  for (let j = 0; j < e.ex.length; j++) if (e.ex[j].some(m => m.cp.includes(q.cp))) return { rank: 3, ex: j };
   return { rank: -1 };
 }
 function searchCatOptions() {
@@ -1033,7 +1043,7 @@ function runSearch() {
     if (cat && !e.cats.includes(cat)) return;
     if (searchSt.pile && !isPile(e.w.id)) return;
     if (searchSt.verb && !e.verb) return;
-    if (!q) { res.push({ e, rank: 0 }); return; }
+    if (!q.cp) { res.push({ e, rank: 0 }); return; }
     const r = searchRank(e, q);
     if (r.rank >= 0) res.push({ e, rank: r.rank, ex: r.ex });
   });
@@ -1041,7 +1051,7 @@ function runSearch() {
   searchSt.results = res;
   searchSt.shown = 0;
   $('search-list').textContent = '';
-  const none = !q && !cat && !searchSt.pile && !searchSt.verb;
+  const none = !q.cp && !cat && !searchSt.pile && !searchSt.verb;
   const cnt = $('search-count');
   if (none) { cnt.textContent = 'Gib ein deutsches Wort, Farsi oder die Umschrift ein. Gesucht wird auch in den Beispielsätzen.'; $('search-more').classList.add('hidden'); return; }
   const nWord = res.filter(r => r.rank < 3).length, nEx = res.length - nWord;
@@ -1220,7 +1230,7 @@ fetch('data/vocab.json')
   .catch(() => alert('Vokabeldatei konnte nicht geladen werden.'));
 
 // Version (steht unten auf der Startseite, damit man den geladenen Stand erkennt)
-const BUILD = 'v59';
+const BUILD = 'v60';
 $('ver').textContent = 'Version ' + BUILD;
 
 // Service Worker: bei einer neuen Version die Seite einmal automatisch neu laden
