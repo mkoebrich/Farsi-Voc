@@ -2423,11 +2423,11 @@
  {
   "id": 4391,
   "fa": "بدو بدو",
-  "fin": "bedo-bedo",
+  "fin": "bodo-bodo",
   "de": "Hetze, Rennerei",
   "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
   "manuell": true,
-  "tts": "بِدو بِدو"
+  "tts": "بُدو بُدو"
  },
  {
   "id": 4392,
@@ -2446,15 +2446,6 @@
   "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
   "manuell": true,
   "tts": "دو سه"
- },
- {
-  "id": 4393,
-  "fa": "پنج شش",
-  "fin": "panj-shesh",
-  "de": "etwa fünf, sechs",
-  "quelle": "Zwillings- und Echo-Wörter (Opus-geprüft)",
-  "manuell": true,
-  "tts": "پَنج شِش"
  },
  {
   "id": 4395,
