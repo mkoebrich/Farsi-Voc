@@ -18,7 +18,7 @@ Karteikarten-Trainer für Farsi-Vokabeln aus dem Kurs „Ba ham“. Läuft als W
 - Optionales Feld `stamm` an einem Wort (in `vocab.json`, `vocab-ergaenzung.json`, `vocab-kurs.json`): der Wortstamm in Umschrift, ohne Bindestrich und Hochkomma (z. B. `bāzi` bei „bāzi“ und „bāzi kardan“). Es steht nur bei Wörtern, die sich einen Stamm mit mindestens einem weiteren Wort teilen.
 - `data/stamm-de.json`: pro Stamm Farsi-Schrift (`fa`), Vorlesetext (`tts`) und deutsche Bedeutung (`stammDe`), aus dem Grundwort mit der kürzesten deutschen Übersetzung.
 - `data/extra.json`: Zusatzdaten pro Wort-ID: Niveau (`n`), Themen (`t`) und Synonyme (`s`) mit Hinweis und Beispielsatz. Ein Entwurf, nicht aus dem Kurs: Niveau, Themen und besonders die Farsi-Sätze der Synonyme sollte jemand mit Farsi-Kenntnissen gegenlesen. Nicht jedes Wort hat Synonyme. Ohne diese Datei läuft die App weiter, nur Filter und Synonyme fehlen.
-- `sw.js`: Offline-Nutzung (Cache `farsi-voc-v63`; bei jeder Änderung an Dateien die Versionsnummer erhöhen)
+- `sw.js`: Offline-Nutzung (Cache `farsi-voc-v64`; bei jeder Änderung an Dateien die Versionsnummer erhöhen)
 - `widget/wort-des-tages.js`: Scriptable-Widget für den Home-Bildschirm (zufälliges Wort mit zufälligem Beispielsatz)
 
 ## Verben konjugieren
@@ -96,4 +96,4 @@ Auf dem Startbildschirm öffnet „Wortstämme“ eine alphabetische Liste aller
 
 ## Zwillingswörter und Echo-Wörter
 
-Zwei Kategorien im Filter: „Zwillingswörter“ (feste Paare, meist mit „o“ = „und“, die zusammen einen Begriff bilden, z. B. pedar-o-mādar = Eltern, āb-o-havā = Klima) und „Echo-Wörter“ (m-/p-Echos wie ketāb-metāb, Reimpaare wie khert-o-pert, Wiederholungen wie tond-tond, Zahlenpaare wie do-se). Die Wörter stehen in `data/vocab-ergaenzung.json` (IDs ab 4301, 55 Zwillingswörter und 40 Echo-Wörter), die Zuordnung zur Kategorie in `data/extra.json`. Die Auswahl wurde mit Opus geprüft. Es wurden nur Paare übernommen, die als alltäglich gelten (neutral oder Umgangssprache). Seltene, gehobene oder unsichere Paare wurden bewusst weggelassen. Nur etwa die Hälfte der Einträge hat Beispielsätze. „bah bah“ ist ein Ausruf und gehört nicht dazu.
+Zwei Kategorien im Filter: „Zwillingswörter“ (feste Paare, meist mit „o“ = „und“, die zusammen einen Begriff bilden, z. B. pedar-o-mādar = Eltern, āb-o-havā = Klima) und „Echo-Wörter“ (m-/p-Echos wie ketāb-metāb, Reimpaare wie khert-o-pert, Wiederholungen wie tond-tond, Zahlenpaare wie do-se). Die Wörter stehen in `data/vocab-ergaenzung.json` (IDs ab 4301, 58 Zwillingswörter und 36 Echo-Wörter), die Zuordnung zur Kategorie in `data/extra.json`. Die Auswahl wurde mit Opus geprüft. Es wurden nur Paare übernommen, die als alltäglich gelten (neutral oder Umgangssprache). Seltene, gehobene oder unsichere Paare wurden bewusst weggelassen. Nur etwa die Hälfte der Einträge hat Beispielsätze. „bah bah“ ist ein Ausruf und gehört nicht dazu.
